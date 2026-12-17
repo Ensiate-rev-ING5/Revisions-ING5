@@ -34,6 +34,7 @@ groupes:
       - slug: management-energie
         nom: "Management de l'énergie et décret tertiaire"
         icone: material-home-lightning-bolt-outline
+        description: "Décret tertiaire : assujettissement et EFA, objectifs Crelat et Cabs, données OPERAT, ajustement, modulation et audit énergétique."
       - slug: modelisation
         nom: "Modélisation multiphysique 2"
         icone: material-atom
