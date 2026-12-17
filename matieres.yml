@@ -1,0 +1,92 @@
+# Liste des matières du site, rangées par thème.
+# Pour ajouter une matière : ajoute une ligne ici, puis crée le dossier docs/matieres/<slug>/
+# avec au moins un index.md. Le menu, l'accueil et la page « Toutes les fiches » se mettent à jour seuls.
+#   slug        : nom du dossier dans docs/matieres/
+#   nom         : nom affiché
+#   icone       : icône Material (liste : https://pictogrammers.com/library/mdi/)
+#   description : phrase affichée sur la carte de l'accueil (facultatif)
+
+groupes:
+  - nom: "Énergie et thermique"
+    classe: energie
+    matieres:
+      - slug: cogeneration
+        nom: "Cogénération"
+        icone: material-fire
+        description: "Électricité et chaleur avec un seul combustible : rendements, technologies, PES."
+      - slug: biomasse
+        nom: "Biomasse"
+        icone: material-leaf
+        description: "Analyses de la biomasse, combustion, gazéification, méthanisation, biocarburants."
+      - slug: combustion
+        nom: "Combustion industrielle"
+        icone: material-gas-burner
+      - slug: turbomachines
+        nom: "Turbomachines"
+        icone: material-turbine
+      - slug: smart-grid
+        nom: "Réseaux Smart Grid"
+        icone: material-transmission-tower
+        description: "Suivre un réseau de chaleur avec Power BI : données, indicateurs, décisions."
+      - slug: marche-energie
+        nom: "Marché de l'énergie"
+        icone: material-chart-line
+      - slug: management-energie
+        nom: "Management de l'énergie et décret tertiaire"
+        icone: material-home-lightning-bolt-outline
+      - slug: modelisation
+        nom: "Modélisation multiphysique 2"
+        icone: material-atom
+  - nom: "Bâtiment, air et outils numériques"
+    classe: batiment
+    matieres:
+      - slug: climatisation
+        nom: "Qualité et traitement de l'air"
+        icone: material-air-filter
+        description: "Confort, air humide, architectures, CTA, ventilation et diffusion."
+      - slug: gteb-knx
+        nom: "GTEB et KNX"
+        icone: material-home-automation
+      - slug: bim
+        nom: "Management BIM"
+        icone: material-floor-plan
+      - slug: facility-management
+        nom: "Facility Management"
+        icone: material-office-building-cog
+  - nom: "Eau, déchets et environnement"
+    classe: environnement
+    matieres:
+      - slug: traitement-eaux-sols
+        nom: "Traitement de l'eau et du sol"
+        icone: material-water
+        description: "Décantation, adoucissement, filtration, lit fluidisé, phytoremédiation."
+      - slug: dechets
+        nom: "Valorisation des déchets"
+        icone: material-recycle
+      - slug: droit-env
+        nom: "Droit de l'environnement et réglementation"
+        icone: material-gavel
+        description: "Du climat mondial à la RE2020, le parc existant (DPE, décret tertiaire) et le chantier."
+      - slug: management-env
+        nom: "Management de l'environnement"
+        icone: material-earth
+      - slug: developpement-durable
+        nom: "Développement durable"
+        icone: material-sprout
+  - nom: "Droit, gestion et projet"
+    classe: gestion
+    matieres:
+      - slug: loi-mop
+        nom: "Loi MOP et commande publique"
+        icone: material-scale-balance
+        description: "Maîtrise d'ouvrage, mission de base, marchés publics, réception, DCE."
+      - slug: management-projet
+        nom: "Management de projet"
+        icone: material-clipboard-check-outline
+        description: "Rappel PMI, Lean et DMAIC, puis conduite du changement, agile et choix de la démarche."
+      - slug: creation-entreprise
+        nom: "Création d'entreprise"
+        icone: material-rocket-launch-outline
+      - slug: etude-marche
+        nom: "Étude de marché et business plan"
+        icone: material-chart-bar
