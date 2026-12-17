@@ -5,7 +5,7 @@ description: "Les confusions classiques (automatisation et IA, OCR et vision, su
 ia: true
 ---
 
-# Pièges et examen : IA appliquée à l'énergie
+# Pièges et examen : IA appliquée à l'énergétique
 
 <div class="onglets-fiches m-energie" markdown>
 

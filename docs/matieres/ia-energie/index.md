@@ -5,7 +5,7 @@ description: "Résumé de la séance 1 : définitions de l'IA et du machine lear
 ia: true
 ---
 
-# IA appliquée à l'énergie
+# IA appliquée à l'énergétique
 
 <div class="matiere-entete m-energie" markdown>
 

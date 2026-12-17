@@ -7,7 +7,7 @@ description: "Les grilles à savoir utiliser : IA ou pas IA, fiche en 6 question
 ia: true
 ---
 
-# Repères et méthodes : IA appliquée à l'énergie
+# Repères et méthodes : IA appliquée à l'énergétique
 
 <div class="onglets-fiches m-energie" markdown>
 
