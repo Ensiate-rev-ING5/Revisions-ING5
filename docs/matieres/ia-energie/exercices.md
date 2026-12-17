@@ -5,7 +5,7 @@ description: "Les exercices de la séance 1 corrigés : IA ou pas IA, quelle fam
 ia: true
 ---
 
-# Exercices corrigés : IA appliquée à l'énergie
+# Exercices corrigés : IA appliquée à l'énergétique
 
 <div class="onglets-fiches m-energie" markdown>
 
