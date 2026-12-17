@@ -44,8 +44,10 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
     **Sable**
 
     $$
-    V_s = \frac{9{,}81 \times (2\,650 - 1\,000) \times (10^{-4})^2}{18 \times 1{,}306 \times 10^{-3}} = 6{,}9 \times 10^{-3} \text{ m/s}
+    V_s = \frac{g\,(\rho_p - \rho_L)\,d^2}{18\,\mu} = \frac{9{,}81 \times (2\,650 - 1\,000) \times (10^{-4})^2}{18 \times 1{,}306 \times 10^{-3}} = 6{,}9 \times 10^{-3} \text{ m/s}
     $$
+
+    Même formule pour les autres particules, en changeant seulement $\rho_p$ (1 200, 1 004 et 930 kg/m³) :
 
     | Particule | $V_s$ (m/s) | Ce qui se passe |
     | --- | --- | --- |
@@ -57,7 +59,7 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
     **Vérification du régime (sable, le cas le plus rapide)**
 
     $$
-    Re_s = \frac{6{,}88 \times 10^{-3} \times 1\,000 \times 10^{-4}}{1{,}306 \times 10^{-3}} = 0{,}53 < 1
+    Re_s = \frac{V_s\,\rho_L\,d}{\mu} = \frac{6{,}88 \times 10^{-3} \times 1\,000 \times 10^{-4}}{1{,}306 \times 10^{-3}} = 0{,}53 < 1
     $$
 
     On est bien en régime laminaire : la loi de Stokes s'applique.
@@ -78,7 +80,7 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
     $$
 
     $$
-    d_{MO} = \sqrt{\frac{(2\,650 - 1\,000) \times (0{,}1)^2}{1\,200 - 1\,000}} = \sqrt{\frac{1\,650 \times 0{,}01}{200}} = 0{,}29 \text{ mm}
+    d_{MO} = d_{sable}\sqrt{\frac{\rho_{sable} - \rho_L}{\rho_{MO} - \rho_L}} = \sqrt{\frac{(2\,650 - 1\,000) \times (0{,}1)^2}{1\,200 - 1\,000}} = \sqrt{\frac{1\,650 \times 0{,}01}{200}} = 0{,}29 \text{ mm}
     $$
 
     Une particule organique doit être presque 3 fois plus grosse que le sable pour décanter aussi vite.
@@ -93,11 +95,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 ??? success "Correction"
 
     $$
-    [Ca^{2+}] = \frac{0{,}240}{40{,}1} = 0{,}0060 \text{ mol/L} \qquad [Mg^{2+}] = \frac{0{,}042}{24{,}3} = 0{,}0017 \text{ mol/L}
+    [Ca^{2+}] = \frac{C_m}{M_{Ca}} = \frac{0{,}240}{40{,}1} = 0{,}0060 \text{ mol/L} \qquad [Mg^{2+}] = \frac{C_m}{M_{Mg}} = \frac{0{,}042}{24{,}3} = 0{,}0017 \text{ mol/L}
     $$
 
     $$
-    TH = (0{,}0060 + 0{,}0017) \times 10^4 = 77 \text{ °F}
+    TH = ([Ca^{2+}] + [Mg^{2+}]) \times 10^4 = (0{,}0060 + 0{,}0017) \times 10^4 = 77 \text{ °F}
     $$
 
     C'est bien au-dessus des 10 à 15 °F du cours : la Vittel est une eau très dure.
@@ -121,30 +123,32 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $$
 
     $$
-    a = \frac{2\,500 - 1\,333}{0{,}04 - 0{,}015} = 46\,667 \text{ s/m}^6 \qquad b = 2\,500 - 46\,667 \times 0{,}04 = 633 \text{ s/m}^3
+    a = \frac{t_2/V_2 - t_1/V_1}{V_2 - V_1} = \frac{2\,500 - 1\,333}{0{,}04 - 0{,}015} = 46\,667 \text{ s/m}^6 \qquad b = \frac{t_2}{V_2} - a\,V_2 = 2\,500 - 46\,667 \times 0{,}04 = 633 \text{ s/m}^3
     $$
 
-    **Masse de gâteau par m³** : $W = 8$ g/kg $\times\ 1\,000$ kg/m³ $= 8$ kg/m³.
+    **Masse de gâteau par m³** : $W = c \times \rho_{suspension} = 8$ g/kg $\times\ 1\,000$ kg/m³ $= 8$ kg/m³.
 
     **Résistances**
 
     $$
-    R_G = \frac{46\,667 \times 2 \times 0{,}8 \times 10^5 \times 0{,}1^2}{10^{-3} \times 8} = 9{,}33 \times 10^9 \text{ m/kg}
+    R_G = \frac{2\,a\,\Delta P\,A^2}{\mu\,W} = \frac{46\,667 \times 2 \times 0{,}8 \times 10^5 \times 0{,}1^2}{10^{-3} \times 8} = 9{,}33 \times 10^9 \text{ m/kg}
     $$
 
     $$
-    R_F = \frac{633 \times 0{,}8 \times 10^5 \times 0{,}1}{10^{-3}} = 5{,}07 \times 10^9 \text{ m}^{-1}
+    R_F = \frac{b\,\Delta P\,A}{\mu} = \frac{633 \times 0{,}8 \times 10^5 \times 0{,}1}{10^{-3}} = 5{,}07 \times 10^9 \text{ m}^{-1}
     $$
 
     **2. Filtre-presse**
 
-    Surface : chaque cadre filtre sur ses 2 faces, $A = 6 \times 2 \times 0{,}8 \times 0{,}8 = 7{,}68$ m².
+    Surface : chaque cadre filtre sur ses 2 faces, $A = N_{cadres} \times 2 \times L \times l = 6 \times 2 \times 0{,}8 \times 0{,}8 = 7{,}68$ m².
 
     $$
     V = A\left(\sqrt{\left(\frac{R_F}{R_G W}\right)^2 + \frac{2\,\Delta P}{\mu\,R_G\,W}\,t} - \frac{R_F}{R_G W}\right)
     $$
 
     avec $\Delta P = 0{,}7 \times 10^5$ Pa, $\dfrac{R_F}{R_G W} = 0{,}0679$ m et $\dfrac{2\,\Delta P}{\mu R_G W} = 1{,}875 \times 10^{-3}$ m²/s.
+
+    Par exemple à $t = 20$ s : $V = 7{,}68 \times \left(\sqrt{0{,}0679^2 + 1{,}875 \times 10^{-3} \times 20} - 0{,}0679\right) = 1{,}05$ m³.
 
     | $t$ | $V$ |
     | --- | --- |
@@ -191,7 +195,7 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     **3. Production journalière**
 
     $$
-    t_c = 3\,600 + 2\,400 + 1\,800 = 7\,800 \text{ s} \qquad P_j = \frac{24 \times 3\,600}{7\,800} \times 6 = 66{,}5 \text{ m}^3/\text{j}
+    t_c = t_F + t_L + t_N = 3\,600 + 2\,400 + 1\,800 = 7\,800 \text{ s} \qquad P_j = \frac{86\,400}{t_c} \times V_F = \frac{24 \times 3\,600}{7\,800} \times 6 = 66{,}5 \text{ m}^3/\text{j}
     $$
 
     **4. Débit constant puis pression constante** (avec $A = 8$ m²)
@@ -221,13 +225,13 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $$
 
     $$
-    t_F = 678 + 3\,252 = 3\,930 \text{ s}
+    t_F = t_1 + t_2 = 678 + 3\,252 = 3\,930 \text{ s}
     $$
 
-    *Production* (lavage au débit de fin de filtration, $t_L = 2\,394$ s)
+    *Production* (lavage au débit de fin de filtration, $t_L = V_L / Q_v$ avec $Q_v = \dfrac{\Delta P\,A^2}{\mu\,R_G\,W\,V_F}$, soit $t_L = 2\,394$ s pour $A = 8$ m²)
 
     $$
-    t_c = 3\,930 + 2\,394 + 1\,800 = 8\,124 \text{ s} \qquad P_j = \frac{86\,400}{8\,124} \times 6 = 63{,}8 \text{ m}^3/\text{j}
+    t_c = t_F + t_L + t_N = 3\,930 + 2\,394 + 1\,800 = 8\,124 \text{ s} \qquad P_j = \frac{86\,400}{t_c} \times V_F = \frac{86\,400}{8\,124} \times 6 = 63{,}8 \text{ m}^3/\text{j}
     $$
 
     Le démarrage à débit constant protège le gâteau et la toile, mais il allonge un peu le cycle.
@@ -252,23 +256,23 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     **Propriétés de l'air** ($T = 343{,}15$ K, $P = 101\,325$ Pa)
 
     $$
-    \rho_g = 3{,}485 \times 10^{-3} \times \frac{101\,325}{343{,}15} = 1{,}029 \text{ kg/m}^3 \qquad \mu_g = 1{,}46 \times 10^{-6} \times \frac{343{,}15^{1{,}504}}{343{,}15 + 120} = 2{,}05 \times 10^{-5} \text{ Pa}\cdot\text{s}
+    \rho_g = 3{,}485 \times 10^{-3} \times \frac{P}{T} = 3{,}485 \times 10^{-3} \times \frac{101\,325}{343{,}15} = 1{,}029 \text{ kg/m}^3 \qquad \mu_g = 1{,}46 \times 10^{-6} \times \frac{T^{1{,}504}}{T + 120} = 1{,}46 \times 10^{-6} \times \frac{343{,}15^{1{,}504}}{343{,}15 + 120} = 2{,}05 \times 10^{-5} \text{ Pa}\cdot\text{s}
     $$
 
     **Nombre d'Archimède** ($d_p = 10 \times 10^{-6}$ m : attention à la puissance)
 
     $$
-    Ar = \frac{1{,}029 \times (2\,560 - 1{,}029) \times (10^{-5})^3 \times 9{,}81}{(2{,}05 \times 10^{-5})^2} = 6{,}14 \times 10^{-2}
+    Ar = \frac{\rho_g\,(\rho_p - \rho_g)\,d_p^3\,g}{\mu_g^2} = \frac{1{,}029 \times (2\,560 - 1{,}029) \times (10^{-5})^3 \times 9{,}81}{(2{,}05 \times 10^{-5})^2} = 6{,}14 \times 10^{-2}
     $$
 
     **1. Vitesse minimale de fluidisation**
 
     $$
-    Re_{mf} = \sqrt{27{,}2^2 + 0{,}0408 \times 0{,}0614} - 27{,}2 = 4{,}6 \times 10^{-5}
+    Re_{mf} = \sqrt{C_1^2 + C_2\,Ar} - C_1 = \sqrt{27{,}2^2 + 0{,}0408 \times 0{,}0614} - 27{,}2 = 4{,}6 \times 10^{-5}
     $$
 
     $$
-    U_{mf} = \frac{4{,}6 \times 10^{-5} \times 2{,}05 \times 10^{-5}}{1{,}029 \times 10^{-5}} = 9{,}2 \times 10^{-5} \text{ m/s}
+    U_{mf} = \frac{Re_{mf}\,\mu_g}{\rho_g\,d_p} = \frac{4{,}6 \times 10^{-5} \times 2{,}05 \times 10^{-5}}{1{,}029 \times 10^{-5}} = 9{,}2 \times 10^{-5} \text{ m/s}
     $$
 
     Nos notes donnent $8{,}98 \times 10^{-5}$ m/s avec $C_2 = 0{,}04$ arrondi : l'écart vient de là.
@@ -276,11 +280,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     **2. Perte de pression**
 
     $$
-    \varepsilon_{mf} = 0{,}586 \times 0{,}999^{-0{,}72} \times 0{,}0614^{-0{,}029} \times \left(\frac{1{,}029}{2\,560}\right)^{0{,}021} = 0{,}539
+    \varepsilon_{mf} = 0{,}586\,\phi^{-0{,}72}\,Ar^{-0{,}029}\left(\frac{\rho_g}{\rho_p}\right)^{0{,}021} = 0{,}586 \times 0{,}999^{-0{,}72} \times 0{,}0614^{-0{,}029} \times \left(\frac{1{,}029}{2\,560}\right)^{0{,}021} = 0{,}539
     $$
 
     $$
-    \Delta P = (2\,560 - 1{,}029) \times (1 - 0{,}539) \times 9{,}81 \times 1{,}5 = 17\,340 \text{ Pa} \approx 17{,}3 \text{ kPa}
+    \Delta P = (\rho_p - \rho_g)\,(1 - \varepsilon_{mf})\,g\,H = (2\,560 - 1{,}029) \times (1 - 0{,}539) \times 9{,}81 \times 1{,}5 = 17\,340 \text{ Pa} \approx 17{,}3 \text{ kPa}
     $$
 
     **3. Vitesse terminale**
@@ -288,7 +292,7 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $Ar$ est très petit : on est en régime de Stokes, $Re_t = Ar/18 = 3{,}4 \times 10^{-3} < 1$.
 
     $$
-    U_t = \frac{(2\,560 - 1{,}029) \times (10^{-5})^2 \times 9{,}81}{18 \times 2{,}05 \times 10^{-5}} = 6{,}8 \times 10^{-3} \text{ m/s}
+    U_t = \frac{(\rho_p - \rho_g)\,d_p^2\,g}{18\,\mu_g} = \frac{(2\,560 - 1{,}029) \times (10^{-5})^2 \times 9{,}81}{18 \times 2{,}05 \times 10^{-5}} = 6{,}8 \times 10^{-3} \text{ m/s}
     $$
 
     On travaille donc entre $9{,}2 \times 10^{-5}$ et $6{,}8 \times 10^{-3}$ m/s.
@@ -310,11 +314,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ??? success "Correction"
 
-    **Air à 80 °C** ($T = 353{,}15$ K) : $\rho_g = 0{,}999$ kg/m³ et $\mu_g = 2{,}1 \times 10^{-5}$ Pa·s.
+    **Air à 80 °C** ($T = 353{,}15$ K), avec les mêmes formules qu'à l'exercice 6 : $\rho_g = 3{,}485 \times 10^{-3} \times 101\,325 / 353{,}15 = 0{,}999$ kg/m³ et $\mu_g = 1{,}46 \times 10^{-6} \times 353{,}15^{1{,}504} / (353{,}15 + 120) = 2{,}1 \times 10^{-5}$ Pa·s.
 
     |  | Particule 1 (1,2 mm, 250 kg/m³) | Particule 2 (2,8 mm, 420 kg/m³) |
     | --- | --- | --- |
-    | $Ar$ | $9{,}6 \times 10^3$ | $2{,}05 \times 10^5$ |
+    | $Ar = \rho_g(\rho_p - \rho_g)d_p^3 g/\mu_g^2$ | $9{,}6 \times 10^3$ | $2{,}05 \times 10^5$ |
     | $Re_{mf} = \sqrt{C_1^2 + C_2 Ar} - C_1$ | 6,47 | 68,5 |
     | $U_{mf} = Re_{mf}\,\mu_g / (\rho_g\,d_p)$ | 0,11 m/s | 0,51 m/s |
     | $Re_t = \sqrt{3\,Ar}$ | 170 | 785 |
@@ -324,10 +328,10 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     **Détail pour la particule 2**
 
     $$
-    Ar_2 = \frac{0{,}999 \times (420 - 0{,}999) \times (2{,}8 \times 10^{-3})^3 \times 9{,}81}{(2{,}1 \times 10^{-5})^2} = 2{,}05 \times 10^5
+    Ar_2 = \frac{\rho_g\,(\rho_{p2} - \rho_g)\,d_{p2}^3\,g}{\mu_g^2} = \frac{0{,}999 \times (420 - 0{,}999) \times (2{,}8 \times 10^{-3})^3 \times 9{,}81}{(2{,}1 \times 10^{-5})^2} = 2{,}05 \times 10^5
     $$
 
-    **3. Perte de pression**
+    **3. Perte de pression** : $\Delta P_f = \sum_i (\rho_{p,i} - \rho_g)\,(1 - \varepsilon_i)\,g\,Z_i$
 
     $$
     \Delta P_1 = (250 - 0{,}999) \times (1 - 0{,}400) \times 9{,}81 \times 1{,}2 = 1\,759 \text{ Pa}
@@ -338,7 +342,7 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $$
 
     $$
-    \Delta P_f = 1\,759 + 2\,098 = 3\,857 \text{ Pa}
+    \Delta P_f = \Delta P_1 + \Delta P_2 = 1\,759 + 2\,098 = 3\,857 \text{ Pa}
     $$
 
     !!! failure "Différence avec nos notes"
@@ -358,7 +362,13 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 ??? success "Correction (non corrigée en cours)"
 
     $$
-    Ar = \frac{1{,}2 \times (2\,400 - 1{,}2) \times (0{,}22 \times 10^{-3})^3 \times 9{,}81}{(1{,}9 \times 10^{-5})^2} = 833
+    Ar = \frac{\rho\,(\rho_p - \rho)\,d_p^3\,g}{\mu^2} = \frac{1{,}2 \times (2\,400 - 1{,}2) \times (0{,}22 \times 10^{-3})^3 \times 9{,}81}{(1{,}9 \times 10^{-5})^2} = 833
+    $$
+
+    Équation d'Ergun à la fluidisation minimale :
+
+    $$
+    \frac{1{,}75}{\varepsilon_{mf}^3\,\phi_s}\,Re_{mf}^2 + \frac{150\,(1 - \varepsilon_{mf})}{\varepsilon_{mf}^3\,\phi_s^2}\,Re_{mf} = Ar
     $$
 
     Avec $\phi_s = 1$ et $\varepsilon_{mf} = 0{,}48$ :
@@ -372,7 +382,7 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $$
 
     $$
-    U_{mf} = \frac{1{,}15 \times 1{,}9 \times 10^{-5}}{1{,}2 \times 0{,}22 \times 10^{-3}} = 0{,}083 \text{ m/s}
+    U_{mf} = \frac{Re_{mf}\,\mu}{\rho\,d_p} = \frac{1{,}15 \times 1{,}9 \times 10^{-5}}{1{,}2 \times 0{,}22 \times 10^{-3}} = 0{,}083 \text{ m/s}
     $$
 
 ## Exercice 9 : phytoremédiation d'un sol pollué au TCE
@@ -390,11 +400,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     **1. Quantité extraite**
 
     $$
-    T = 2\,274 \times 3\,700 = 8\,413\,800 \text{ L/ha/an}
+    T = \text{transpiration par arbre} \times N_{arbres} = 2\,274 \times 3\,700 = 8\,413\,800 \text{ L/ha/an}
     $$
 
     $$
-    U = 0{,}74 \times 8\,413\,800 \times 100 = 622\,621\,200 \text{ mg/ha/an} = 0{,}623 \text{ t/ha/an}
+    U = FC \times T \times C = 0{,}74 \times 8\,413\,800 \times 100 = 622\,621\,200 \text{ mg/ha/an} = 0{,}623 \text{ t/ha/an}
     $$
 
     **2. Temps pour éliminer 90 %**
@@ -404,7 +414,7 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $$
 
     $$
-    t = -\frac{\ln(0{,}1)}{0{,}252} = 9{,}1 \text{ ans}
+    t = -\frac{\ln(1 - 0{,}90)}{k} = -\frac{\ln(0{,}1)}{0{,}252} = 9{,}1 \text{ ans}
     $$
 
 ## Exercice 10 : phytoremédiation d'un sol pollué aux métaux lourds
@@ -421,11 +431,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ??? success "Correction (non corrigée en cours)"
 
-    **1.** $U = 0{,}75 \times 2\,800 \times 3\,000 \times 95 = 598{,}5 \times 10^6$ mg/ha/an $= 598{,}5$ kg/ha/an.
+    **1.** $U = FC \times T \times C = FC \times (\text{transpiration} \times N_{arbres}) \times C = 0{,}75 \times 2\,800 \times 3\,000 \times 95 = 598{,}5 \times 10^6$ mg/ha/an $= 598{,}5$ kg/ha/an.
 
-    **2.** $k = 0{,}5985 / 5{,}2 = 0{,}115$ an⁻¹, donc $t = 2{,}303 / 0{,}115 = 20$ ans.
+    **2.** $k = U / M_0 = 0{,}5985 / 5{,}2 = 0{,}115$ an⁻¹, donc $t = -\ln(0{,}1) / k = 2{,}303 / 0{,}115 = 20$ ans.
 
-    **3.** $U$ est proportionnel au nombre d'arbres :
+    **3.** $U$ est proportionnel au nombre d'arbres : $U_N = U_{3000} \times N / 3\,000$, puis $k = U_N / M_0$ et $t = 2{,}303 / k$.
 
     | Arbres/ha | $U$ (kg/ha/an) | $k$ (an⁻¹) | Temps pour 90 % |
     | --- | --- | --- | --- |
@@ -467,6 +477,10 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
     **Nombres d'Archimède** ($d_p = 0{,}026$ m)
 
     $$
+    Ar_i = \frac{\rho_G\,(\rho_{p,i} - \rho_G)\,d_p^3\,g}{\mu_G^2}
+    $$
+
+    $$
     Ar_1 = \frac{1{,}2 \times (400 - 1{,}2) \times 0{,}026^3 \times 9{,}81}{(1{,}8 \times 10^{-5})^2} = 2{,}55 \times 10^8
     $$
 
@@ -479,7 +493,7 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
     $$
     Re_{mf1} = \sqrt{26^2 + 0{,}041 \times 2{,}55 \times 10^8} - 26 = 3\,205
     \qquad
-    U_{mf1} = \frac{3\,205 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 1{,}85 \text{ m/s}
+    U_{mf1} = \frac{Re_{mf1}\,\mu_G}{\rho_G\,d_p} = \frac{3\,205 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 1{,}85 \text{ m/s}
     $$
 
     $$
@@ -493,7 +507,7 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
     $$
     Re_{t1} = \sqrt{3 \times 2{,}55 \times 10^8} = 27\,640
     \qquad
-    U_{t1} = \frac{27\,640 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 15{,}9 \text{ m/s}
+    U_{t1} = \frac{Re_{t1}\,\mu_G}{\rho_G\,d_p} = \frac{27\,640 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 15{,}9 \text{ m/s}
     $$
 
     $$
@@ -505,12 +519,12 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
     En cours, on a aussi calculé la vitesse moyenne de la plage de fonctionnement de chaque particule :
 
     $$
-    \bar U_1 = \frac{15{,}9 + 1{,}85}{2} = 8{,}9 \text{ m/s}
+    \bar U_1 = \frac{U_{t1} + U_{mf1}}{2} = \frac{15{,}9 + 1{,}85}{2} = 8{,}9 \text{ m/s}
     \qquad
     \bar U_2 = \frac{11{,}3 + 1{,}30}{2} = 6{,}3 \text{ m/s}
     $$
 
-    **3. Perte de pression** : on calcule les deux couches, puis on fait la somme.
+    **3. Perte de pression** : on calcule les deux couches avec $\Delta P_{f,i} = (\rho_{p,i} - \rho_G)\,(1 - \varepsilon_i)\,g\,Z_i$, puis on fait la somme $\Delta P_f = \Delta P_{f1} + \Delta P_{f2}$.
 
     $$
     \Delta P_{f1} = (400 - 1{,}2) \times (1 - 0{,}445) \times 9{,}81 \times 1{,}75 = 3\,800 \text{ Pa}

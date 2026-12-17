@@ -40,7 +40,7 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
 ### (a) Analyse élémentaire molaire daf
 
 ??? success "Correction"
-    Pour 100 g de bois daf :
+    Pour 100 g de bois daf, $n_i = m_i / M_i$ puis $y_i = n_i / \sum n$ :
 
     | Élément | Masse (g) | Moles |
     |---|---|---|
@@ -49,9 +49,9 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
     | O | 44,5 | 44,5 / 16 = 2,781 |
     | **Total** | 100 | **12,448** |
 
-    Fractions molaires : **C 33,5 %, H 44,2 %, O 22,3 %**.
+    Fractions molaires : $y_C = 4{,}167 / 12{,}448$ = **33,5 %**, $y_H = 5{,}5 / 12{,}448$ = **44,2 %**, $y_O = 2{,}781 / 12{,}448$ = **22,3 %**.
 
-    Formule ramenée à un carbone : $\mathrm{CH_{1,32}O_{0,67}}$.
+    Formule ramenée à un carbone : $\mathrm{CH_{n_H/n_C}O_{n_O/n_C}}$ = $\mathrm{CH_{5,5/4,167}O_{2,781/4,167}}$ = $\mathrm{CH_{1,32}O_{0,67}}$.
 
 ### (b) Analyse élémentaire massique brute
 
@@ -59,11 +59,12 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
     Pour 100 kg brut : 35 kg d'eau, 5 kg de cendres, donc **60 kg de matière daf**.
 
     $$
-    x_{ar} = x_{daf} \times 0{,}60
+    x_{ar} = x_{daf} \times (1 - w - a) = x_{daf} \times (1 - 0{,}35 - 0{,}05) = x_{daf} \times 0{,}60
     $$
 
     | | Humidité | Cendres | C | H | O |
     |---|---|---|---|---|---|
+    | Calcul | | | 50 × 0,60 | 5,5 × 0,60 | 44,5 × 0,60 |
     | % brut | 35 | 5 | 30 | 3,3 | 26,7 |
 
     Le total fait bien 100 %. L'H et l'O de l'eau ne sont pas comptés dans H et O : ils sont dans « humidité ».
@@ -74,7 +75,7 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
     Sans condensation, c'est le **PCI brut** :
 
     $$
-    PCI_{ar} = 20 \times 0{,}60 - 2{,}25 \times 0{,}35 = 12 - 0{,}79 = 11{,}2 \text{ MJ/kg brut}
+    PCI_{ar} = PCI_{daf}\,(1 - w - a) - L_v\,w = 20 \times 0{,}60 - 2{,}25 \times 0{,}35 = 12 - 0{,}79 = 11{,}2 \text{ MJ/kg brut}
     $$
 
     On perd presque la moitié du PCI daf : 40 % de la masse n'est pas combustible, et il faut évaporer l'eau.
@@ -84,9 +85,9 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
 ??? success "Correction"
     Pour 100 g de bois daf : 60 g de matières volatiles et **40 g de résidu carboné**.
 
-    Le résidu carboné contient : C = 0,75 × 40 = 30 g, H = 0,025 × 40 = 1 g, O = 0,225 × 40 = 9 g.
+    Le résidu carboné contient ($m_i = x_i \times m_{résidu}$) : C = 0,75 × 40 = 30 g, H = 0,025 × 40 = 1 g, O = 0,225 × 40 = 9 g.
 
-    Les matières volatiles, c'est **le bois moins le résidu** :
+    Les matières volatiles, c'est **le bois moins le résidu** : $m_{i,MV} = m_{i,bois} - m_{i,résidu}$, puis $n_i = m_i / M_i$ :
 
     | Élément | Bois (g) | Résidu (g) | MV (g) | Moles MV |
     |---|---|---|---|---|
@@ -95,7 +96,7 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
     | O | 44,5 | 9 | 35,5 | 2,219 |
     | **Total** | 100 | 40 | 60 | **8,385** |
 
-    Fractions molaires des MV : **C 19,9 %, H 53,7 %, O 26,5 %**, soit $\mathrm{CH_{2,7}O_{1,33}}$.
+    Fractions molaires des MV ($y_i = n_i / 8{,}385$) : **C 1,667 / 8,385 = 19,9 %, H 4,5 / 8,385 = 53,7 %, O 2,219 / 8,385 = 26,5 %**, soit $\mathrm{CH_{2,7}O_{1,33}}$.
 
     Les MV sont bien plus riches en O et H que le résidu : la pyrolyse « concentre » le carbone dans le résidu.
 
@@ -131,18 +132,18 @@ Toutes les valeurs sont en % de la masse brute, sauf les cendres.
 
 ??? success "Correction"
     $$
-    \dot m = \frac{20\,000 \text{ kW}}{15\,920 \text{ kJ/kg}} = 1{,}26 \text{ kg/s}
+    \dot m = \frac{P}{PCI_{ar}} = \frac{20\,000 \text{ kW}}{15\,920 \text{ kJ/kg}} = 1{,}26 \text{ kg/s}
     \qquad
-    \dot V = \frac{1{,}26}{300} = 4{,}2 \times 10^{-3} \text{ m³/s} \approx 15 \text{ m³/h}
+    \dot V = \frac{\dot m}{\rho_{vrac}} = \frac{1{,}26}{300} = 4{,}2 \times 10^{-3} \text{ m³/s} \approx 15 \text{ m³/h}
     $$
 
 ### 2. Stockage pour 2 semaines
 
 ??? success "Correction"
     $$
-    m = 1{,}256 \times 14 \times 86\,400 = 1{,}52 \times 10^{6} \text{ kg} \approx 1\,520 \text{ t}
+    m = \dot m \times t = 1{,}256 \times 14 \times 86\,400 = 1{,}52 \times 10^{6} \text{ kg} \approx 1\,520 \text{ t}
     \qquad
-    V = \frac{1{,}52 \times 10^{6}}{300} \approx 5\,100 \text{ m³}
+    V = \frac{m}{\rho_{vrac}} = \frac{1{,}52 \times 10^{6}}{300} \approx 5\,100 \text{ m³}
     $$
 
     C'est un silo d'environ 17 m × 17 m × 17 m : le stockage pèse lourd dans une chaufferie biomasse.
@@ -162,21 +163,23 @@ Toutes les valeurs sont en % de la masse brute, sauf les cendres.
     On assimile le résidu carboné au **carbone fixe**, pris comme du carbone pur :
 
     $$
-    \dot n_C = \frac{1{,}256 \times 0{,}1438 \times 1\,000}{12} = 15{,}1 \text{ mol/s}
+    \dot n_C = \frac{\dot m \times x_{CF} \times 1\,000}{M_C} = \frac{1{,}256 \times 0{,}1438 \times 1\,000}{12} = 15{,}1 \text{ mol/s}
     $$
 
     C + O₂ → CO₂ : il faut 15,1 mol/s d'O₂, soit :
 
     $$
-    \dot n_{air} = \frac{15{,}1}{0{,}21} = 71{,}7 \text{ mol/s}
+    \dot n_{air} = \frac{\dot n_{O_2}}{0{,}21} = \frac{15{,}1}{0{,}21} = 71{,}7 \text{ mol/s}
     \qquad
-    \dot m_{air} = \frac{15{,}1 \times 0{,}032}{0{,}232} = 2{,}08 \text{ kg/s} \;(\approx 1{,}6 \text{ Nm³/s})
+    \dot m_{air} = \frac{\dot n_{O_2} \times M_{O_2}}{0{,}232} = \frac{15{,}1 \times 0{,}032}{0{,}232} = 2{,}08 \text{ kg/s} \;(\approx 1{,}6 \text{ Nm³/s})
     $$
 
 ### 5. Air pour les matières volatiles
 
 ??? success "Correction"
     Matières volatiles = bois − carbone fixe. Pour 1 kg brut : C = 468 − 143,8 = 324,2 g ; H = 52,5 g ; O = 415,1 g ; S = 0,8 g.
+
+    Besoin en O₂ : $n_{O_2} = n_C + \dfrac{n_H}{4} + n_S - \dfrac{n_O}{2}$ (l'oxygène déjà présent dans le combustible réduit le besoin).
 
     | Élément | Moles par kg brut | O₂ nécessaire (mol) |
     |---|---|---|
@@ -187,12 +190,12 @@ Toutes les valeurs sont en % de la masse brute, sauf les cendres.
     | **Total** | | **27,2 mol O₂/kg** |
 
     $$
-    \dot n_{O_2} = 27{,}2 \times 1{,}256 = 34{,}2 \text{ mol/s}
+    \dot n_{O_2} = n_{O_2/kg} \times \dot m = 27{,}2 \times 1{,}256 = 34{,}2 \text{ mol/s}
     \qquad
-    \dot m_{air} = \frac{34{,}2 \times 0{,}032}{0{,}232} = 4{,}71 \text{ kg/s} \;(\approx 3{,}6 \text{ Nm³/s})
+    \dot m_{air} = \frac{\dot n_{O_2} \times M_{O_2}}{0{,}232} = \frac{34{,}2 \times 0{,}032}{0{,}232} = 4{,}71 \text{ kg/s} \;(\approx 3{,}6 \text{ Nm³/s})
     $$
 
-    **Vérification** : air total = 2,08 + 4,71 = 6,8 kg/s, soit 5,4 kg d'air par kg de bois. C'est l'ordre de grandeur habituel pour le bois. Les matières volatiles demandent **plus des deux tiers** de l'air : c'est pour ça qu'on injecte de l'air secondaire au-dessus de la grille.
+    **Vérification** : air total = 2,08 + 4,71 = 6,8 kg/s, soit 6,8 / 1,256 = 5,4 kg d'air par kg de bois. C'est l'ordre de grandeur habituel pour le bois. Les matières volatiles demandent **plus des deux tiers** de l'air : c'est pour ça qu'on injecte de l'air secondaire au-dessus de la grille.
 
 ## Exercice 3 : gazéification de charbon de bois
 
@@ -205,23 +208,23 @@ On gazéifie **500 g/s** de charbon de bois, assimilé à du carbone pur.
 
 ??? success "Correction"
     $$
-    \dot n_C = \frac{500}{12} = 41{,}67 \text{ mol/s}
+    \dot n_C = \frac{\dot m_C}{M_C} = \frac{500}{12} = 41{,}67 \text{ mol/s}
     $$
 
     Avec C + H₂O → CO + H₂, il faut 1 mol d'eau par mol de C :
 
     $$
-    \dot m_{H_2O} = 41{,}67 \times 18 = 750 \text{ g/s}
+    \dot m_{H_2O} = \dot n_{H_2O} \times M_{H_2O} = 41{,}67 \times 18 = 750 \text{ g/s}
     $$
 
 ### (b) Puissance thermique nécessaire
 
 ??? success "Correction"
     $$
-    P = 41{,}67 \times 118{,}5 = 4\,938 \text{ kW} \approx 4{,}9 \text{ MW}
+    P = \dot n_C \times \Delta H_r = 41{,}67 \times 118{,}5 = 4\,938 \text{ kW} \approx 4{,}9 \text{ MW}
     $$
 
-    La réaction est endothermique. En pratique, on brûle une partie du charbon : il en faudrait 4 938 / 393,5 = 12,5 mol/s, soit environ 150 g/s de plus.
+    La réaction est endothermique. En pratique, on brûle une partie du charbon : il en faudrait $n = P / \Delta H_{combustion} = 4\,938 / 393{,}5 = 12{,}5$ mol/s, soit $12{,}5 \times 12 = 150$ g/s de plus.
 
 ### (c) Composition et débit du syngaz
 
@@ -229,9 +232,9 @@ On gazéifie **500 g/s** de charbon de bois, assimilé à du carbone pur.
     On obtient 41,67 mol/s de CO et 41,67 mol/s de H₂ :
 
     - composition : **50 % CO, 50 % H₂** (en moles) ;
-    - débit molaire : 83,3 mol/s ;
-    - débit massique : 41,67 × (28 + 2) = **1 250 g/s** (= 500 + 750, la masse se conserve) ;
-    - débit volumique : 83,3 × 22,4 L = **1,87 Nm³/s**.
+    - débit molaire : $\dot n = \dot n_{CO} + \dot n_{H_2} = 41{,}67 + 41{,}67 = 83{,}3$ mol/s ;
+    - débit massique : $\dot m = \dot n_{CO} M_{CO} + \dot n_{H_2} M_{H_2}$ = 41,67 × (28 + 2) = **1 250 g/s** (= 500 + 750, la masse se conserve) ;
+    - débit volumique : $\dot V = \dot n \times V_m$ = 83,3 × 22,4 L = **1,87 Nm³/s**.
 
 ## Exercice 4 : son de riz
 
@@ -243,11 +246,13 @@ Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,
 ### (a) Carbone en fraction massique daf
 
 ??? success "Correction"
-    On le lit dans le tableau : **49,38 %**. Vérification : 47,40 / (1 − 0,04) = 49,38 %.
+    On le lit dans le tableau : **49,38 %**. Vérification : $x_{daf} = x_{sec} / (1 - a_{sec})$ = 47,40 / (1 − 0,04) = 49,38 %.
 
 ### (b) Carbone en fraction molaire daf
 
 ??? success "Correction"
+    Pour 100 g daf, $n_i = m_i / M_i$ :
+
     | Élément | % masse daf | Moles pour 100 g |
     |---|---|---|
     | C | 49,38 | 4,115 |
@@ -258,7 +263,7 @@ Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,
     | **Total** | | **12,957** |
 
     $$
-    y_C = \frac{4{,}115}{12{,}957} = 31{,}8 \%
+    y_C = \frac{n_C}{\sum n_i} = \frac{4{,}115}{12{,}957} = 31{,}8 \%
     $$
 
 ### (c) Carbone en fraction massique brute
@@ -302,23 +307,23 @@ Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,
 **Données** : besoins 134 Mtep/an. France 644 000 km², 31 % de forêt, 100 arbres/ha, 3 m³ par arbre en 30 ans. Bois sur pied : 1 200 kg/m³, humidité 80 %, cendres négligées. PCI daf = 18 000 kJ/kg. 1 tep = 41 868 MJ.
 
 ??? success "Correction"
-    **Surface de forêt** : 644 000 × 0,31 = 199 640 km² = 19,96 millions d'ha.
+    **Surface de forêt** : $S_{forêt} = S_{France} \times 0{,}31$ = 644 000 × 0,31 = 199 640 km² = 19,96 millions d'ha.
 
     **Production annuelle durable** (on ne prélève que ce qui pousse) :
 
     $$
-    \frac{19{,}96 \times 10^6 \times 100 \times 3}{30} = 2{,}0 \times 10^8 \text{ m³/an}
+    V = \frac{S_{forêt} \times N_{arbres/ha} \times V_{arbre}}{30 \text{ ans}} = \frac{19{,}96 \times 10^6 \times 100 \times 3}{30} = 2{,}0 \times 10^8 \text{ m³/an}
     $$
 
-    **Masse brute** : 2,0 × 10⁸ × 1 200 = 2,4 × 10¹¹ kg/an.
+    **Masse brute** : $m = V \times \rho$ = 2,0 × 10⁸ × 1 200 = 2,4 × 10¹¹ kg/an.
 
     **PCI brut** (humidité 80 %, cendres nulles) :
 
     $$
-    PCI_{ar} = 18 \times 0{,}20 - 2{,}25 \times 0{,}80 = 3{,}6 - 1{,}8 = 1{,}8 \text{ MJ/kg}
+    PCI_{ar} = PCI_{daf}\,(1 - w) - L_v\,w = 18 \times 0{,}20 - 2{,}25 \times 0{,}80 = 3{,}6 - 1{,}8 = 1{,}8 \text{ MJ/kg}
     $$
 
-    **Énergie** : 2,4 × 10¹¹ × 1,8 = 4,3 × 10¹¹ MJ = **10,3 Mtep**, soit **7,7 %** des besoins.
+    **Énergie** : $E = m \times PCI_{ar}$ = 2,4 × 10¹¹ × 1,8 = 4,3 × 10¹¹ MJ, soit 4,3 × 10¹¹ / 41 868 = **10,3 Mtep**. Part des besoins : 10,3 / 134 = **7,7 %**.
 
     Si on séchait le bois gratuitement (au soleil), on pourrait compter le PCI sec : 20,6 Mtep, soit 15 %.
 
@@ -332,6 +337,8 @@ Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,
 Rayonnement solaire : 1 200 kWh/m²/an. 1 ha = 10 000 m², 1 kWh = 3,6 MJ.
 
 ??? success "Correction"
+    Formules : photovoltaïque $E = G \times S \times \eta \times (1 - \text{pertes})$ ; cultures $E = m \times PCI \times \eta / 3{,}6$ (en MJ → kWh).
+
     | Filière | Calcul | kWhₑ/ha/an |
     |---|---|---|
     | **Photovoltaïque** (5 %, 20 % de pertes) | 1 200 × 10 000 × 0,05 × 0,80 | **480 000** |
@@ -355,27 +362,27 @@ Autonomie de 145 km = **780 Wh** stockés en H₂ à 300 bar. Chaîne : pulpe de
     **Hydrogène** :
 
     $$
-    E = 780 \times 3{,}6 = 2\,808 \text{ kJ}
+    E = E_{Wh} \times 3{,}6 = 780 \times 3{,}6 = 2\,808 \text{ kJ}
     \qquad
-    n_{H_2} = \frac{2\,808}{237} = 11{,}85 \text{ mol} \approx 23{,}9 \text{ g}
+    n_{H_2} = \frac{E}{\Delta G} = \frac{2\,808}{237} = 11{,}85 \text{ mol} \approx 23{,}9 \text{ g}
     $$
 
     **Volume à 300 bar et 15 °C** (gaz parfait) :
 
     $$
-    V = \frac{11{,}85 \times 8{,}314 \times 288{,}15}{300 \times 10^5} = 9{,}5 \times 10^{-4} \text{ m³} \approx 0{,}95 \text{ L}
+    V = \frac{n\,R\,T}{P} = \frac{11{,}85 \times 8{,}314 \times 288{,}15}{300 \times 10^5} = 9{,}5 \times 10^{-4} \text{ m³} \approx 0{,}95 \text{ L}
     $$
 
     **Méthane nécessaire** : CH₄ + 2 H₂O → CO₂ + 4 H₂, donc
 
     $$
-    n_{CH_4} = \frac{11{,}85}{4} = 2{,}96 \text{ mol} \approx 47 \text{ g} \approx 66 \text{ NL}
+    n_{CH_4} = \frac{n_{H_2}}{4} = \frac{11{,}85}{4} = 2{,}96 \text{ mol} \approx 47 \text{ g} \approx 66 \text{ NL}
     $$
 
 ??? success "Correction : masse de pulpe"
     **Données Phyllis n° 2292 (pulpe de pomme)** : humidité 5,7 %, cendres 2,64 % (brut). Analyse daf : C 50,99 %, H 8,67 %, O 39,99 %, N 1,00 %.
 
-    Pour 100 g daf : n = 50,99 / 12 = 4,249 ; a = 8,67 ; b = 39,99 / 16 = 2,499 (formule $\mathrm{CH_{2,04}O_{0,59}}$).
+    Pour 100 g daf ($n_i = m_i / M_i$) : n = 50,99 / 12 = 4,249 ; a = 8,67 ; b = 39,99 / 16 = 2,499 (formule $\mathrm{CH_{2,04}O_{0,59}}$).
 
     **Méthane stœchiométrique (PSM)** :
 
@@ -386,9 +393,9 @@ Autonomie de 145 km = **780 Wh** stockés en H₂ à 300 bar. Chaîne : pulpe de
     **Pulpe nécessaire** :
 
     $$
-    m_{daf} = \frac{2{,}96}{2{,}58} \times 100 = 115 \text{ g}
+    m_{daf} = \frac{n_{CH_4,besoin}}{PSM} \times 100 = \frac{2{,}96}{2{,}58} \times 100 = 115 \text{ g}
     \qquad
-    m_{brut} = \frac{115}{1 - 0{,}057 - 0{,}0264} = 125 \text{ g}
+    m_{brut} = \frac{m_{daf}}{1 - w - a} = \frac{115}{1 - 0{,}057 - 0{,}0264} = 125 \text{ g}
     $$
 
     Il faut au minimum **environ 125 g de pulpe** pour 145 km. C'est un minimum théorique : le PSM suppose que tout est digéré, et on a pris des rendements de 100 % pour la méthanisation, le reformage et la pile. En réalité, il en faudrait plusieurs fois plus.
@@ -423,7 +430,7 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
 
     - Très humide (63 %) et très chargée en cendres (41 % du sec) : PCI brut de 1,35 MJ/kg seulement. Brûlée telle quelle, elle produit à peine de quoi s'évaporer.
     - Chlore : risque de corrosion et de dioxines à la combustion.
-    - Le gisement est **minuscule** : 1,5 t sèche/an, soit environ 12 GJ (3,3 MWh). Pas d'installation dédiée possible.
+    - Le gisement est **minuscule** : 1,5 t sèche/an, soit $E = m_{sec} \times PCI_{sec}$ = 1 500 × 7,9 ≈ 12 GJ (12 000 / 3 600 ≈ 3,3 MWh). Pas d'installation dédiée possible.
 
     **Procédés possibles**
 
@@ -440,11 +447,11 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
 1 000 à 1 500 t de coques par an. On veut produire de l'**électricité**. Analyse sèche : cendres 8,25 %, MV 68 %, CF 23,8 %, N 3 %, PCI 17,9 MJ/kg sec.
 
 ??? success "Éléments de réponse"
-    **Ordre de grandeur** : 1 250 t × 17,9 GJ/t ≈ 22 400 GJ/an ≈ 6,2 GWh/an. Sur 8 000 h/an, cela fait environ **0,8 MW de combustible**.
+    **Ordre de grandeur** : $E = m \times PCI$ = 1 250 t × 17,9 GJ/t ≈ 22 400 GJ/an ≈ 6,2 GWh/an. Puissance $P = E / t$ = 6 200 MWh / 8 000 h ≈ **0,8 MW de combustible**.
 
     **Procédés possibles**
 
-    1. **Gazéification (grille fixe co-courant) + moteur à gaz** : bien adapté entre 0,1 et quelques MW. Rendement électrique de l'ordre de 20-25 %, soit environ **150-200 kWₑ**. Il faut nettoyer le syngaz (goudrons).
+    1. **Gazéification (grille fixe co-courant) + moteur à gaz** : bien adapté entre 0,1 et quelques MW. Rendement électrique de l'ordre de 20-25 %, soit $P_e = \eta_e \times P$ ≈ 0,2 à 0,25 × 800 kW ≈ **150-200 kWₑ**. Il faut nettoyer le syngaz (goudrons).
     2. **Combustion + cycle vapeur ou ORC**, en **cogénération** : la chaleur sert à la torréfaction des fèves, sur place. Solution robuste, mais une turbine à vapeur est peu efficace à cette taille.
     3. **Méthanisation** : peu adaptée, la biomasse est sèche et ligneuse.
 
@@ -460,7 +467,7 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
 100 t de marc par an. Humidité 60 %, PCI brut 2,76 MJ/kg, PCI sec 10,6 MJ/kg, cendres très faibles.
 
 ??? success "Éléments de réponse"
-    **Ordre de grandeur** : 100 t × 2,76 GJ/t ≈ 276 GJ ≈ **77 MWh/an** brut. C'est peu : environ 9 kW en continu.
+    **Ordre de grandeur** : $E = m \times PCI_{ar}$ = 100 t × 2,76 GJ/t ≈ 276 GJ ≈ 276 / 3,6 = **77 MWh/an** brut. C'est peu : $P = E / 8\,760$ h ≈ 9 kW en continu.
 
     **Procédés possibles**
 
@@ -481,7 +488,7 @@ DCO de 50 000 à 100 000 mg/L, pH 4 à 6, riches en **polyphénols** (inhibent l
     **Potentiel en méthane** avec la DCO (maximum théorique, 0,35 Nm³ de CH₄ par kg de DCO) :
 
     $$
-    50 \text{ à } 100 \text{ kg DCO/m³} \;\Rightarrow\; 17{,}5 \text{ à } 35 \text{ Nm³ CH₄ par m³ d'effluent}
+    V_{CH_4} = 0{,}35 \times DCO \qquad 0{,}35 \times (50 \text{ à } 100 \text{ kg DCO/m³}) \;\Rightarrow\; 17{,}5 \text{ à } 35 \text{ Nm³ CH₄ par m³ d'effluent}
     $$
 
     **Procédés possibles**

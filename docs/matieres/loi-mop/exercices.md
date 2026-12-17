@@ -199,8 +199,8 @@ Un département construit un collège. Au moment de signer le marché de MOE, l�
 
     1. Rémunération provisoire = part travaux de l’enveloppe × taux = 8 000 000 × 11 % = **880 000 € HT**.
     2. Rémunération définitive = coût prévisionnel définitif × taux = 8 600 000 × 11 % = **946 000 € HT**, fixée par **avenant** au marché de MOE après l’APD.
-    3. DET = 946 000 × 26 % = **245 960 € HT**.
-    4. Oui : un collège relève d’une compétence transférée au département, le 1 % est obligatoire. Base : 1 % HT du montant des travaux fixé à l’APD, soit 86 000 € HT. Vérifie dans ton cours les conditions de montant qui accompagnent cette règle.
+    3. DET = rémunération définitive × part de la mission DET = 946 000 × 26 % = **245 960 € HT**.
+    4. Oui : un collège relève d’une compétence transférée au département, le 1 % est obligatoire. Base : 1 % HT du montant des travaux fixé à l’APD, soit 1 % × 8 600 000 = 86 000 € HT. Vérifie dans ton cours les conditions de montant qui accompagnent cette règle.
 
 ### Cas 3 : le chantier de la piscine
 
