@@ -15,9 +15,15 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 1 h 30"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Les données de ces exercices sont **fictives**. Cherche avant d'ouvrir les corrections.
 
 ## Exercice 1 : les indicateurs d'un réseau de chaleur
+
+:material-timer-outline: Environ 20 min
+{ .duree }
 
 Sur une année, un réseau de chaleur a enregistré :
 
@@ -53,6 +59,9 @@ Calcule la chaleur produite, la part de la biomasse, la chaleur livrée, les per
 
 ## Exercice 2 : énergie et heures de marche
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 1. Un compteur indique 420 kW sur un quart d'heure. Quelle énergie ?
 2. Sur l'année, la chaudière gaz a produit de la chaleur pendant 6 200 quarts d'heure. Combien d'heures de marche ?
 
@@ -63,6 +72,9 @@ Calcule la chaleur produite, la part de la biomasse, la chaleur livrée, les per
     **2.** $6\,200 / 4 = 1\,550$ h de marche.
 
 ## Exercice 3 : saturation et jours en dépassement
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 La chaudière biomasse a une puissance maximale de 450 kW. Le seuil d'alerte est fixé à 10 700 kWh/jour. Voici l'énergie produite sur une semaine froide :
 
@@ -84,6 +96,9 @@ La chaudière biomasse a une puissance maximale de 450 kW. Le seuil d'alerte est
 
 ## Exercice 4 : un pic de pertes suspect
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 Un jour, la chaleur produite vaut 9 600 kWh et la chaleur livrée 8 200 kWh, alors que les pertes sont d'habitude autour de 7,5 %. Le seuil d'alerte est à 8 %. Que conclure, et que vérifier en premier ?
 
 ??? success "Correction"
@@ -95,6 +110,9 @@ Un jour, la chaleur produite vaut 9 600 kWh et la chaleur livrée 8 200 kWh, alo
     C'est bien au-dessus du seuil. Avant d'envoyer quelqu'un chercher une fuite, on vérifie les **données** : un pic isolé vient souvent d'une mesure manquante sur un compteur de sous-station (la chaleur livrée est alors sous-estimée). Si les compteurs sont bons, on inspecte le réseau.
 
 ## Exercice 5 : la facture d'un mois en HP / HC
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 Un bâtiment a un compteur général et plusieurs sous-compteurs. Sur le mois, le compteur général a enregistré 38 400 kWh en heures pleines et 9 600 kWh en heures creuses. Prix : 0,20 €/kWh en HP, 0,15 €/kWh en HC.
 
@@ -114,6 +132,9 @@ Un bâtiment a un compteur général et plusieurs sous-compteurs. Sur le mois, l
     **2.** Il a additionné **tous les compteurs**. Or le compteur général contient déjà les sous-compteurs : il faut filtrer sur le compteur général seulement (avec `CALCULATE` ou `FILTER`).
 
 ## Exercice 6 : les questions de l'oral
+
+:material-timer-outline: Environ 20 min
+{ .duree }
 
 Prépare une réponse de deux ou trois phrases à chaque question.
 

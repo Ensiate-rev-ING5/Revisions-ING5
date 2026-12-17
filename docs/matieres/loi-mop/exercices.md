@@ -16,9 +16,15 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 1 h 40"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Le contrôle comporte un QCM et une mise en situation : ces exercices suivent le même format. Fais-les sans regarder la fiche, puis ouvre les corrections.
 
 ## Exercice 1 : QCM (20 questions)
+
+:material-timer-outline: Environ 25 min
+{ .duree }
 
 Une seule bonne réponse par question, sauf mention « plusieurs réponses ». Le corrigé est en bas du QCM.
 
@@ -154,6 +160,9 @@ Une seule bonne réponse par question, sauf mention « plusieurs réponses ». L
 
 ### Cas 1 : la médiathèque de Valmont
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 La commune de Valmont (18 000 habitants) veut construire une médiathèque neuve de 2 000 m² (ERP de 3e catégorie). Le maire veut aller vite : il propose de confier les études et les travaux à une seule entreprise du BTP qu’il connaît bien, et de « voir le programme au fur et à mesure ». Les travaux sont estimés à 4,2 M€ HT.
 
 1. Le projet est-il soumis à la loi MOP ? Justifie.
@@ -176,6 +185,9 @@ La commune de Valmont (18 000 habitants) veut construire une médiathèque neuve
 
 ### Cas 2 : rémunération du maître d’œuvre
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Un département construit un collège. Au moment de signer le marché de MOE, l’enveloppe financière prévisionnelle est de 10 M€ HT, dont 8 M€ HT affectés aux travaux. Le taux de rémunération négocié est de 11 %. À l’APD, le coût prévisionnel définitif des travaux est de 8,6 M€ HT.
 
 1. Calcule la rémunération provisoire du MOE.
@@ -191,6 +203,9 @@ Un département construit un collège. Au moment de signer le marché de MOE, l�
     4. Oui : un collège relève d’une compétence transférée au département, le 1 % est obligatoire. Base : 1 % HT du montant des travaux fixé à l’APD, soit 86 000 € HT. Vérifie dans ton cours les conditions de montant qui accompagnent cette règle.
 
 ### Cas 3 : le chantier de la piscine
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 Une communauté d’agglomération fait construire une piscine en lots séparés. Pendant les terrassements, l’entreprise de gros œuvre tombe sur des vestiges archéologiques : 6 semaines d’arrêt. Ensuite, le prix de l’acier augmente fortement. À la fin, le lot carrelage présente des défauts d’aspect mais reste utilisable, et le lot menuiseries a des fenêtres qui ne ferment pas encore correctement, ce que l’entreprise peut corriger en 3 semaines.
 
@@ -210,6 +225,9 @@ Une communauté d’agglomération fait construire une piscine en lots séparés
 
 ### Cas 4 : délégation et organisation de la MOA
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Une petite commune sans service technique doit réhabiliter lourdement son école et y ajouter une extension. Une partie des travaux concerne aussi la voirie départementale devant l’école.
 
 1. Quelles formules la commune peut-elle utiliser pour se faire aider ? Pour chacune, dis ce que le tiers peut faire et ce qui reste à la commune.
@@ -228,6 +246,9 @@ Une petite commune sans service technique doit réhabiliter lourdement son écol
     4. Le MOA classe l’ouvrage (R2431-3) et peut le scinder en parties : réhabilitation de bâtiment pour l’école existante, construction neuve de bâtiment pour l’extension. Pour le concours, on applique la règle la plus contraignante : il est obligatoire si la partie neuve est la plus importante. Le contrat de MOE distingue les missions de chaque partie. La réhabilitation permet aussi de poursuivre le programme pendant l’avant-projet.
 
 ### Cas 5 : analyse d’un DCE et des offres
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 Tu es en alternance chez un MOE et tu relis le DCE d’un marché de travaux alloti avant publication.
 

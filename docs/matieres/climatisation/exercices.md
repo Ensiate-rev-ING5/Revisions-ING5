@@ -15,9 +15,15 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 3 h 45"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 6 viennent du podcast de révision, les exercices 7 à 12 de la fiche de cours, et l'exercice 13 est un cas complet tiré de notre étude de CTA.
 
 ## Exercice 1 : les grandeurs d'un air à 20 °C et 50 % HR
+
+:material-timer-outline: Environ 20 min
+{ .duree }
 
 À pression atmosphérique (101 325 Pa), calcule pour un air à 20 °C et 50 % HR : $P_{sat}$, $P_v$, $w$, $h$, $v$ et la température de rosée.
 
@@ -53,6 +59,9 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 6 vienn
 
 ## Exercice 2 : mélange de deux airs
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20 °C (7,3 g/kg ; 38,7 kJ/kg). Quel est l'état du mélange ?
 
 ??? success "Correction"
@@ -64,6 +73,9 @@ On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20
     Sur le diagramme, le point de mélange est aux 3/4 du segment en partant de l'air froid, vers 15 °C.
 
 ## Exercice 3 : batterie chaude et batterie froide
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 1. On chauffe 4 kg/s de ce mélange de 30,9 à 51,2 kJ/kg. Puissance de la batterie ?
 2. Une batterie froide traite 2 kg/s d'air à 30 °C / 50 % (13,4 g/kg ; 64,5 kJ/kg). Sa surface est à 10 °C (point saturé : 7,7 g/kg ; 29,4 kJ/kg) et son efficacité vaut 80 %. État de sortie, puissance et débit de condensats ?
@@ -86,6 +98,9 @@ On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20
 
 ## Exercice 4 : humidification
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 1. On injecte 2 g/kg de vapeur dans un air. Comment évoluent $h$ et $T$ ?
 2. Un humidificateur adiabatique d'efficacité 80 % traite un air à 30 °C / 30 % (8,0 g/kg). Sur la droite d'enthalpie constante, la saturation est atteinte vers 17,8 °C et 12,9 g/kg. État de sortie ?
 
@@ -96,6 +111,9 @@ On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20
     **2.** $w_2 = 8{,}0 + 0{,}8 \times (12{,}9 - 8{,}0) \approx 11{,}9$ g/kg, à enthalpie constante. L'air sort vers 20 °C : il s'est refroidi de 10 K en s'humidifiant.
 
 ## Exercice 5 : l'exercice type, soufflage d'été
+
+:material-timer-outline: Environ 25 min
+{ .duree }
 
 Un local est maintenu à 26 °C / 50 % HR ($w_L \approx 10{,}6$ g/kg ; $h_L \approx 53{,}1$ kJ/kg). Charges sensibles : $Q = 10$ kW. Apports d'eau : $\dot m_w = 2$ g/s. Température de soufflage : 16 °C. Calcule la pente de la droite de soufflage, le FCS, le point de soufflage et le débit soufflé.
 
@@ -125,6 +143,9 @@ Un local est maintenu à 26 °C / 50 % HR ($w_L \approx 10{,}6$ g/kg ; $h_L \app
 
 ## Exercice 6 : batterie chaude en hiver
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 On souffle 2 000 m³/h d'air neuf, à réchauffer de 35 K. Puissance de la batterie chaude ?
 
 ??? success "Correction"
@@ -134,6 +155,9 @@ On souffle 2 000 m³/h d'air neuf, à réchauffer de 35 K. Puissance de la batte
     $$
 
 ## Exercice 7 : charge de fluide d'un hôtel de 60 chambres
+
+:material-timer-outline: Environ 20 min
+{ .duree }
 
 Chambre la plus petite : 12 m², hauteur sous plafond 2,5 m, VMC 60 m³/h. 1 500 W de froid par chambre, 100 m de ligne liquide. QLMV du R410A : 0,42 kg/m³ ; LFL du R32 : 0,307 kg/m³ (unité intérieure prise à 2,5 m).
 
@@ -155,6 +179,9 @@ Compare trois solutions : 1 VRV en R410A, 3 VRV en R410A, plusieurs VRV en R32. 
 
 ## Exercice 8 : bureaux, régime d'eau 6/12 °C ou 10/16 °C
 
+:material-timer-outline: Environ 20 min
+{ .duree }
+
 Un immeuble compte 40 bureaux de 3 trames de 1,35 m sur 4 m de profondeur. On dimensionne avec le ratio de 70 W/m².
 
 Compare les régimes d'eau 6/12 °C et 10/16 °C (EER 3, 900 h/an, 0,18 €/kWh) : puissance installée, puissance absorbée, investissement et temps de retour. Les puissances et les prix des unités viennent du catalogue utilisé en cours.
@@ -172,6 +199,9 @@ Compare les régimes d'eau 6/12 °C et 10/16 °C (EER 3, 900 h/an, 0,18 €/kWh)
 
 ## Exercice 9 : récupération de chaleur sur 10 000 m³/h
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Air extrait à 22 °C, air extérieur à 6 °C, soufflage à 26 °C. Puissance de la batterie chaude sans récupérateur, puis avec un récupérateur à plaques d'efficacité 50 % ?
 
 ??? success "Correction"
@@ -188,6 +218,9 @@ Air extrait à 22 °C, air extérieur à 6 °C, soufflage à 26 °C. Puissance d
 
 ## Exercice 10 : distance d'absorption d'un humidificateur
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 Vitesse d'air 2 m/s, humidité relative après traitement 60 %. Quelle longueur de caisson faut-il ?
 
 ??? success "Correction"
@@ -199,6 +232,9 @@ Vitesse d'air 2 m/s, humidité relative après traitement 60 %. Quelle longueur 
     Si le caisson est plus court, il faut un séparateur de gouttes.
 
 ## Exercice 11 : hauteur de siphon
+
+:material-timer-outline: Environ 10 min
+{ .duree }
 
 La batterie est en dépression. Pression totale 1 196 Pa, pression dynamique 83 Pa. Hauteurs H1 et H2 du siphon ?
 
@@ -212,6 +248,9 @@ La batterie est en dépression. Pression totale 1 196 Pa, pression dynamique 83 
 
 ## Exercice 12 : captage sur un poste de brasage
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Brasage à l'argent : vitesse de captage 0,5 m/s, distance source/capteur 0,2 m. Compare une fente de 0,6 m avec collerette posée sur un plan et une bouche de 0,3 × 0,1 m sans collerette posée sur un plan.
 
 ??? success "Correction"
@@ -223,6 +262,9 @@ Brasage à l'argent : vitesse de captage 0,5 m/s, distance source/capteur 0,2 m.
     Le débit croît avec $X^2$ : rapprocher le capteur de la source est le moyen le plus efficace de réduire le débit.
 
 ## Exercice 13 : cas complet, CTA en air mélangé
+
+:material-timer-outline: Environ 45 min
+{ .duree }
 
 *Tiré de notre étude de traitement d'air (projet ING5).* Un local de bureaux est traité par une CTA en air mélangé. Pression : 100 000 Pa.
 

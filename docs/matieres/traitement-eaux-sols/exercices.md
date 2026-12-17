@@ -15,6 +15,9 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 4 h 50"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque question avant d'ouvrir la correction.
 
 !!! bug "Différences avec nos notes"
@@ -22,6 +25,9 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
     En refaisant les calculs, quatre résultats ne correspondent pas à nos notes de cours. Ils sont signalés par un encadré rouge **« Différence avec nos notes »**. Si le prof a donné une autre correction, c'est elle qui compte : corrige cette page.
 
 ## Exercice 1 : vitesse de chute de différentes particules
+
+:material-timer-outline: Environ 25 min
+{ .duree }
 
 *Cours du 1/10.* Calcule la vitesse de chute de particules de 0,1 mm de diamètre dans une eau à 10 °C ($\nu = 1{,}306 \times 10^{-6}$ m²/s, $\rho_{eau} = 1\,000$ kg/m³) : sable (2,65), matière organique (1,2), floc (1,004), graisse (0,93). Vérifie le régime.
 
@@ -58,6 +64,9 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
 
 ## Exercice 2 : diamètre équivalent
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 *Cours du 1/10, exemple 2.* Quel diamètre doit avoir une particule de matière organique pour tomber à la même vitesse qu'un grain de sable de 0,1 mm ?
 
 ??? success "Correction"
@@ -76,6 +85,9 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
 
 ## Exercice 3 : dureté de la Vittel
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ??? success "Correction"
@@ -91,6 +103,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     C'est bien au-dessus des 10 à 15 °F du cours : la Vittel est une eau très dure.
 
 ## Exercice 4 : du filtre pilote au filtre-presse
+
+:material-timer-outline: Environ 35 min
+{ .duree }
 
 *Cours du 16/11, exemple d'application 1.* Un filtre pilote de 0,1 m² filtre sous 0,8 bar une suspension à 20 °C ($\mu = 10^{-3}$ Pa·s) contenant 8 g de solide par kg de suspension. On relève notamment : 1,5 × 10⁻² m³ de filtrat à 20 s et 4 × 10⁻² m³ à 100 s (points de la partie droite de la courbe).
 
@@ -140,6 +155,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     Dans nos notes, la formule est écrite avec 0,8 × 10⁵ Pa, mais les résultats correspondent bien à 0,7 bar, la pression du filtre-presse.
 
 ## Exercice 5 : filtration de CaCO₃ sur filtre à plateaux
+
+:material-timer-outline: Environ 40 min
+{ .duree }
 
 *Cours du 14/12.* On filtre une suspension de carbonate de calcium à 20 °C ($\mu = 1{,}1 \times 10^{-3}$ Pa·s) sous $\Delta P = 5{,}5$ bar. La résistance du support est négligeable ($R_F = 0$), $\alpha = R_G = 1{,}33 \times 10^{11}$ m/kg et $W = 48$ kg/m³.
 
@@ -220,6 +238,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ## Exercice 6 : lit fluidisé de particules fines
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 *Cours du 16/12, problème 1.* Un lit de particules de sol quasi sphériques ($\phi = 0{,}999$, $d_p = 10$ µm, $\rho_p = 2\,560$ kg/m³) est fluidisé par de l'air à 70 °C et à pression atmosphérique.
 
 1. Calcule $U_{mf}$ (prendre $C_1 = 27{,}2$ et $C_2 = 0{,}0408$, constantes de Grace pour les particules fines).
@@ -278,6 +299,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ## Exercice 7 : séparer deux types de particules en lit fluidisé
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 *Traitement du sol, TD 2.* On veut trier des particules de sol traitées sèches et non traitées dans un lit fluidisé à l'air à 80 °C. Particules sphériques : $d_{p1} = 1{,}2$ mm, $\rho_{p1} = 250$ kg/m³ ; $d_{p2} = 2{,}8$ mm, $\rho_{p2} = 420$ kg/m³. $C_1 = 27{,}2$ et $C_2 = 0{,}041$, $Re_t = \sqrt{3\,Ar}$. Hauteurs : $Z_1 = 1{,}2$ m, $Z_2 = 0{,}8$ m.
 
 1. Calcule $U_{mf}$ pour les deux types de particules.
@@ -326,6 +350,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ## Exercice 8 : Umf avec l'équation d'Ergun
 
+:material-timer-outline: Environ 20 min
+{ .duree }
+
 *Traitement du sol, TD 2, question 5.* On fluidise des particules sphériques de 0,22 mm et de 2 400 kg/m³ avec de l'air ($\rho = 1{,}2$ kg/m³, $\mu = 1{,}9 \times 10^{-5}$ Pa·s). Calcule $U_{mf}$ pour une porosité de 0,48 en utilisant l'équation d'Ergun.
 
 ??? success "Correction (non corrigée en cours)"
@@ -349,6 +376,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     $$
 
 ## Exercice 9 : phytoremédiation d'un sol pollué au TCE
+
+:material-timer-outline: Environ 20 min
+{ .duree }
 
 *Cours du 14/12.* Un sol contient 2,47 t/ha de trichloroéthylène (TCE). La concentration dans l'eau du sol est de 100 mg/L. On plante 3 700 peupliers/ha, qui transpirent 2 274 L/arbre/an après 2-3 ans. Facteur de concentration : $FC = 0{,}74$.
 
@@ -379,6 +409,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 ## Exercice 10 : phytoremédiation d'un sol pollué aux métaux lourds
 
+:material-timer-outline: Environ 20 min
+{ .duree }
+
 *Traitement du sol, TD 1.* Quantité initiale de métaux lourds : 5,2 t/ha. Concentration dans l'eau du sol : 95 mg/L. 3 000 peupliers/ha, transpiration 2 800 L/arbre/an, $FC = 0{,}75$.
 
 1. Quantité extraite par an ?
@@ -406,6 +439,9 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     - Biomasse : les feuilles et le bois contiennent les métaux. Il ne faut pas les valoriser comme bois de chauffage ou compost ; ils doivent suivre une filière de déchets adaptée. La chute des feuilles peut aussi redéposer une partie des polluants en surface.
 
 ## Exercice 11 : partiel, tri de particules en lit fluidisé
+
+:material-timer-outline: Environ 45 min
+{ .duree }
 
 *Partiel d'entraînement « Traitement des sols » (2 h, calculatrice autorisée), problème 1.*
 

@@ -15,9 +15,15 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 1 h 20"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Cherche chaque question avant d'ouvrir la correction.
 
 ## Exercice 1 : moteur à gaz pour un réseau de chaleur
+
+:material-timer-outline: Environ 45 min
+{ .duree }
 
 **Données**
 
@@ -75,6 +81,9 @@ La cogénération est-elle « à haut rendement » ?
 
 ## Exercice 2 : chaudière de récupération sur turbine à gaz
 
+:material-timer-outline: Environ 20 min
+{ .duree }
+
 Une turbine à gaz rejette 20 kg/s de fumées à 500 °C. Une chaudière de récupération les refroidit à 150 °C. On prend $c_p = 1{,}1$ kJ/(kg·K).
 
 ??? success "Correction"
@@ -86,6 +95,9 @@ Une turbine à gaz rejette 20 kg/s de fumées à 500 °C. Une chaudière de réc
     On ne descend pas beaucoup plus bas que 120-150 °C en sortie, pour éviter la condensation acide dans la cheminée (sauf avec un condenseur prévu pour).
 
 ## Exercice 3 : passer en trigénération l'été
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 En été, la chaleur du moteur de l'exercice 1 (1,125 MW) alimente une machine à absorption de COP 0,7. Quelle puissance froid obtient-on ?
 
