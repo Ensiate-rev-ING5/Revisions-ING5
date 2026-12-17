@@ -223,7 +223,7 @@ $$
 Calcule les 12 taux, la moyenne par dimension, puis interprète.
 
 ??? success "Le cas résolu"
-    Exemple pour l'information des ingénieurs : moyenne $(2 + 3 + 2 + 1)/4 = 2$, taux $(2-1)/3 = 33\ \%$.
+    Exemple pour l'information des ingénieurs : moyenne $= \sum \text{réponses} / 4 = (2 + 3 + 2 + 1)/4 = 2$, puis $\text{Taux} = (\text{moyenne} - 1)/3 = (2-1)/3 = 33\ \%$.
 
     | Dimension | Ingénieurs (140) | Managers (20) | Administratif (30) | Moyenne simple | Moyenne pondérée par l'effectif |
     |---|---|---|---|---|---|
@@ -232,7 +232,7 @@ Calcule les 12 taux, la moyenne par dimension, puis interprète.
     | Adhésion | 50 % | 58 % | 58 % | 56 % | **52 %** |
     | Participation | 8 % | 50 % | 17 % | 25 % | **14 %** |
 
-    Moyenne pondérée de l'information : $(140 \times 33{,}3 + 20 \times 75 + 30 \times 66{,}7) / 190 = 43\ \%$.
+    Moyenne pondérée de l'information : $\dfrac{\sum N_i \times \text{Taux}_i}{\sum N_i} = (140 \times 33{,}3 + 20 \times 75 + 30 \times 66{,}7) / 190 = 43\ \%$.
 
     **À retenir :**
 
@@ -271,6 +271,8 @@ On le calcule **question par question** : la question la plus basse est le point
 | Je recommanderais ce mode de travail à un collègue | 12 | 16 | 12 |
 
 ??? success "Le cas résolu"
+    Pour chaque affirmation : % promoteurs = promoteurs / 40, % réfractaires = réfractaires / 40, puis $NPS = \%\,\text{promoteurs} - \%\,\text{réfractaires}$. Par exemple pour la première : $20/40 - 8/40 = 50 - 20 = +30$.
+
     | Affirmation | % promoteurs | % réfractaires | NPS |
     |---|---|---|---|
     | Comprendre pourquoi | 50 % | 20 % | **+30** |

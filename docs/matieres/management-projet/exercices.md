@@ -183,12 +183,12 @@ Pour chaque phrase, donne le niveau de résistance et ta réponse.
 Calcule le NPS. Que fais-tu ?
 
 ??? success "Correction"
-    - Réfractaires (0 à 6) : 1 + 3 + 2 + 4 = **10**, soit 50 %.
-    - Passifs (7 et 8) : 3 + 2 = 5, soit 25 % (ils ne comptent pas).
-    - Promoteurs (9 et 10) : 3 + 2 = **5**, soit 25 %.
+    - Réfractaires (0 à 6) : 1 + 3 + 2 + 4 = **10**, soit 10 / 20 = 50 %.
+    - Passifs (7 et 8) : 3 + 2 = 5, soit 5 / 20 = 25 % (ils ne comptent pas).
+    - Promoteurs (9 et 10) : 3 + 2 = **5**, soit 5 / 20 = 25 %.
 
     $$
-    NPS = 25 - 50 = -25
+    NPS = \%\,\text{promoteurs} - \%\,\text{réfractaires} = 25 - 50 = -25
     $$
 
     La formation est un **point faible**. Action : une formation complémentaire, avec un porteur et une date, puis **repasser le même questionnaire** un mois après pour vérifier l'effet.

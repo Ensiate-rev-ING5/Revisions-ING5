@@ -32,27 +32,27 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 6 vienn
     **Pression de vapeur saturante** (Cadiergues)
 
     $$
-    \log_{10} P_{sat} = \frac{7{,}625 \times 20}{241 + 20} + 2{,}7877 = 3{,}372 \quad \Rightarrow \quad P_{sat} \approx 2\,355 \text{ Pa}
+    \log_{10} P_{sat} = \frac{7{,}625\,T}{241 + T} + 2{,}7877 = \frac{7{,}625 \times 20}{241 + 20} + 2{,}7877 = 3{,}372 \quad \Rightarrow \quad P_{sat} \approx 2\,355 \text{ Pa}
     $$
 
-    **Pression de vapeur** : $P_v = 0{,}5 \times 2\,355 \approx 1\,178$ Pa.
+    **Pression de vapeur** : $P_v = HR \times P_{sat} = 0{,}5 \times 2\,355 \approx 1\,178$ Pa.
 
     **Humidité absolue**
 
     $$
-    w = 0{,}622 \times \frac{1\,178}{101\,325 - 1\,178} \approx 0{,}0073 \text{ kg/kg AS} = 7{,}3 \text{ g/kg AS}
+    w = 0{,}622 \times \frac{P_v}{P - P_v} = 0{,}622 \times \frac{1\,178}{101\,325 - 1\,178} \approx 0{,}0073 \text{ kg/kg AS} = 7{,}3 \text{ g/kg AS}
     $$
 
     **Enthalpie**
 
     $$
-    h = 1{,}006 \times 20 + 0{,}0073 \times (2\,500 + 1{,}826 \times 20) \approx 38{,}7 \text{ kJ/kg AS}
+    h = 1{,}006\,T + w\,(2\,500 + 1{,}826\,T) = 1{,}006 \times 20 + 0{,}0073 \times (2\,500 + 1{,}826 \times 20) \approx 38{,}7 \text{ kJ/kg AS}
     $$
 
     **Volume spécifique**
 
     $$
-    v = 462 \times (0{,}622 + 0{,}0073) \times \frac{293}{101\,325} \approx 0{,}84 \text{ m}^3/\text{kg AS}
+    v = 462 \times (0{,}622 + w) \times \frac{T_K}{P} = 462 \times (0{,}622 + 0{,}0073) \times \frac{293}{101\,325} \approx 0{,}84 \text{ m}^3/\text{kg AS}
     $$
 
     **Rosée** : on cherche $T$ tel que $P_{sat}(T) = 1\,178$ Pa, ce qui donne $T_{rosée} \approx 9$ °C.
@@ -67,7 +67,7 @@ On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20
 ??? success "Correction"
 
     $$
-    w_m = \frac{1 \times 3{,}0 + 3 \times 7{,}3}{4} = 6{,}2 \text{ g/kg} \qquad h_m = \frac{1 \times 7{,}6 + 3 \times 38{,}7}{4} = 30{,}9 \text{ kJ/kg}
+    w_m = \frac{\dot m_1 w_1 + \dot m_2 w_2}{\dot m_1 + \dot m_2} = \frac{1 \times 3{,}0 + 3 \times 7{,}3}{4} = 6{,}2 \text{ g/kg} \qquad h_m = \frac{\dot m_1 h_1 + \dot m_2 h_2}{\dot m_1 + \dot m_2} = \frac{1 \times 7{,}6 + 3 \times 38{,}7}{4} = 30{,}9 \text{ kJ/kg}
     $$
 
     Sur le diagramme, le point de mélange est aux 3/4 du segment en partant de l'air froid, vers 15 °C.
@@ -82,18 +82,18 @@ On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20
 
 ??? success "Correction"
 
-    **1.** $Q = 4 \times (51{,}2 - 30{,}9) \approx 81$ kW, à $w$ constant.
+    **1.** $Q = \dot m\,(h_2 - h_1) = 4 \times (51{,}2 - 30{,}9) \approx 81$ kW, à $w$ constant.
 
     **2.** Avec $E = 0{,}8$ :
 
     $$
-    w_2 = 13{,}4 - 0{,}8 \times (13{,}4 - 7{,}7) \approx 8{,}8 \text{ g/kg} \qquad h_2 = 64{,}5 - 0{,}8 \times (64{,}5 - 29{,}4) \approx 36{,}4 \text{ kJ/kg}
+    w_2 = w_1 - E\,(w_1 - w_{bat}) = 13{,}4 - 0{,}8 \times (13{,}4 - 7{,}7) \approx 8{,}8 \text{ g/kg} \qquad h_2 = h_1 - E\,(h_1 - h_{bat}) = 64{,}5 - 0{,}8 \times (64{,}5 - 29{,}4) \approx 36{,}4 \text{ kJ/kg}
     $$
 
     Sortie vers 14 °C.
 
     $$
-    Q = 2 \times (64{,}5 - 36{,}4) \approx 56 \text{ kW} \qquad \text{condensats} = 2 \times (13{,}4 - 8{,}8) \approx 9 \text{ g/s}
+    Q = \dot m\,(h_1 - h_2) = 2 \times (64{,}5 - 36{,}4) \approx 56 \text{ kW} \qquad \dot m_{cond} = \dot m\,(w_1 - w_2) = 2 \times (13{,}4 - 8{,}8) \approx 9 \text{ g/s}
     $$
 
 ## Exercice 4 : humidification
@@ -106,9 +106,9 @@ On mélange 1 kg/s d'air à 0 °C (3,0 g/kg ; 7,6 kJ/kg) avec 3 kg/s d'air à 20
 
 ??? success "Correction"
 
-    **1.** $\Delta h = 0{,}002 \times 2\,675 \approx +5{,}4$ kJ/kg. La température reste quasi constante : c'est une humidification isotherme.
+    **1.** $\Delta h = \Delta w \times h_{vapeur} = 0{,}002 \times 2\,675 \approx +5{,}4$ kJ/kg. La température reste quasi constante : c'est une humidification isotherme.
 
-    **2.** $w_2 = 8{,}0 + 0{,}8 \times (12{,}9 - 8{,}0) \approx 11{,}9$ g/kg, à enthalpie constante. L'air sort vers 20 °C : il s'est refroidi de 10 K en s'humidifiant.
+    **2.** $w_2 = w_1 + E\,(w_{sat} - w_1) = 8{,}0 + 0{,}8 \times (12{,}9 - 8{,}0) \approx 11{,}9$ g/kg, à enthalpie constante. L'air sort vers 20 °C : il s'est refroidi de 10 K en s'humidifiant.
 
 ## Exercice 5 : l'exercice type, soufflage d'été
 
@@ -125,10 +125,10 @@ Un local est maintenu à 26 °C / 50 % HR ($w_L \approx 10{,}6$ g/kg ; $h_L \app
     \gamma = \frac{Q + \dot m_w\,h_w}{\dot m_w} = \frac{10 + 0{,}002 \times 2\,550}{0{,}002} = 7\,550 \text{ kJ/kg}
     $$
 
-    **2. Facteur de chaleur sensible** : la charge latente vaut $0{,}002 \times 2\,500 = 5$ kW, donc
+    **2. Facteur de chaleur sensible** : la charge latente vaut $Q_L = \dot m_w \times L_v = 0{,}002 \times 2\,500 = 5$ kW, donc
 
     $$
-    FCS = \frac{10}{10 + 5} = 0{,}67
+    FCS = \frac{Q_S}{Q_S + Q_L} = \frac{10}{10 + 5} = 0{,}67
     $$
 
     **3. Point de soufflage** : sur la droite issue du local, à 16 °C : $w_{sf} \approx 8{,}5$ g/kg et $h_{sf} \approx 37{,}7$ kJ/kg (environ 75 % HR).
@@ -136,7 +136,7 @@ Un local est maintenu à 26 °C / 50 % HR ($w_L \approx 10{,}6$ g/kg ; $h_L \app
     **4. Débit soufflé**
 
     $$
-    \dot m_{sf} = \frac{Q + \dot m_w\,h_w}{h_L - h_{sf}} = \frac{15{,}1}{53{,}1 - 37{,}7} \approx 0{,}98 \text{ kg/s} \qquad q_v \approx 0{,}98 \times 0{,}84 \times 3\,600 \approx 3\,000 \text{ m}^3/\text{h}
+    \dot m_{sf} = \frac{Q + \dot m_w\,h_w}{h_L - h_{sf}} = \frac{15{,}1}{53{,}1 - 37{,}7} \approx 0{,}98 \text{ kg/s} \qquad q_v = \dot m_{sf} \times v \times 3\,600 \approx 0{,}98 \times 0{,}84 \times 3\,600 \approx 3\,000 \text{ m}^3/\text{h}
     $$
 
     **5. Vérification** : l'écart de soufflage de 10 K convient à un diffuseur plafonnier (≤ 12 K), pas à une bouche murale (&lt; 8 K). Il reste à vérifier que le débit d'air neuf réglementaire est assuré.
@@ -151,7 +151,7 @@ On souffle 2 000 m³/h d'air neuf, à réchauffer de 35 K. Puissance de la batte
 ??? success "Correction"
 
     $$
-    Q_{bc} = 1{,}2 \times \frac{2\,000}{3\,600} \times 1{,}006 \times 35 \approx 23{,}5 \text{ kW}
+    Q_{bc} = \rho \times \frac{q_v}{3\,600} \times c_p \times \Delta T = 1{,}2 \times \frac{2\,000}{3\,600} \times 1{,}006 \times 35 \approx 23{,}5 \text{ kW}
     $$
 
 ## Exercice 7 : charge de fluide d'un hôtel de 60 chambres
@@ -164,6 +164,8 @@ Chambre la plus petite : 12 m², hauteur sous plafond 2,5 m, VMC 60 m³/h. 1 500
 Compare trois solutions : 1 VRV en R410A, 3 VRV en R410A, plusieurs VRV en R32. Faut-il des sécurités supplémentaires ?
 
 ??? success "Correction"
+
+    Formules utilisées : $M_{max} = QLMV \times (V_{local} + q_{VMC}/4)$ pour le R410A (où $q_{VMC}/4$ compte le renouvellement d'air), $M_{max} = 2{,}5 \times LFL^{1{,}25} \times h_0 \times \sqrt{S}$ pour le R32, et charge totale = charge usine + charge de la ligne liquide (longueur × charge par mètre) + compléments. On compare la charge totale à $M_{max}$.
 
     | Cas | Mmax | Puissance et modèle | Charge totale | Conclusion |
     | --- | --- | --- | --- | --- |
@@ -188,14 +190,16 @@ Compare les régimes d'eau 6/12 °C et 10/16 °C (EER 3, 900 h/an, 0,18 €/kWh)
 
 ??? success "Correction"
 
-    **Besoin par bureau** : $S = 4{,}05 \times 4 = 16{,}2$ m², donc $P = 16{,}2 \times 70 = 1\,134$ W. On choisit dans le catalogue l'unité qui couvre ce besoin dans chaque régime d'eau.
+    **Besoin par bureau** : $S = (3 \times 1{,}35) \times 4 = 16{,}2$ m², donc $P = S \times \text{ratio} = 16{,}2 \times 70 = 1\,134$ W. On choisit dans le catalogue l'unité qui couvre ce besoin dans chaque régime d'eau.
+
+    Formules : $P_{inst} = N \times P_{unité}$, $P_{abs} = P_{inst} / EER$, investissement $= N \times \text{prix unité} + \text{groupe}$.
 
     | Régime d'eau | Puissance froid installée | Pabs groupe (EER 3) | Investissement |
     | --- | --- | --- | --- |
     | 6/12 °C | 1 440 W × 40 = 57,6 kW | 57,6 / 3 = 19,2 kW | 40 × 829 € + 15 289 € = 48 449 € |
     | 10/16 °C | 1 260 W × 40 = 50,4 kW | 50,4 / 3 = 16,8 kW | 40 × 864 € + 14 756 € = 49 316 € |
 
-    Économie = (19,2 − 16,8) × 900 h × 0,18 €/kWh = **389 €/an** ; RSI = (49 316 − 48 449) / 389 ≈ **2,2 ans**. Le régime 10/16 °C (sans déshumidification) consomme moins.
+    Économie $= \Delta P_{abs} \times t \times \text{prix}$ = (19,2 − 16,8) × 900 h × 0,18 €/kWh = **389 €/an** ; RSI $= \Delta\text{investissement} / \text{économie}$ = (49 316 − 48 449) / 389 ≈ **2,2 ans**. Le régime 10/16 °C (sans déshumidification) consomme moins.
 
 ## Exercice 9 : récupération de chaleur sur 10 000 m³/h
 
@@ -206,15 +210,15 @@ Air extrait à 22 °C, air extérieur à 6 °C, soufflage à 26 °C. Puissance d
 
 ??? success "Correction"
 
-    **Sans récupération** : $P = 10\,000 \times 1{,}2 \times (26 - 6) / 3\,600 \approx 66$ kW.
+    **Sans récupération** : $P = \dfrac{q_v \times \rho \times (T_{sf} - T_{ext})}{3\,600} = 10\,000 \times 1{,}2 \times (26 - 6) / 3\,600 \approx 66$ kW.
 
-    **Avec récupération à 50 %** : l'air neuf gagne $0{,}5 \times (22 - 6) = 8$ K et sort à 14 °C.
+    **Avec récupération à 50 %** : l'air neuf gagne $\Delta T = \varepsilon\,(T_{extrait} - T_{ext}) = 0{,}5 \times (22 - 6) = 8$ K et sort à 14 °C.
 
     $$
-    P = \frac{10\,000 \times 1{,}2 \times (26 - 14)}{3\,600} = 40 \text{ kW}
+    P = \frac{q_v \times \rho \times (T_{sf} - T_{récup})}{3\,600} = \frac{10\,000 \times 1{,}2 \times (26 - 14)}{3\,600} = 40 \text{ kW}
     $$
 
-    Économie : 26 kWh par heure de fonctionnement (environ 39 %).
+    Économie : $66 - 40 = 26$ kWh par heure de fonctionnement, soit $26 / 66 \approx 39$ %.
 
 ## Exercice 10 : distance d'absorption d'un humidificateur
 
@@ -226,7 +230,7 @@ Vitesse d'air 2 m/s, humidité relative après traitement 60 %. Quelle longueur 
 ??? success "Correction"
 
     $$
-    D = 2 \times \left[0{,}15 + 0{,}18 \times \frac{100}{100 - 60}\right] = 2 \times (0{,}15 + 0{,}45) = 1{,}2 \text{ m}
+    D = v \times \left[0{,}15 + 0{,}18 \times \frac{100}{100 - HR}\right] = 2 \times \left[0{,}15 + 0{,}18 \times \frac{100}{100 - 60}\right] = 2 \times (0{,}15 + 0{,}45) = 1{,}2 \text{ m}
     $$
 
     Si le caisson est plus court, il faut un séparateur de gouttes.
@@ -241,10 +245,10 @@ La batterie est en dépression. Pression totale 1 196 Pa, pression dynamique 83 
 ??? success "Correction"
 
     $$
-    p_{statique} = 1\,196 - 83 = 1\,113 \text{ Pa} = \frac{1\,113}{9{,}81} \approx 113 \text{ mmCE}
+    p_{statique} = p_{totale} - p_{dynamique} = 1\,196 - 83 = 1\,113 \text{ Pa} = \frac{1\,113}{9{,}81} \approx 113 \text{ mmCE}
     $$
 
-    $H_1 > 113 + 15$ : on retient **H1 = 130 mm** et **H2 = 65 mm** ($> p/2$). Prendre la pression avec les filtres encrassés.
+    $H_1 > p_{statique} + 15$ mm $= 113 + 15 = 128$ mm, et $H_2 > p_{statique}/2 = 57$ mm : on retient **H1 = 130 mm** et **H2 = 65 mm** ($> p/2$). Prendre la pression avec les filtres encrassés.
 
 ## Exercice 12 : captage sur un poste de brasage
 
@@ -255,9 +259,9 @@ Brasage à l'argent : vitesse de captage 0,5 m/s, distance source/capteur 0,2 m.
 
 ??? success "Correction"
 
-    **Fente** : $Q = 1{,}6 \times 0{,}6 \times 0{,}2 \times 0{,}5 = 0{,}096$ m³/s ≈ **346 m³/h**.
+    **Fente avec collerette sur un plan** : $Q = 1{,}6\,L\,X\,V = 1{,}6 \times 0{,}6 \times 0{,}2 \times 0{,}5 = 0{,}096$ m³/s ≈ **346 m³/h**.
 
-    **Bouche** : $Q = 0{,}75 \times (5 \times 0{,}2^2 + 0{,}03) \times 0{,}5 \approx 0{,}086$ m³/s ≈ **310 m³/h**.
+    **Bouche sans collerette sur un plan** : $Q = 0{,}75\,V\,(5X^2 + A)$ avec $A = 0{,}3 \times 0{,}1 = 0{,}03$ m², soit $Q = 0{,}75 \times (5 \times 0{,}2^2 + 0{,}03) \times 0{,}5 \approx 0{,}086$ m³/s ≈ **310 m³/h**.
 
     Le débit croît avec $X^2$ : rapprocher le capteur de la source est le moyen le plus efficace de réduire le débit.
 
@@ -283,7 +287,7 @@ Brasage à l'argent : vitesse de captage 0,5 m/s, distance source/capteur 0,2 m.
     **1. Été**
 
     $$
-    \gamma = \frac{H}{\dot m_w} = \frac{4}{0{,}2 \times 10^{-3}} = 20\,000 \text{ kJ/kg} \qquad t_S = 25 - 8 = 17 \text{ °C}
+    \gamma = \frac{H}{\dot m_w} = \frac{4}{0{,}2 \times 10^{-3}} = 20\,000 \text{ kJ/kg} \qquad t_S = t_A - \Delta T_{sf} = 25 - 8 = 17 \text{ °C}
     $$
 
     Sur la droite de soufflage à 17 °C : $w_S = 9{,}52$ g/kg, $h_S = 41{,}2$ kJ/kg (78 % HR).
@@ -292,25 +296,31 @@ Brasage à l'argent : vitesse de captage 0,5 m/s, distance source/capteur 0,2 m.
     q_m = \frac{H}{h_A - h_S} = \frac{4}{50{,}59 - 41{,}21} = 0{,}426 \text{ kg/s} \approx 1\,300 \text{ m}^3/\text{h}
     $$
 
-    Vérification : $0{,}426 \times (9{,}99 - 9{,}52) = 0{,}20$ g/s.
+    Vérification : $\dot m_w = q_m\,(w_A - w_S) = 0{,}426 \times (9{,}99 - 9{,}52) = 0{,}20$ g/s.
 
-    **2. Air neuf** : $x = 0{,}1 / 0{,}426 = 23{,}5$ %. C'est ce débit, et pas le débit total, qui fixe la qualité de l'air : il ne doit jamais être réduit.
+    **2. Air neuf** : $x = q_{m,AN} / q_m = 0{,}1 / 0{,}426 = 23{,}5$ %. C'est ce débit, et pas le débit total, qui fixe la qualité de l'air : il ne doit jamais être réduit.
 
     **3. Hiver**
 
     $$
-    h_S = 38{,}75 - \frac{-2}{0{,}426} = 43{,}4 \text{ kJ/kg} \qquad w_S = 7{,}34 - \frac{0{,}2}{0{,}426} = 6{,}87 \text{ g/kg}
+    h_S = h_A - \frac{H}{q_m} = 38{,}75 - \frac{-2}{0{,}426} = 43{,}4 \text{ kJ/kg} \qquad w_S = w_A - \frac{\dot m_w}{q_m} = 7{,}34 - \frac{0{,}2}{0{,}426} = 6{,}87 \text{ g/kg}
     $$
 
     Soufflage à 25,8 °C, 33 % HR. Mélange :
 
     $$
-    w_M = 0{,}235 \times 2{,}26 + 0{,}765 \times 7{,}34 = 6{,}15 \text{ g/kg} \qquad h_M = 29{,}8 \text{ kJ/kg}
+    w_M = x\,w_E + (1 - x)\,w_A = 0{,}235 \times 2{,}26 + 0{,}765 \times 7{,}34 = 6{,}15 \text{ g/kg}
+    $$
+
+    $$
+    h_M = x\,h_E + (1 - x)\,h_A = 0{,}235 \times 0{,}6 + 0{,}765 \times 38{,}75 = 29{,}8 \text{ kJ/kg}
     $$
 
     Le mélange est à 14,2 °C et 61 % HR. Le segment entre l'air extérieur et l'air intérieur reste sous la courbe de saturation : pas de brouillard dans le caisson.
 
     **4. Puissances**
+
+    Formules : puissance d'une batterie $P = q_m\,|\Delta h|$, débit d'eau (condensats ou vapeur) $\dot m = q_m\,|\Delta w|$, mélange $h_M = x\,h_E + (1-x)\,h_A$.
 
     | Élément | Calcul | Résultat |
     | --- | --- | --- |

@@ -40,22 +40,22 @@ Calcule la chaleur produite, la part de la biomasse, la chaleur livrée, les per
 ??? success "Correction"
 
     $$
-    E_{produite} = 2\,150\,000 + 190\,000 = 2\,340\,000 \text{ kWh}
+    E_{produite} = E_{bio} + E_{gaz} = 2\,150\,000 + 190\,000 = 2\,340\,000 \text{ kWh}
     $$
 
     $$
-    \text{Part}_{biomasse} = \frac{2\,150\,000}{2\,340\,000} = 91{,}9\ \%
+    \text{Part}_{biomasse} = \frac{E_{bio}}{E_{produite}} = \frac{2\,150\,000}{2\,340\,000} = 91{,}9\ \%
     $$
 
     $$
-    E_{livrée} = 1\,450\,000 + 380\,000 + 330\,000 = 2\,160\,000 \text{ kWh}
+    E_{livrée} = E_{log} + E_{col} + E_{pis} = 1\,450\,000 + 380\,000 + 330\,000 = 2\,160\,000 \text{ kWh}
     $$
 
     $$
-    \text{Pertes} = \frac{2\,340\,000 - 2\,160\,000}{2\,340\,000} = \frac{180\,000}{2\,340\,000} = 7{,}7\ \%
+    \text{Pertes} = \frac{E_{produite} - E_{livrée}}{E_{produite}} = \frac{2\,340\,000 - 2\,160\,000}{2\,340\,000} = \frac{180\,000}{2\,340\,000} = 7{,}7\ \%
     $$
 
-    Répartition de la chaleur livrée : logements 67,1 %, collège 17,6 %, piscine 15,3 %.
+    Répartition : $\text{Part}_i = E_i / E_{livrée}$, soit logements 1 450 000 / 2 160 000 = 67,1 %, collège 380 000 / 2 160 000 = 17,6 %, piscine 330 000 / 2 160 000 = 15,3 %.
 
 ## Exercice 2 : énergie et heures de marche
 
@@ -67,9 +67,9 @@ Calcule la chaleur produite, la part de la biomasse, la chaleur livrée, les per
 
 ??? success "Correction"
 
-    **1.** $E = 420 \times 0{,}25 = 105$ kWh.
+    **1.** $E = P \times \Delta t = 420 \times 0{,}25 = 105$ kWh (un quart d'heure = 0,25 h).
 
-    **2.** $6\,200 / 4 = 1\,550$ h de marche.
+    **2.** $t = N_{quarts} \times 0{,}25 = N_{quarts} / 4 = 6\,200 / 4 = 1\,550$ h de marche.
 
 ## Exercice 3 : saturation et jours en dépassement
 
@@ -88,7 +88,7 @@ La chaudière biomasse a une puissance maximale de 450 kW. Le seuil d'alerte est
 
 ??? success "Correction"
 
-    **1.** $450 \times 24 = 10\,800$ kWh/jour.
+    **1.** $E_{max} = P_{max} \times 24\ \text{h} = 450 \times 24 = 10\,800$ kWh/jour.
 
     **2.** Lundi, mercredi, vendredi et dimanche : **4 jours** au-dessus de 10 700 kWh.
 
@@ -104,7 +104,7 @@ Un jour, la chaleur produite vaut 9 600 kWh et la chaleur livrée 8 200 kWh, alo
 ??? success "Correction"
 
     $$
-    \text{Pertes} = \frac{9\,600 - 8\,200}{9\,600} = 14{,}6\ \%
+    \text{Pertes} = \frac{E_{produite} - E_{livrée}}{E_{produite}} = \frac{9\,600 - 8\,200}{9\,600} = 14{,}6\ \%
     $$
 
     C'est bien au-dessus du seuil. Avant d'envoyer quelqu'un chercher une fuite, on vérifie les **données** : un pic isolé vient souvent d'une mesure manquante sur un compteur de sous-station (la chaleur livrée est alors sous-estimée). Si les compteurs sont bons, on inspecte le réseau.
@@ -124,10 +124,10 @@ Un bâtiment a un compteur général et plusieurs sous-compteurs. Sur le mois, l
     **1.**
 
     $$
-    38\,400 \times 0{,}20 + 9\,600 \times 0{,}15 = 7\,680 + 1\,440 = 9\,120 \text{ € HT}
+    C = E_{HP} \times p_{HP} + E_{HC} \times p_{HC} = 38\,400 \times 0{,}20 + 9\,600 \times 0{,}15 = 7\,680 + 1\,440 = 9\,120 \text{ € HT}
     $$
 
-    Les heures pleines représentent $38\,400 / 48\,000 = 80$ % de l'énergie. C'est un coût d'énergie seul, hors abonnement et hors taxes.
+    Les heures pleines représentent $E_{HP} / (E_{HP} + E_{HC}) = 38\,400 / 48\,000 = 80$ % de l'énergie. C'est un coût d'énergie seul, hors abonnement et hors taxes.
 
     **2.** Il a additionné **tous les compteurs**. Or le compteur général contient déjà les sous-compteurs : il faut filtrer sur le compteur général seulement (avec `CALCULATE` ou `FILTER`).
 

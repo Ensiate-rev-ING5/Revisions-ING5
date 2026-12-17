@@ -47,24 +47,30 @@ Calcule la puissance du combustible, la puissance thermique récupérée et le r
     $$
 
     $$
-    \eta_g = 0{,}40 + 0{,}45 = 85\ \%
+    \eta_g = \eta_e + \eta_{th} = 0{,}40 + 0{,}45 = 85\ \%
     $$
 
 ### Question 2 : énergies annuelles
 
 ??? success "Correction"
 
-    |  | Calcul | Résultat |
-    | --- | --- | --- |
-    | Électricité | 1 × 6 000 | 6 000 MWh |
-    | Chaleur | 1,125 × 6 000 | 6 750 MWh |
-    | Gaz consommé | 2,5 × 6 000 | 15 000 MWh PCI |
+    Formule : énergie annuelle = puissance × durée de fonctionnement, $E = P \times t$.
+
+    |  | Formule | Calcul | Résultat |
+    | --- | --- | --- | --- |
+    | Électricité | $E_e = P_e \times t$ | 1 × 6 000 | 6 000 MWh |
+    | Chaleur | $E_{th} = P_{th} \times t$ | 1,125 × 6 000 | 6 750 MWh |
+    | Gaz consommé | $E_f = P_f \times t$ | 2,5 × 6 000 | 15 000 MWh PCI |
 
 ### Question 3 : économie d'énergie primaire
 
 La cogénération est-elle « à haut rendement » ?
 
 ??? success "Correction"
+
+    $$
+    PES = 1 - \frac{1}{\dfrac{\eta_{th}}{\eta_{ref,th}} + \dfrac{\eta_e}{\eta_{ref,e}}}
+    $$
 
     $$
     PES = 1 - \frac{1}{\dfrac{0{,}45}{0{,}90} + \dfrac{0{,}40}{0{,}53}} = 1 - \frac{1}{0{,}500 + 0{,}755} = 1 - \frac{1}{1{,}255} = 0{,}203
@@ -74,10 +80,10 @@ La cogénération est-elle « à haut rendement » ?
 
     **Vérification par la production séparée**
 
-    - Électricité : 6 000 / 0,53 = 11 321 MWh de gaz en centrale.
-    - Chaleur : 6 750 / 0,90 = 7 500 MWh de gaz en chaudière.
-    - Total séparé : 18 821 MWh, contre 15 000 MWh en cogénération.
-    - Économie : (18 821 − 15 000) / 18 821 = 20,3 %. On retrouve le même résultat.
+    - Électricité : $E_{f,e} = E_e / \eta_{ref,e}$ = 6 000 / 0,53 = 11 321 MWh de gaz en centrale.
+    - Chaleur : $E_{f,th} = E_{th} / \eta_{ref,th}$ = 6 750 / 0,90 = 7 500 MWh de gaz en chaudière.
+    - Total séparé : $E_{sép} = E_{f,e} + E_{f,th}$ = 11 321 + 7 500 = 18 821 MWh, contre 15 000 MWh en cogénération.
+    - Économie : $PES = (E_{sép} - E_f) / E_{sép}$ = (18 821 − 15 000) / 18 821 = 20,3 %. On retrouve le même résultat.
 
 ## Exercice 2 : chaudière de récupération sur turbine à gaz
 
@@ -104,5 +110,5 @@ En été, la chaleur du moteur de l'exercice 1 (1,125 MW) alimente une machine �
 ??? success "Correction"
 
     $$
-    P_{froid} = 0{,}7 \times 1{,}125 = 0{,}79 \text{ MW} \approx 790 \text{ kW}
+    P_{froid} = COP \times P_{th} = 0{,}7 \times 1{,}125 = 0{,}79 \text{ MW} \approx 790 \text{ kW}
     $$
