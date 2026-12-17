@@ -37,6 +37,10 @@ groupes:
       - slug: modelisation
         nom: "Modélisation multiphysique 2"
         icone: material-atom
+      - slug: ia-energie
+        nom: "IA appliquée à l'énergie"
+        icone: material-robot-outline
+        description: "Familles d'IA, types d'apprentissage, choix d'un modèle et chaînes d'IA pour l'énergie."
   - nom: "Bâtiment, air et outils numériques"
     classe: batiment
     matieres:
