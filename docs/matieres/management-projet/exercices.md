@@ -16,9 +16,15 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 2 h 35"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Cherche chaque question avant d'ouvrir la correction. Les parties 1 à 3 reprennent les questions posées pendant la séance. Les parties 4 à 6 sont des exercices d'entraînement rédigés pour le site.
 
 ## 1. Rappels ING3 : les fondamentaux
+
+:material-timer-outline: Environ 20 min
+{ .duree }
 
 ### Question 1
 
@@ -62,6 +68,9 @@ Rends cet objectif SMART : « Mieux informer les usagers pendant les travaux. »
 
 ## 2. Rappels ING4 : Lean et DMAIC
 
+:material-timer-outline: Environ 20 min
+{ .duree }
+
 ### Question 5
 
 Quel est le prérequis d'un chantier DMAIC ?
@@ -95,6 +104,9 @@ Classe en VA, NVA ou gaspillage : (a) chauffer trois pièces quand une seule est
 
 ## 3. ING5 : agile
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 ### Question 9
 
 Quelle valeur agile répond à « le suivi d'un plan » ?
@@ -119,6 +131,9 @@ Rédige une user story pour un technicien de maintenance de chaudières, avec un
     Critère d'acceptation : « Lorsque je scanne le QR code de la chaudière, alors l'historique des 12 derniers mois s'affiche en moins de 3 s. »
 
 ## 4. ING5 : conduite du changement
+
+:material-timer-outline: Environ 40 min
+{ .duree }
 
 ### Question 12 : la courbe du deuil
 
@@ -217,6 +232,9 @@ Pour chaque cas : réponds aux 5 questions de diagnostic, choisis l'approche et 
 
 ### Cas B : CEE Express
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Un bureau d'études met **47 jours** à traiter un dossier CEE ; **18 %** reviennent incomplets.
 
 ??? success "Éléments de réponse"
@@ -239,6 +257,9 @@ Un bureau d'études met **47 jours** à traiter un dossier CEE ; **18 %** revien
     **KPI** : délai moyen de traitement (cible par exemple 20 jours) ; taux de dossiers incomplets (cible < 5 %) ; nombre de dossiers traités par mois.
 
 ### Cas D : Thermo 2.0
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 Remplacer l'outil de calcul thermique maison par un **logiciel du marché** : 5 agences, **120 ingénieurs**.
 
@@ -263,6 +284,9 @@ Remplacer l'outil de calcul thermique maison par un **logiciel du marché** : 5 
 
 ### Cas A : Campus Zéro Carbone
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Bâtiment d'enseignement à énergie positive, **6 M€**, inauguration fixée par le ministère.
 
 ??? success "Éléments de réponse"
@@ -273,6 +297,9 @@ Bâtiment d'enseignement à énergie positive, **6 M€**, inauguration fixée p
     **Risques** : retard sur le chemin critique avant l'inauguration ; dérive des coûts ; performance énergétique non atteinte à la réception. **KPI** : avancement réel / prévu, écart de coût, respect des jalons.
 
 ### Cas C : Watt'App
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 Une start-up veut une appli pour réduire la facture d'énergie des ménages. **9 mois** de trésorerie.
 

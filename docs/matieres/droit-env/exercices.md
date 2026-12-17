@@ -16,6 +16,9 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 3 h 30"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Les exercices reprennent les épreuves et les jeux du support de cours, avec des cas **fictifs**. Les corrections ont été rédigées pour le site (le corrigé officiel était un document séparé) : compare avec ce qui a été dit en classe.
 
 ## 1. Épreuve 1 : diagnostic réglementaire (8 points)
@@ -57,6 +60,9 @@ Pour la fiche tirée au sort, réponds à 5 questions. Aide-mémoire autorisé.
 
 ### Fiche A : immeuble de bureaux neuf
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 Maître d'ouvrage privé, immeuble de bureaux à Nantes. Permis déposé le **18 octobre 2027** avec l'attestation RE2020. Surface de référence **2 500 m²**, Ic construction calculé **790 kgCO₂eq/m²**.
 
 Q5 : et si le permis avait été déposé le **10 janvier 2028** ?
@@ -96,6 +102,9 @@ Q5 : et si le permis avait été déposé le **10 janvier 2028** ?
 
 ### Fiche B : résidence locative de 1974
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 Propriétaire unique d'une résidence de **24 logements** construite en 1974. Nous sommes en **octobre 2026** : il veut relouer les 24 logements. DPE : **3 en G, 5 en F, 6 en E, 10 en D**. Loyer mensuel moyen **600 €**.
 
 Q5 : un logement classé F, chauffé à l'électricité, devient E après un nouveau DPE réalisé en 2026 : qu'est-ce que cela change ?
@@ -134,6 +143,9 @@ Q5 : un logement classé F, chauffé à l'électricité, devient E après un nou
 
 ### Fiche C : groupe scolaire neuf
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 Commune de 15 000 habitants, groupe scolaire de **1 800 m²**, maître d'ouvrage **public**. Permis déposé le **9 mars 2027**, livraison prévue en 2029. Ic construction calculé **800 kgCO₂eq/m²**.
 
 Q5 : et si le permis avait été déposé le **15 février 2028** ?
@@ -166,6 +178,9 @@ Q5 : et si le permis avait été déposé le **15 février 2028** ?
 
 ### Fiche D : résidence collective neuve
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 Promoteur privé, résidence de **42 logements** en collectif. Permis déposé le **28 février 2028**. Surface de référence **3 100 m²**, Ic construction **610 kgCO₂eq/m²**.
 
 Q5 : et si le permis avait été déposé le **14 décembre 2027** ?
@@ -197,6 +212,9 @@ Q5 : et si le permis avait été déposé le **14 décembre 2027** ?
     Le même projet serait **conforme**, avec 40 × 3 100 = 124 000 kgCO₂eq de marge. Deux mois et demi de décalage du dépôt font basculer le diagnostic.
 
 ## 2. Épreuve 2 : bilan carbone guidé (6 points)
+
+:material-timer-outline: Environ 30 min
+{ .duree }
 
 Bâtiment de **bureaux de 2 000 m²**, permis déposé en **juin 2027**. Facteurs d'émission fictifs.
 
@@ -266,6 +284,9 @@ Bâtiment de **bureaux de 2 000 m²**, permis déposé en **juin 2027**. Facteur
 
 ## 3. Atelier 3 : un bâtiment face au décret tertiaire
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Bureaux existants de **4 000 m²**, consommation de référence **200 kWh/m²/an** en énergie finale, prix de l'énergie **0,18 €/kWh**.
 
 1. Quelle consommation autorisée en 2030, 2040 et 2050, en kWh/m²/an ?
@@ -295,6 +316,9 @@ Bureaux existants de **4 000 m²**, consommation de référence **200 kWh/m²/an
     Puis le bâti (isolation, fenêtres) pour 2040-2050, et les usages (sensibilisation). Avec un locataire, prévoir un **bail vert** : sans partage des données et des efforts, personne ne tient l'objectif seul. Ne pas oublier la **déclaration annuelle sur OPERAT** avant le 30 septembre.
 
 ## 4. Quiz du cours
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 ??? question "Quiz 3 : la France en 4 questions"
     1. Quelle loi de 2018 pose la base légale de la RE2020 ? A · ELAN · B · Grenelle 2 · C · AGEC
@@ -346,6 +370,9 @@ Bureaux existants de **4 000 m²**, consommation de référence **200 kWh/m²/an
 
 ## 5. « Quel texte s'applique ? » (bonus oral, 2e manche)
 
+:material-timer-outline: Environ 10 min
+{ .duree }
+
 Pour chaque situation, donne le texte, son niveau et ce qu'il impose.
 
 1. Un immeuble de bureaux existant de 2 000 m² : doit-on déclarer ses consommations ? Où ?
@@ -363,6 +390,9 @@ Pour chaque situation, donne le texte, son niveau et ce qu'il impose.
 
 ## 6. Vrai ou faux : 4 idées reçues sur la RE2020
 
+:material-timer-outline: Environ 5 min
+{ .duree }
+
 1. « La RE2020 interdit le chauffage au gaz. »
 2. « Un bâtiment bien isolé est forcément bas carbone. »
 3. « Le bois est toujours meilleur que le béton. »
@@ -377,6 +407,9 @@ Pour chaque situation, donne le texte, son niveau et ce qu'il impose.
     4. Elle ne concerne que le neuf. L'existant relève du DPE, du calendrier locatif et du décret tertiaire.
 
 ## 7. Petits exercices de réflexe
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 ??? question "Réveil express : 3 questions sans notes"
     1. Cite deux étages de la pyramide des normes et ce que chacun produit.

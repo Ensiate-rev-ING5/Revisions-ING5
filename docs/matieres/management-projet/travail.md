@@ -19,6 +19,9 @@ ia: true
 
 Ce n'est pas une fiche de révision : c'est un **guide pour faire l'exercice**. En ING5, on choisit un **projet de changement massif** (par exemple un projet vécu en entreprise) et on en fait l'analyse avec les outils de la conduite du changement. Le rendu est noté.
 
+:material-timer-outline: Faire le cas fictif en entier, sans regarder les corrections : environ 2 h
+{ .duree }
+
 La fiche suit l'ordre de travail, étape par étape, sur un **cas fictif** complet. À chaque étape : ce qu'on attend, comment le faire, le cas résolu, et les erreurs à éviter. À la fin, une trame vierge à reprendre pour ton propre projet.
 
 !!! warning "Ton projet, pas celui-ci"

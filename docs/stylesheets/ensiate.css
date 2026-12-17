@@ -299,3 +299,8 @@
 .liste-picto svg { width: 1.05rem; height: 1.05rem; fill: var(--m); vertical-align: -.2rem; margin-right: .45rem; }
 .liste-etat { font-weight: 600; color: var(--m); white-space: nowrap; }
 .liste-etat.vide { color: var(--md-default-fg-color--light); font-weight: 400; }
+
+/* Temps estimé sous un exercice */
+.md-typeset p.duree { display: inline-flex; align-items: center; gap: .35rem; margin: -.4rem 0 .8rem; padding: .15rem .6rem;
+  border-radius: 999px; background: var(--md-code-bg-color); color: var(--md-default-fg-color--light); font-size: .68rem; font-weight: 600; }
+.md-typeset p.duree svg { width: .9rem; height: .9rem; fill: currentColor; }

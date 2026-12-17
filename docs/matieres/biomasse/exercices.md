@@ -16,12 +16,18 @@ ia: true
 
 </div>
 
+!!! abstract "Temps estimé pour tout faire : environ 5 h 30"
+    Temps pour refaire chaque exercice **sans regarder la correction**, calculatrice en main. C'est une estimation : le premier passage prend souvent plus de temps, le deuxième beaucoup moins.
+
 Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont des calculs, les exercices 8 à 12 sont des études de cas (choisir et justifier un procédé).
 
 !!! info "Corrections rédigées par l'IA"
     Ces exercices n'ont pas été corrigés en cours. Les corrections ont été rédigées et recalculées pour le site. Les données « Phyllis » viennent de la base en ligne phyllis.nl. Si le prof donne une autre correction, c'est la sienne qui compte.
 
 ## Exercice 1 : analyses d'un bois
+
+:material-timer-outline: Environ 45 min
+{ .duree }
 
 **Données**
 
@@ -94,6 +100,9 @@ Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont 
     Les MV sont bien plus riches en O et H que le résidu : la pyrolyse « concentre » le carbone dans le résidu.
 
 ## Exercice 2 : chaudière biomasse de 20 MW au chêne
+
+:material-timer-outline: Environ 1 h
+{ .duree }
 
 Une chaudière a besoin de **20 MW PCI** au maximum. Le combustible est du chêne (propriétés dans la base Phyllis). $L_v$ = 2 250 kJ/kg.
 
@@ -187,6 +196,9 @@ Toutes les valeurs sont en % de la masse brute, sauf les cendres.
 
 ## Exercice 3 : gazéification de charbon de bois
 
+:material-timer-outline: Environ 30 min
+{ .duree }
+
 On gazéifie **500 g/s** de charbon de bois, assimilé à du carbone pur.
 
 ### (a) Débit minimal de vapeur
@@ -222,6 +234,9 @@ On gazéifie **500 g/s** de charbon de bois, assimilé à du carbone pur.
     - débit volumique : 83,3 × 22,4 L = **1,87 Nm³/s**.
 
 ## Exercice 4 : son de riz
+
+:material-timer-outline: Environ 35 min
+{ .duree }
 
 Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,38 % daf ; CF 19,80 % sec / 20,63 % daf ; C 47,40 % sec / 49,38 % daf ; H 6,04 % daf ; O 43,13 % daf ; N 1,46 % daf ; S 0,05 % daf. Biochimie (sur sec) : cellulose 48,4 %, hémicellulose 34,6 %, lignine 17,0 %.
 
@@ -281,6 +296,9 @@ Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,
 
 ## Exercice 5 : la forêt française peut-elle couvrir nos besoins ?
 
+:material-timer-outline: Environ 20 min
+{ .duree }
+
 **Données** : besoins 134 Mtep/an. France 644 000 km², 31 % de forêt, 100 arbres/ha, 3 m³ par arbre en 30 ans. Bois sur pied : 1 200 kg/m³, humidité 80 %, cendres négligées. PCI daf = 18 000 kJ/kg. 1 tep = 41 868 MJ.
 
 ??? success "Correction"
@@ -308,6 +326,9 @@ Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,
 
 ## Exercice 6 : électricité produite par hectare
 
+:material-timer-outline: Environ 25 min
+{ .duree }
+
 Rayonnement solaire : 1 200 kWh/m²/an. 1 ha = 10 000 m², 1 kWh = 3,6 MJ.
 
 ??? success "Correction"
@@ -324,6 +345,9 @@ Rayonnement solaire : 1 200 kWh/m²/an. 1 ha = 10 000 m², 1 kWh = 3,6 MJ.
     **Conclusion** : même avec un rendement de 5 %, le photovoltaïque produit **5 à 90 fois plus** que les cultures énergétiques. Le cours le dit : cultiver de la biomasse pour faire de l'électricité est peu efficace. Il vaut mieux valoriser des déchets, en cogénération.
 
 ## Exercice 7 : un vélo à hydrogène nourri au marc de pomme
+
+:material-timer-outline: Environ 40 min
+{ .duree }
 
 Autonomie de 145 km = **780 Wh** stockés en H₂ à 300 bar. Chaîne : pulpe de pomme → méthanisation → CH₄ → reformage + CO-shift → H₂. ΔG de la pile = 237 kJ/mol. Données de la pulpe : Phyllis n° 2292.
 
@@ -371,6 +395,9 @@ Autonomie de 145 km = **780 Wh** stockés en H₂ à 300 bar. Chaîne : pulpe de
 
 ## Exercice 8 : un carburant pour chaque biomasse
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 Trouver au moins un procédé pour faire un carburant automobile, et estimer le rendement.
 
 ??? success "Éléments de réponse"
@@ -385,6 +412,9 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
     Les rendements sont des **ordres de grandeur** de la littérature, pas des valeurs du cours. La logique attendue : **humide et digestible → méthanisation**, **sec et lignocellulosique → voie thermique**.
 
 ## Exercice 9 : boues de papeterie
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 1 500 kg de boues sèches par an. On veut un **combustible facile à utiliser**. Analyse : humidité 63,3 %, cendres 40,8 % sur sec, PCI 1,35 MJ/kg brut et 7,9 MJ/kg sec, chlore 630 mg/kg sec.
 
@@ -404,6 +434,9 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
 
 ## Exercice 10 : coques de cacao
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 1 000 à 1 500 t de coques par an. On veut produire de l'**électricité**. Analyse sèche : cendres 8,25 %, MV 68 %, CF 23,8 %, N 3 %, PCI 17,9 MJ/kg sec.
 
 ??? success "Éléments de réponse"
@@ -421,6 +454,9 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
 
 ## Exercice 11 : marc de café d'une ville
 
+:material-timer-outline: Environ 15 min
+{ .duree }
+
 100 t de marc par an. Humidité 60 %, PCI brut 2,76 MJ/kg, PCI sec 10,6 MJ/kg, cendres très faibles.
 
 ??? success "Éléments de réponse"
@@ -435,6 +471,9 @@ Trouver au moins un procédé pour faire un carburant automobile, et estimer le 
     **Inconvénients communs** : collecte dispersée (cafés, entreprises), produit qui fermente vite, petite quantité.
 
 ## Exercice 12 : effluents d'huilerie d'olive
+
+:material-timer-outline: Environ 15 min
+{ .duree }
 
 DCO de 50 000 à 100 000 mg/L, pH 4 à 6, riches en **polyphénols** (inhibent les microbes). Après séchage : cendres 15,7 %, MV 84 % sec, soufre 1,26 %, PCS 19,7 MJ/kg sec.
 
