@@ -1,0 +1,77 @@
+site_name: Révisions ING5
+site_description: Résumés de cours, formules et exercices corrigés de l'ING5 de l'ENSIATE.
+copyright: Site étudiant non officiel. Contenu à vérifier avec les supports de cours.
+use_directory_urls: false
+
+# Le menu de gauche est construit automatiquement par hooks/catalogue.py
+# à partir de matieres.yml et des fiches présentes dans docs/matieres/.
+hooks:
+  - hooks/catalogue.py
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: fr
+  logo: assets/images/logo-cercles.png
+  favicon: assets/images/favicon.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - assets/katex/katex.min.css
+  - stylesheets/ensiate.css
+
+extra_javascript:
+  - javascripts/katex.js
+  - assets/katex/katex.min.js
+  - assets/katex/contrib/auto-render.min.js
+  - javascripts/catalogue.js
+  - javascripts/menu-matieres.js

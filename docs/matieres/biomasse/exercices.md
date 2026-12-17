@@ -1,0 +1,454 @@
+---
+matiere: biomasse
+type: exercices
+description: "Les 12 exercices du cours de biomasse-énergie, corrigés pas à pas : bases d'analyse, gazéification, potentiel français, énergie par hectare, choix de procédés."
+ia: true
+---
+
+# Exercices corrigés : biomasse-énergie
+
+<div class="onglets-fiches m-energie" markdown>
+
+[:material-text-box-outline: Résumé du cours](index.md){ .onglet-fiche }
+[:material-function-variant: Formules et calculs](formules.md){ .onglet-fiche }
+[:material-pencil-box-outline: Exercices corrigés](exercices.md){ .onglet-fiche }
+[:material-alert-outline: Pièges et examen](examen.md){ .onglet-fiche }
+
+</div>
+
+Cherche chaque question avant d'ouvrir la correction. Les exercices 1 à 7 sont des calculs, les exercices 8 à 12 sont des études de cas (choisir et justifier un procédé).
+
+!!! info "Corrections rédigées par l'IA"
+    Ces exercices n'ont pas été corrigés en cours. Les corrections ont été rédigées et recalculées pour le site. Les données « Phyllis » viennent de la base en ligne phyllis.nl. Si le prof donne une autre correction, c'est la sienne qui compte.
+
+## Exercice 1 : analyses d'un bois
+
+**Données**
+
+- Analyse élémentaire daf (massique) : C 50 %, H 5,5 %, O 44,5 %.
+- Matières volatiles daf : 60 % en masse.
+- Humidité 35 %, cendres 5 % (base brute).
+- PCI daf = 20 MJ/kg, $L_v$ = 2 250 kJ/kg.
+- Après pyrolyse, le résidu carboné contient : C 75 %, H 2,5 %, O 22,5 %.
+
+### (a) Analyse élémentaire molaire daf
+
+??? success "Correction"
+    Pour 100 g de bois daf :
+
+    | Élément | Masse (g) | Moles |
+    |---|---|---|
+    | C | 50 | 50 / 12 = 4,167 |
+    | H | 5,5 | 5,5 / 1 = 5,5 |
+    | O | 44,5 | 44,5 / 16 = 2,781 |
+    | **Total** | 100 | **12,448** |
+
+    Fractions molaires : **C 33,5 %, H 44,2 %, O 22,3 %**.
+
+    Formule ramenée à un carbone : $\mathrm{CH_{1,32}O_{0,67}}$.
+
+### (b) Analyse élémentaire massique brute
+
+??? success "Correction"
+    Pour 100 kg brut : 35 kg d'eau, 5 kg de cendres, donc **60 kg de matière daf**.
+
+    $$
+    x_{ar} = x_{daf} \times 0{,}60
+    $$
+
+    | | Humidité | Cendres | C | H | O |
+    |---|---|---|---|---|---|
+    | % brut | 35 | 5 | 30 | 3,3 | 26,7 |
+
+    Le total fait bien 100 %. L'H et l'O de l'eau ne sont pas comptés dans H et O : ils sont dans « humidité ».
+
+### (c) Chaleur récupérable sans condensation
+
+??? success "Correction"
+    Sans condensation, c'est le **PCI brut** :
+
+    $$
+    PCI_{ar} = 20 \times 0{,}60 - 2{,}25 \times 0{,}35 = 12 - 0{,}79 = 11{,}2 \text{ MJ/kg brut}
+    $$
+
+    On perd presque la moitié du PCI daf : 40 % de la masse n'est pas combustible, et il faut évaporer l'eau.
+
+### (d) Composition molaire des matières volatiles daf
+
+??? success "Correction"
+    Pour 100 g de bois daf : 60 g de matières volatiles et **40 g de résidu carboné**.
+
+    Le résidu carboné contient : C = 0,75 × 40 = 30 g, H = 0,025 × 40 = 1 g, O = 0,225 × 40 = 9 g.
+
+    Les matières volatiles, c'est **le bois moins le résidu** :
+
+    | Élément | Bois (g) | Résidu (g) | MV (g) | Moles MV |
+    |---|---|---|---|---|
+    | C | 50 | 30 | 20 | 1,667 |
+    | H | 5,5 | 1 | 4,5 | 4,5 |
+    | O | 44,5 | 9 | 35,5 | 2,219 |
+    | **Total** | 100 | 40 | 60 | **8,385** |
+
+    Fractions molaires des MV : **C 19,9 %, H 53,7 %, O 26,5 %**, soit $\mathrm{CH_{2,7}O_{1,33}}$.
+
+    Les MV sont bien plus riches en O et H que le résidu : la pyrolyse « concentre » le carbone dans le résidu.
+
+## Exercice 2 : chaudière biomasse de 20 MW au chêne
+
+Une chaudière a besoin de **20 MW PCI** au maximum. Le combustible est du chêne (propriétés dans la base Phyllis). $L_v$ = 2 250 kJ/kg.
+
+1. Débit volumique de chêne ?
+2. Volume de stockage pour 2 semaines en continu ?
+3. Puissance nécessaire pour sécher le bois entrant ?
+4. Air stœchiométrique pour brûler le résidu carboné ?
+5. Air stœchiométrique pour brûler les matières volatiles ?
+
+**Données retenues** (base Phyllis, fiche n° 2148 « wood, oak », la plus complète pour le chêne) :
+
+| Humidité | Cendres (sec) | Matières volatiles | Carbone fixe | PCI brut |
+|---|---|---|---|---|
+| 5,3 % | 0,32 % | 80,0 % | 14,4 % | 15,92 MJ/kg |
+
+| C | H | O | N | S |
+|---|---|---|---|---|
+| 46,8 % | 5,25 % | 41,5 % | 0,77 % | 0,08 % |
+
+Toutes les valeurs sont en % de la masse brute, sauf les cendres.
+
+!!! warning "Hypothèse"
+    Phyllis ne donne pas la masse volumique apparente. On prend **300 kg/m³** pour des plaquettes de chêne sèches (ordre de grandeur courant). Si l'énoncé ou le prof donne une autre fiche Phyllis ou une autre masse volumique, refais le calcul avec ses valeurs : la méthode ne change pas.
+
+### 1. Débit volumique
+
+??? success "Correction"
+    $$
+    \dot m = \frac{20\,000 \text{ kW}}{15\,920 \text{ kJ/kg}} = 1{,}26 \text{ kg/s}
+    \qquad
+    \dot V = \frac{1{,}26}{300} = 4{,}2 \times 10^{-3} \text{ m³/s} \approx 15 \text{ m³/h}
+    $$
+
+### 2. Stockage pour 2 semaines
+
+??? success "Correction"
+    $$
+    m = 1{,}256 \times 14 \times 86\,400 = 1{,}52 \times 10^{6} \text{ kg} \approx 1\,520 \text{ t}
+    \qquad
+    V = \frac{1{,}52 \times 10^{6}}{300} \approx 5\,100 \text{ m³}
+    $$
+
+    C'est un silo d'environ 17 m × 17 m × 17 m : le stockage pèse lourd dans une chaufferie biomasse.
+
+### 3. Puissance pour sécher le bois
+
+??? success "Correction"
+    $$
+    P = \dot m \, w \, L_v = 1{,}256 \times 0{,}053 \times 2\,250 = 150 \text{ kW}
+    $$
+
+    Soit moins de 1 % de la puissance : ce chêne est déjà très sec. Avec du bois vert (40-50 % d'humidité), ce serait 15 fois plus.
+
+### 4. Air pour le résidu carboné
+
+??? success "Correction"
+    On assimile le résidu carboné au **carbone fixe**, pris comme du carbone pur :
+
+    $$
+    \dot n_C = \frac{1{,}256 \times 0{,}1438 \times 1\,000}{12} = 15{,}1 \text{ mol/s}
+    $$
+
+    C + O₂ → CO₂ : il faut 15,1 mol/s d'O₂, soit :
+
+    $$
+    \dot n_{air} = \frac{15{,}1}{0{,}21} = 71{,}7 \text{ mol/s}
+    \qquad
+    \dot m_{air} = \frac{15{,}1 \times 0{,}032}{0{,}232} = 2{,}08 \text{ kg/s} \;(\approx 1{,}6 \text{ Nm³/s})
+    $$
+
+### 5. Air pour les matières volatiles
+
+??? success "Correction"
+    Matières volatiles = bois − carbone fixe. Pour 1 kg brut : C = 468 − 143,8 = 324,2 g ; H = 52,5 g ; O = 415,1 g ; S = 0,8 g.
+
+    | Élément | Moles par kg brut | O₂ nécessaire (mol) |
+    |---|---|---|
+    | C → CO₂ | 324,2 / 12 = 27,02 | 27,02 |
+    | H → H₂O | 52,5 / 1 = 52,5 | 52,5 / 4 = 13,13 |
+    | S → SO₂ | 0,8 / 32 = 0,025 | 0,025 |
+    | O déjà présent | 415,1 / 16 = 25,94 | − 25,94 / 2 = − 12,97 |
+    | **Total** | | **27,2 mol O₂/kg** |
+
+    $$
+    \dot n_{O_2} = 27{,}2 \times 1{,}256 = 34{,}2 \text{ mol/s}
+    \qquad
+    \dot m_{air} = \frac{34{,}2 \times 0{,}032}{0{,}232} = 4{,}71 \text{ kg/s} \;(\approx 3{,}6 \text{ Nm³/s})
+    $$
+
+    **Vérification** : air total = 2,08 + 4,71 = 6,8 kg/s, soit 5,4 kg d'air par kg de bois. C'est l'ordre de grandeur habituel pour le bois. Les matières volatiles demandent **plus des deux tiers** de l'air : c'est pour ça qu'on injecte de l'air secondaire au-dessus de la grille.
+
+## Exercice 3 : gazéification de charbon de bois
+
+On gazéifie **500 g/s** de charbon de bois, assimilé à du carbone pur.
+
+### (a) Débit minimal de vapeur
+
+??? success "Correction"
+    $$
+    \dot n_C = \frac{500}{12} = 41{,}67 \text{ mol/s}
+    $$
+
+    Avec C + H₂O → CO + H₂, il faut 1 mol d'eau par mol de C :
+
+    $$
+    \dot m_{H_2O} = 41{,}67 \times 18 = 750 \text{ g/s}
+    $$
+
+### (b) Puissance thermique nécessaire
+
+??? success "Correction"
+    $$
+    P = 41{,}67 \times 118{,}5 = 4\,938 \text{ kW} \approx 4{,}9 \text{ MW}
+    $$
+
+    La réaction est endothermique. En pratique, on brûle une partie du charbon : il en faudrait 4 938 / 393,5 = 12,5 mol/s, soit environ 150 g/s de plus.
+
+### (c) Composition et débit du syngaz
+
+??? success "Correction"
+    On obtient 41,67 mol/s de CO et 41,67 mol/s de H₂ :
+
+    - composition : **50 % CO, 50 % H₂** (en moles) ;
+    - débit molaire : 83,3 mol/s ;
+    - débit massique : 41,67 × (28 + 2) = **1 250 g/s** (= 500 + 750, la masse se conserve) ;
+    - débit volumique : 83,3 × 22,4 L = **1,87 Nm³/s**.
+
+## Exercice 4 : son de riz
+
+Humidité 7 %. Analyse (extrait) : cendres 4,00 % sur sec ; MV 76,20 % sec / 79,38 % daf ; CF 19,80 % sec / 20,63 % daf ; C 47,40 % sec / 49,38 % daf ; H 6,04 % daf ; O 43,13 % daf ; N 1,46 % daf ; S 0,05 % daf. Biochimie (sur sec) : cellulose 48,4 %, hémicellulose 34,6 %, lignine 17,0 %.
+
+### (a) Carbone en fraction massique daf
+
+??? success "Correction"
+    On le lit dans le tableau : **49,38 %**. Vérification : 47,40 / (1 − 0,04) = 49,38 %.
+
+### (b) Carbone en fraction molaire daf
+
+??? success "Correction"
+    | Élément | % masse daf | Moles pour 100 g |
+    |---|---|---|
+    | C | 49,38 | 4,115 |
+    | H | 6,04 | 6,04 |
+    | O | 43,13 | 2,696 |
+    | N | 1,46 | 0,104 |
+    | S | 0,05 | 0,002 |
+    | **Total** | | **12,957** |
+
+    $$
+    y_C = \frac{4{,}115}{12{,}957} = 31{,}8 \%
+    $$
+
+### (c) Carbone en fraction massique brute
+
+??? success "Correction"
+    $$
+    x_{C,ar} = x_{C,sec} \times (1 - w) = 47{,}40 \times 0{,}93 = 44{,}1 \%
+    $$
+
+### (d) Effet de l'oxygène sur le PCI
+
+??? success "Correction"
+    Plus la biomasse contient d'oxygène, plus son **PCI est faible**. Une partie du carbone et de l'hydrogène est déjà liée à l'oxygène, donc déjà partiellement oxydée : elle ne libérera plus d'énergie en brûlant. C'est pour ça que la biomasse (O ≈ 40 %) a un PCI daf autour de 17-20 MJ/kg, contre plus de 40 MJ/kg pour le gazole.
+
+### (e) Lien entre lignine et carbone fixe
+
+??? success "Correction"
+    Pendant la pyrolyse, la cellulose et l'hémicellulose se transforment presque entièrement en gaz. La lignine se dégrade mal : **c'est elle qui forme l'essentiel du résidu carboné**, donc du carbone fixe. Ici, 17 % de lignine pour 20,6 % de carbone fixe daf : les ordres de grandeur sont cohérents.
+
+### (f) Ce combustible convient-il à la gazéification ?
+
+??? success "Éléments de réponse"
+    **Plutôt oui** :
+
+    - humidité faible (7 %) : pas de séchage lourd ;
+    - beaucoup de matières volatiles (79 % daf) : il se convertit facilement en gaz ;
+    - PCI correct (16,7 MJ/kg sec).
+
+    **Points de vigilance** :
+
+    - son de riz : fines particules, donc plutôt un **lit fluidisé** qu'une grille fixe (où les fines colmatent le lit) ;
+    - beaucoup de MV, donc des **goudrons** à traiter ;
+    - 4 % de cendres et 1,5 % d'azote (NH₃, NOx) ;
+    - c'est aussi un aliment pour animaux : concurrence d'usage à vérifier.
+
+## Exercice 5 : la forêt française peut-elle couvrir nos besoins ?
+
+**Données** : besoins 134 Mtep/an. France 644 000 km², 31 % de forêt, 100 arbres/ha, 3 m³ par arbre en 30 ans. Bois sur pied : 1 200 kg/m³, humidité 80 %, cendres négligées. PCI daf = 18 000 kJ/kg. 1 tep = 41 868 MJ.
+
+??? success "Correction"
+    **Surface de forêt** : 644 000 × 0,31 = 199 640 km² = 19,96 millions d'ha.
+
+    **Production annuelle durable** (on ne prélève que ce qui pousse) :
+
+    $$
+    \frac{19{,}96 \times 10^6 \times 100 \times 3}{30} = 2{,}0 \times 10^8 \text{ m³/an}
+    $$
+
+    **Masse brute** : 2,0 × 10⁸ × 1 200 = 2,4 × 10¹¹ kg/an.
+
+    **PCI brut** (humidité 80 %, cendres nulles) :
+
+    $$
+    PCI_{ar} = 18 \times 0{,}20 - 2{,}25 \times 0{,}80 = 3{,}6 - 1{,}8 = 1{,}8 \text{ MJ/kg}
+    $$
+
+    **Énergie** : 2,4 × 10¹¹ × 1,8 = 4,3 × 10¹¹ MJ = **10,3 Mtep**, soit **7,7 %** des besoins.
+
+    Si on séchait le bois gratuitement (au soleil), on pourrait compter le PCI sec : 20,6 Mtep, soit 15 %.
+
+    **Conclusion** : même en brûlant toute la croissance de la forêt française, on couvre **moins de 10 à 15 %** des besoins. C'est la limite de disponibilité vue en cours. Et la forêt sert aussi au bois d'œuvre, au papier, à la biodiversité.
+
+## Exercice 6 : électricité produite par hectare
+
+Rayonnement solaire : 1 200 kWh/m²/an. 1 ha = 10 000 m², 1 kWh = 3,6 MJ.
+
+??? success "Correction"
+    | Filière | Calcul | kWhₑ/ha/an |
+    |---|---|---|
+    | **Photovoltaïque** (5 %, 20 % de pertes) | 1 200 × 10 000 × 0,05 × 0,80 | **480 000** |
+    | **Colza** (34,2 q/ha, 37 % d'huile, moteur 40 %) | 3 420 × 0,37 × 37 × 0,40 / 3,6 | **5 200** |
+    | **Miscanthus** (15 t sec/ha, turbine vapeur 30 %) | 15 000 × 18 × 0,30 / 3,6 | **22 500** |
+    | **Algues** (100 t/ha à 85 % d'eau, pile 40 %) | 100 000 × 0,15 × 20 × 0,40 / 3,6 | **33 300** |
+    | **Éthanol de canne** (35 t/ha, moteur 35 %) | 35 000 × 29 × 0,35 / 3,6 | **98 700** |
+
+    Pour le miscanthus, l'énoncé ne donne pas de PCI : j'ai pris 18 MJ/kg sec, une valeur classique pour la biomasse lignocellulosique.
+
+    **Conclusion** : même avec un rendement de 5 %, le photovoltaïque produit **5 à 90 fois plus** que les cultures énergétiques. Le cours le dit : cultiver de la biomasse pour faire de l'électricité est peu efficace. Il vaut mieux valoriser des déchets, en cogénération.
+
+## Exercice 7 : un vélo à hydrogène nourri au marc de pomme
+
+Autonomie de 145 km = **780 Wh** stockés en H₂ à 300 bar. Chaîne : pulpe de pomme → méthanisation → CH₄ → reformage + CO-shift → H₂. ΔG de la pile = 237 kJ/mol. Données de la pulpe : Phyllis n° 2292.
+
+??? success "Correction : besoin en hydrogène"
+    **Hydrogène** :
+
+    $$
+    E = 780 \times 3{,}6 = 2\,808 \text{ kJ}
+    \qquad
+    n_{H_2} = \frac{2\,808}{237} = 11{,}85 \text{ mol} \approx 23{,}9 \text{ g}
+    $$
+
+    **Volume à 300 bar et 15 °C** (gaz parfait) :
+
+    $$
+    V = \frac{11{,}85 \times 8{,}314 \times 288{,}15}{300 \times 10^5} = 9{,}5 \times 10^{-4} \text{ m³} \approx 0{,}95 \text{ L}
+    $$
+
+    **Méthane nécessaire** : CH₄ + 2 H₂O → CO₂ + 4 H₂, donc
+
+    $$
+    n_{CH_4} = \frac{11{,}85}{4} = 2{,}96 \text{ mol} \approx 47 \text{ g} \approx 66 \text{ NL}
+    $$
+
+??? success "Correction : masse de pulpe"
+    **Données Phyllis n° 2292 (pulpe de pomme)** : humidité 5,7 %, cendres 2,64 % (brut). Analyse daf : C 50,99 %, H 8,67 %, O 39,99 %, N 1,00 %.
+
+    Pour 100 g daf : n = 50,99 / 12 = 4,249 ; a = 8,67 ; b = 39,99 / 16 = 2,499 (formule $\mathrm{CH_{2,04}O_{0,59}}$).
+
+    **Méthane stœchiométrique (PSM)** :
+
+    $$
+    n_{CH_4} = \frac{n}{2} + \frac{a}{8} - \frac{b}{4} = 2{,}125 + 1{,}084 - 0{,}625 = 2{,}58 \text{ mol pour 100 g daf}
+    $$
+
+    **Pulpe nécessaire** :
+
+    $$
+    m_{daf} = \frac{2{,}96}{2{,}58} \times 100 = 115 \text{ g}
+    \qquad
+    m_{brut} = \frac{115}{1 - 0{,}057 - 0{,}0264} = 125 \text{ g}
+    $$
+
+    Il faut au minimum **environ 125 g de pulpe** pour 145 km. C'est un minimum théorique : le PSM suppose que tout est digéré, et on a pris des rendements de 100 % pour la méthanisation, le reformage et la pile. En réalité, il en faudrait plusieurs fois plus.
+
+## Exercice 8 : un carburant pour chaque biomasse
+
+Trouver au moins un procédé pour faire un carburant automobile, et estimer le rendement.
+
+??? success "Éléments de réponse"
+    | Biomasse | Type | Procédé proposé | Carburant | Ordre de grandeur |
+    |---|---|---|---|---|
+    | Drêches de brasserie | Humide, digestible (protéines, fibres) | Méthanisation + épuration | bioGNV (biométhane) | ~100 Nm³ de CH₄ par tonne brute |
+    | Fumier de bovin frais | Très humide, peu méthanogène seul | Méthanisation (en co-digestion) | bioGNV | ~20-30 Nm³ de CH₄ par tonne |
+    | Biodéchets ménagers | Humide, digestible | Méthanisation | bioGNV | ~80-100 Nm³ de CH₄ par tonne |
+    | Miscanthus | Lignocellulosique sec | Gazéification + Fischer-Tropsch (BtL), ou éthanol cellulosique | Gazole FT, éthanol | ~0,15 t de carburant par t sèche (BtL) |
+    | Chêne des Pyrénées | Bois sec, riche en lignine | Gazéification + Fischer-Tropsch, ou gazéification + CO-shift → H₂ | Gazole FT, H₂ | ~40-50 % de l'énergie du bois |
+
+    Les rendements sont des **ordres de grandeur** de la littérature, pas des valeurs du cours. La logique attendue : **humide et digestible → méthanisation**, **sec et lignocellulosique → voie thermique**.
+
+## Exercice 9 : boues de papeterie
+
+1 500 kg de boues sèches par an. On veut un **combustible facile à utiliser**. Analyse : humidité 63,3 %, cendres 40,8 % sur sec, PCI 1,35 MJ/kg brut et 7,9 MJ/kg sec, chlore 630 mg/kg sec.
+
+??? success "Éléments de réponse"
+    **Ce que dit l'analyse**
+
+    - Très humide (63 %) et très chargée en cendres (41 % du sec) : PCI brut de 1,35 MJ/kg seulement. Brûlée telle quelle, elle produit à peine de quoi s'évaporer.
+    - Chlore : risque de corrosion et de dioxines à la combustion.
+    - Le gisement est **minuscule** : 1,5 t sèche/an, soit environ 12 GJ (3,3 MWh). Pas d'installation dédiée possible.
+
+    **Procédés possibles**
+
+    1. **Déshydratation mécanique + séchage, puis granulés ou briquettes** : combustible solide stockable, facile à doser. Inconvénients : séchage énergivore, beaucoup de cendres.
+    2. **Co-combustion** dans la chaudière de la papeterie (avec ses écorces ou ses déchets de bois) : la solution la plus réaliste vu la quantité. Il faut un traitement des fumées adapté au chlore.
+    3. **Méthanisation** : possible sur la fraction de cellulose, mais faible potentiel, beaucoup de minéraux. À envisager en co-digestion avec les effluents de l'usine.
+    4. **Torréfaction** : améliore le combustible, mais procédé trop lourd pour 1,5 t/an.
+
+## Exercice 10 : coques de cacao
+
+1 000 à 1 500 t de coques par an. On veut produire de l'**électricité**. Analyse sèche : cendres 8,25 %, MV 68 %, CF 23,8 %, N 3 %, PCI 17,9 MJ/kg sec.
+
+??? success "Éléments de réponse"
+    **Ordre de grandeur** : 1 250 t × 17,9 GJ/t ≈ 22 400 GJ/an ≈ 6,2 GWh/an. Sur 8 000 h/an, cela fait environ **0,8 MW de combustible**.
+
+    **Procédés possibles**
+
+    1. **Gazéification (grille fixe co-courant) + moteur à gaz** : bien adapté entre 0,1 et quelques MW. Rendement électrique de l'ordre de 20-25 %, soit environ **150-200 kWₑ**. Il faut nettoyer le syngaz (goudrons).
+    2. **Combustion + cycle vapeur ou ORC**, en **cogénération** : la chaleur sert à la torréfaction des fèves, sur place. Solution robuste, mais une turbine à vapeur est peu efficace à cette taille.
+    3. **Méthanisation** : peu adaptée, la biomasse est sèche et ligneuse.
+
+    **Points de vigilance** : beaucoup de cendres (8 %), riches en potassium (risque de mâchefers et d'encrassement) ; 3 % d'azote (NOx) ; stock saisonnier selon les arrivages de fèves.
+
+    **Justification attendue** : petite puissance + chaleur utile sur place = cogénération.
+
+## Exercice 11 : marc de café d'une ville
+
+100 t de marc par an. Humidité 60 %, PCI brut 2,76 MJ/kg, PCI sec 10,6 MJ/kg, cendres très faibles.
+
+??? success "Éléments de réponse"
+    **Ordre de grandeur** : 100 t × 2,76 GJ/t ≈ 276 GJ ≈ **77 MWh/an** brut. C'est peu : environ 9 kW en continu.
+
+    **Procédés possibles**
+
+    1. **Méthanisation** (en co-digestion avec les biodéchets de la ville) : le marc est humide et digestible, on garde le digestat comme engrais. Pas besoin de sécher. C'est la solution la plus logique.
+    2. **Séchage puis bûches ou granulés de marc** : combustible de chauffage domestique. Mais le séchage consomme une bonne partie de l'énergie.
+    3. **Extraction de l'huile** (10-15 % du marc sec) → **biodiesel** par transestérification, le reste en combustible ou en méthanisation.
+
+    **Inconvénients communs** : collecte dispersée (cafés, entreprises), produit qui fermente vite, petite quantité.
+
+## Exercice 12 : effluents d'huilerie d'olive
+
+DCO de 50 000 à 100 000 mg/L, pH 4 à 6, riches en **polyphénols** (inhibent les microbes). Après séchage : cendres 15,7 %, MV 84 % sec, soufre 1,26 %, PCS 19,7 MJ/kg sec.
+
+??? success "Éléments de réponse"
+    **Potentiel en méthane** avec la DCO (maximum théorique, 0,35 Nm³ de CH₄ par kg de DCO) :
+
+    $$
+    50 \text{ à } 100 \text{ kg DCO/m³} \;\Rightarrow\; 17{,}5 \text{ à } 35 \text{ Nm³ CH₄ par m³ d'effluent}
+    $$
+
+    **Procédés possibles**
+
+    1. **Méthanisation** : la voie logique pour un effluent liquide très chargé. Mais les polyphénols et l'acidité inhibent les bactéries. Il faut diluer, corriger le pH, faire de la **co-digestion** (avec du fumier ou des boues) et suivre le **FOS/TAC**. On obtient du biogaz (chaleur, électricité en cogénération) et on dépollue l'effluent.
+    2. **Évaporation / séchage puis combustion** : le résidu sec a un bon PCS (~19,7 MJ/kg sec), mais il faut évaporer beaucoup d'eau (à faire au soleil, en saison). Soufre élevé (1,3 %) : SO₂ à traiter. 16 % de cendres.
+    3. **Liquéfaction hydrothermale** : adaptée aux biomasses humides, pas de séchage. Procédé encore lourd et coûteux.
+
+    **Justification attendue** : on doit **à la fois** dépolluer et produire de l'énergie. La méthanisation fait les deux, à condition de gérer les inhibiteurs. Le soufre donnera de l'H₂S dans le biogaz : il faut le laver.

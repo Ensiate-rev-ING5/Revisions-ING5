@@ -1,0 +1,96 @@
+---
+matiere: cogeneration
+type: exercices
+description: "Bilan d'un moteur à gaz de 1 MWe, calcul du PES, récupération sur fumées de turbine, trigénération."
+ia: true
+---
+# Exercices corrigés : cogénération
+
+<div class="onglets-fiches m-energie" markdown>
+
+[:material-text-box-outline: Résumé du cours](index.md){ .onglet-fiche }
+[:material-function-variant: Formules et calculs](formules.md){ .onglet-fiche }
+[:material-pencil-box-outline: Exercices corrigés](exercices.md){ .onglet-fiche }
+[:material-alert-outline: Pièges et examen](examen.md){ .onglet-fiche }
+
+</div>
+
+Cherche chaque question avant d'ouvrir la correction.
+
+## Exercice 1 : moteur à gaz pour un réseau de chaleur
+
+**Données**
+
+- Moteur à gaz de puissance électrique 1 MWe.
+- $\eta_e = 40\ \%$ et $\eta_{th} = 45\ \%$ (en PCI).
+- Fonctionnement : 6 000 h/an.
+- Rendements de référence : $\eta_{ref,e} = 53\ \%$, $\eta_{ref,th} = 90\ \%$.
+
+### Question 1 : puissances
+
+Calcule la puissance du combustible, la puissance thermique récupérée et le rendement global.
+
+??? success "Correction"
+
+    $$
+    P_f = \frac{P_e}{\eta_e} = \frac{1}{0{,}40} = 2{,}5 \text{ MW PCI}
+    $$
+
+    $$
+    P_{th} = \eta_{th} \times P_f = 0{,}45 \times 2{,}5 = 1{,}125 \text{ MW}
+    $$
+
+    $$
+    \eta_g = 0{,}40 + 0{,}45 = 85\ \%
+    $$
+
+### Question 2 : énergies annuelles
+
+??? success "Correction"
+
+    |  | Calcul | Résultat |
+    | --- | --- | --- |
+    | Électricité | 1 × 6 000 | 6 000 MWh |
+    | Chaleur | 1,125 × 6 000 | 6 750 MWh |
+    | Gaz consommé | 2,5 × 6 000 | 15 000 MWh PCI |
+
+### Question 3 : économie d'énergie primaire
+
+La cogénération est-elle « à haut rendement » ?
+
+??? success "Correction"
+
+    $$
+    PES = 1 - \frac{1}{\dfrac{0{,}45}{0{,}90} + \dfrac{0{,}40}{0{,}53}} = 1 - \frac{1}{0{,}500 + 0{,}755} = 1 - \frac{1}{1{,}255} = 0{,}203
+    $$
+
+    PES ≈ 20 % ≥ 10 % : c'est une cogénération à haut rendement.
+
+    **Vérification par la production séparée**
+
+    - Électricité : 6 000 / 0,53 = 11 321 MWh de gaz en centrale.
+    - Chaleur : 6 750 / 0,90 = 7 500 MWh de gaz en chaudière.
+    - Total séparé : 18 821 MWh, contre 15 000 MWh en cogénération.
+    - Économie : (18 821 − 15 000) / 18 821 = 20,3 %. On retrouve le même résultat.
+
+## Exercice 2 : chaudière de récupération sur turbine à gaz
+
+Une turbine à gaz rejette 20 kg/s de fumées à 500 °C. Une chaudière de récupération les refroidit à 150 °C. On prend $c_p = 1{,}1$ kJ/(kg·K).
+
+??? success "Correction"
+
+    $$
+    P = \dot m \, c_p \, \Delta T = 20 \times 1{,}1 \times (500 - 150) = 7\,700 \text{ kW} = 7{,}7 \text{ MW}
+    $$
+
+    On ne descend pas beaucoup plus bas que 120-150 °C en sortie, pour éviter la condensation acide dans la cheminée (sauf avec un condenseur prévu pour).
+
+## Exercice 3 : passer en trigénération l'été
+
+En été, la chaleur du moteur de l'exercice 1 (1,125 MW) alimente une machine à absorption de COP 0,7. Quelle puissance froid obtient-on ?
+
+??? success "Correction"
+
+    $$
+    P_{froid} = 0{,}7 \times 1{,}125 = 0{,}79 \text{ MW} \approx 790 \text{ kW}
+    $$
