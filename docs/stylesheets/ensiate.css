@@ -304,3 +304,17 @@
 .md-typeset p.duree { display: inline-flex; align-items: center; gap: .35rem; margin: -.4rem 0 .8rem; padding: .15rem .6rem;
   border-radius: 999px; background: var(--md-code-bg-color); color: var(--md-default-fg-color--light); font-size: .68rem; font-weight: 600; }
 .md-typeset p.duree svg { width: .9rem; height: .9rem; fill: currentColor; }
+
+/* Check-lists cochables (coches gardées dans le navigateur) */
+.md-typeset .task-list-item label.task-list-control { cursor: pointer; }
+.md-typeset p.coches-barre {
+  display: flex; align-items: center; gap: .8rem;
+  font-size: .72rem; color: var(--md-default-fg-color--light); margin-top: .2rem;
+}
+.md-typeset p.coches-barre.coches-fini span { color: #2e7d32; font-weight: 600; }
+.md-typeset p.coches-barre.coches-fini span::after { content: " ✓"; }
+.md-typeset .coches-reset {
+  font: inherit; color: var(--md-accent-fg-color); cursor: pointer;
+  background: none; border: 1px solid currentColor; border-radius: 1rem; padding: .05rem .6rem;
+}
+.md-typeset li.task-list-item { cursor: pointer; }

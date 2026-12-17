@@ -59,6 +59,7 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tasklist:
       custom_checkbox: true
+      clickable_checkbox: true
   - pymdownx.arithmatex:
       generic: true
   - pymdownx.emoji:
@@ -71,6 +72,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/katex.js
+  - javascripts/checklist.js
   - assets/katex/katex.min.js
   - assets/katex/contrib/auto-render.min.js
   - javascripts/catalogue.js
