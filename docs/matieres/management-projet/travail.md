@@ -222,6 +222,10 @@ $$
 
 Calcule les 12 taux, la moyenne par dimension, puis interprète.
 
+!!! note "Valeurs reprises du cas"
+    - Effectifs : ingénieurs 140, managers 20, administratif 30 (total 190 pour ces trois populations).
+    - Moyenne pondérée d'une dimension : $\dfrac{\sum N_i \times \text{Taux}_i}{\sum N_i}$.
+
 ??? success "Le cas résolu"
     Exemple pour l'information des ingénieurs : moyenne $= \sum \text{réponses} / 4 = (2 + 3 + 2 + 1)/4 = 2$, puis $\text{Taux} = (\text{moyenne} - 1)/3 = (2-1)/3 = 33\ \%$.
 

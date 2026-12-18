@@ -36,6 +36,10 @@ Cherche chaque question avant d'ouvrir la correction.
 
 Calcule la puissance du combustible, la puissance thermique récupérée et le rendement global.
 
+!!! info "Données utiles"
+    - $P_e = 1$ MWe ; $\eta_e = 0{,}40$ ; $\eta_{th} = 0{,}45$ (en PCI)
+    - Puissance du combustible : $P_f = \dfrac{P_e}{\eta_e}$
+
 ??? success "Correction"
 
     $$
@@ -52,6 +56,10 @@ Calcule la puissance du combustible, la puissance thermique récupérée et le r
 
 ### Question 2 : énergies annuelles
 
+!!! note "Valeurs reprises de la question 1"
+    - $P_e = 1$ MW ; $P_{th} = 1{,}125$ MW ; $P_f = 2{,}5$ MW PCI
+    - Durée de fonctionnement : $t = 6\,000$ h/an
+
 ??? success "Correction"
 
     Formule : énergie annuelle = puissance × durée de fonctionnement, $E = P \times t$.
@@ -65,6 +73,11 @@ Calcule la puissance du combustible, la puissance thermique récupérée et le r
 ### Question 3 : économie d'énergie primaire
 
 La cogénération est-elle « à haut rendement » ?
+
+!!! note "Valeurs reprises des questions 1 et 2"
+    - $\eta_e = 0{,}40$ ; $\eta_{th} = 0{,}45$ ; $\eta_{ref,e} = 0{,}53$ ; $\eta_{ref,th} = 0{,}90$
+    - $E_e = 6\,000$ MWh ; $E_{th} = 6\,750$ MWh ; $E_f = 15\,000$ MWh PCI
+    - Seuil « haut rendement » : $PES \geq 10$ %
 
 ??? success "Correction"
 
@@ -92,6 +105,10 @@ La cogénération est-elle « à haut rendement » ?
 
 Une turbine à gaz rejette 20 kg/s de fumées à 500 °C. Une chaudière de récupération les refroidit à 150 °C. On prend $c_p = 1{,}1$ kJ/(kg·K).
 
+!!! info "Données utiles"
+    - $\dot m = 20$ kg/s ; $c_p = 1{,}1$ kJ/(kg·K) ; $T_{entrée} = 500$ °C ; $T_{sortie} = 150$ °C
+    - Puissance récupérée : $P = \dot m \, c_p \, \Delta T$ (kJ/s = kW)
+
 ??? success "Correction"
 
     $$
@@ -106,6 +123,10 @@ Une turbine à gaz rejette 20 kg/s de fumées à 500 °C. Une chaudière de réc
 { .duree }
 
 En été, la chaleur du moteur de l'exercice 1 (1,125 MW) alimente une machine à absorption de COP 0,7. Quelle puissance froid obtient-on ?
+
+!!! note "Valeur reprise de l'exercice 1"
+    - Puissance thermique du moteur : $P_{th} = 1{,}125$ MW (question 1)
+    - Machine à absorption : $P_{froid} = COP \times P_{th}$ avec $COP = 0{,}7$
 
 ??? success "Correction"
 

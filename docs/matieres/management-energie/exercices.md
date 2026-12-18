@@ -74,6 +74,11 @@ Pour chaque unité foncière, donne le nombre d'EFA et les surfaces assujetties.
 - **Cas 7 (unité foncière 3, Île-de-France, un seul exploitant) :** bâtiment A avec accueil 90 m², deux zones industrielles de 20 000 et 40 000 m², logement 1 000 m² ; bâtiment B avec restaurant 3 900 m², bureau 1 9 560 m², logistique 14 400 m², parking 10 000 m².
 - **Unité foncière 4 (PACA) :** parking 900 m², bureau 1 1 200 m², locataire 1 400 m², école 1 000 m².
 
+!!! info "Données utiles"
+    - Assujetti si la surface **tertiaire** cumulée de l'unité foncière atteint au moins 1 000 m².
+    - Ne comptent pas comme tertiaire : logement, industrie, parking (le parking compte seulement dans la surface de consommations).
+    - En principe une EFA par occupant (ou exploitant) tertiaire.
+
 ??? success "Correction proposée"
     **Cas 5.** Surface tertiaire pour le seuil : $200 + 2\,000 = 2\,200$ m² (le parking ne compte pas) → **assujetti**, **2 EFA** : le bureau (200 m²) et l'école (2 000 m²). Les consommations du parking sont réparties entre eux.
 
@@ -100,6 +105,15 @@ Pour chaque unité foncière, donne le nombre d'EFA et les surfaces assujetties.
 - **électricité** : un compteur général et des sous-compteurs partout, **sauf sur le logement**.
 
 Les consommations 2010-2019 sont celles du tableau du support. Étudie-les et conclus.
+
+!!! note "Valeurs reprises de l'exercice 2 (cas 7)"
+    - Surfaces tertiaires : accueil 90 m², restaurant 3 900 m², bureau 1 9 560 m², logistique 14 400 m², soit $S_{tertiaire} = 27\,950$ m².
+    - Avec le parking (10 000 m²) : surface de consommations $= 37\,950$ m².
+    - 1 seule EFA (un seul exploitant).
+
+!!! info "Données utiles"
+    - Zone sans compteur, par différence : $C_{zone} = C_{général} - \sum C_{sous\text{-}compteurs}$.
+    - Ratio : $C_{réf} = C_{tertiaire} / S$ (kWh/m²/an) ; $C_{relat} = (1 - r) \times C_{réf}$ avec $r$ = 40 %, 50 %, 60 % en 2030, 2040, 2050.
 
 ??? success "Correction proposée"
     **Étape 1 : reconstituer les zones sans compteur par différence.**
@@ -159,6 +173,10 @@ Bâtiment Mira : tu dois définir les consommations brutes à déclarer sur OPER
 | Parties communes | 15 975 | 01/01/2005 |
 | Espaces communs annexes | 1 295 | 01/01/2006 |
 
+!!! info "Données utiles"
+    - Année de référence : entre 2010 et 2019, pas avant la première année pleine d'exploitation de l'EFA.
+    - Sans compteur divisionnaire, un réseau (chaud ou froid) se répartit à la surface : $C_{EFA} = C_{réseau} \times S_{EFA} / S_{desservie}$.
+
 ??? success "Démarche corrigée"
     **1. Quelles années de référence sont possibles ?** Pas avant 2010, et pas avant la première année pleine d'exploitation.
 
@@ -204,6 +222,11 @@ On veut remplacer toutes les lampes par des LED de 18 W. Prix de l'énergie : 10
 1. Calcule le temps de retour brut.
 2. Est-ce rentable ?
 
+!!! info "Données utiles"
+    - $E = n \times P \times t$ ; durée annuelle $t = h_{semaine} \times 53$.
+    - Prix : 100 €/MWh $= 0{,}1$ €/kWh ; 1 kWh = 1 000 Wh.
+    - Temps de retour brut : $TRB = \dfrac{\text{Investissement}}{\text{Économies annuelles}}$, avec investissement $= n_{LED} \times 10$ €.
+
 ??? success "Correction (celle du cours)"
     **Durées annuelles :** $t = h_{semaine} \times 53$. Par exemple, $50 \times 53 = 2\,650$ h pour 8 h-18 h sur 5 jours.
 
@@ -239,6 +262,10 @@ On veut remplacer toutes les lampes par des LED de 18 W. Prix de l'énergie : 10
 { .duree }
 
 Sujet du devoir maison : choisir la meilleure année de référence de l'**EFA 3** du bâtiment Mira après ajustement climatique, puis la comparer à 2020, 2021 et 2022. Station Paris-Montsouris : $DJ_{Chauf,\,moyen} = 2\,214$ et $DJ_{Refroid,\,moyen} = 130$.
+
+!!! note "Valeurs reprises de l'exercice 4"
+    - EFA 3 (locataire Y) : 11 268 m², arrivée le 01/01/2014, donc années de référence possibles de 2014 à 2019.
+    - Réseaux de chaleur et de froid sans sous-compteur : répartition à la surface.
 
 ??? note "La méthode, sur des chiffres fictifs"
     **Étape 1 : la part de l'EFA.** Sans sous-compteur, on répartit le réseau de chaleur et le réseau de froid **à la surface** :
@@ -281,6 +308,13 @@ Le locataire de l'EFA 3 (Paris, altitude 20 m, zone H1a) a réparti ses 11 268 m
 | Bureaux standards | 5 000 | 10 h/j, lundi au vendredi | 250 | 80 % |
 | Open space | 3 000 | 8 h/j, lundi au vendredi | 300 | 90 % |
 | Flex office | 3 268 | 10 h/j, lundi au samedi | 100 | 50 % |
+
+!!! note "Valeurs reprises de l'exercice 4"
+    - EFA 3 : 11 268 m² au total ($5\,000 + 3\,000 + 3\,268$), à Paris, zone H1a, altitude 20 m.
+
+!!! info "Données utiles"
+    - Heures ouvrées annuelles : $h_{jour} \times j_{semaine} \times 52$.
+    - Surface par poste : $Surf_{poste} = S_{zone} / \text{salariés}$.
 
 ??? success "Correction proposée"
     **Données de l'arrêté (H1a, < 400 m) :** $CVC = 57$ kWh/m²/an pour les trois sous-catégories. USE étalon : 50, 60 et 70 kWh/m²/an.
@@ -331,6 +365,10 @@ Inventaire des ballons d'ECS d'un site, qui fonctionnent toute l'année. Chaleur
 | Nombre | 2 | 73 | 1 | 3 | 2 |
 
 Quelle est la consommation de chaque volume ? Combien coûtent les ballons ? Quelles optimisations proposer ?
+
+!!! info "Données utiles"
+    - $c = 1{,}162$ Wh/(L·°C) : énergie pour chauffer 1 L d'eau de 1 °C ; diviser par 1 000 pour passer en kWh.
+    - $\theta_{chaude} = 60$ °C, $\theta_{froide} = 15$ °C, 365 jours, $\tau = 60$ %, 0,25 €/kWh.
 
 ??? success "Correction (celle du cours)"
     $$
@@ -407,6 +445,13 @@ Sujet du devoir maison : un bâtiment à Biarritz (altitude 0 à 85 m) avec 9 lo
 | Analyse des échangeurs | 1 500 | – | – |
 | Thermodrone | 4 212 | – | – |
 | Analyse du réseau d'eau | 575 | – | – |
+
+!!! note "Valeurs reprises de l'étude de cas n°1"
+    - Les objectifs viennent de l'étude de cas n°1 : $C_{relat} = (1 - r) \times C_{réf}$ (−40 % en 2030, −50 % en 2040, −60 % en 2050) ou le Cabs de chaque EFA.
+    - L'écart à combler est $C_{actuelle} - C_{objectif}$ ; les actions du tableau doivent le couvrir.
+
+!!! info "Données utiles"
+    - $TRB = \dfrac{\text{Investissement}}{\text{Économies annuelles}}$.
 
 ??? success "Proposition de plan"
     **Vérifier les temps de retour :** $TRB = \dfrac{\text{Investissement}}{\text{Économies}}$. Par exemple, $\dfrac{2\,182{,}56}{954} = 2{,}29$ ans. Pour le lot 1 de vannes, $\dfrac{1\,400}{380} = 3{,}68$ ans (le support affiche 3,61).
