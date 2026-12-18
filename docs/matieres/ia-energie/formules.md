@@ -15,6 +15,8 @@ ia: true
 [:material-function-variant: Repères et méthodes](formules.md){ .onglet-fiche }
 [:material-pencil-box-outline: Exercices corrigés](exercices.md){ .onglet-fiche }
 [:material-alert-outline: Pièges et examen](examen.md){ .onglet-fiche }
+[:material-note-text-outline: Fiche mémo](memo.md){ .onglet-fiche }
+[:material-head-question-outline: Quiz](quiz.md){ .onglet-fiche }
 
 </div>
 

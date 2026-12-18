@@ -2,13 +2,13 @@
 
 ## Ajouter une fiche
 
-1. Crée le fichier dans `docs/matieres/<matiere>/` : `index.md` (résumé), `formules.md`, `exercices.md` ou `examen.md`.
+1. Crée le fichier dans `docs/matieres/<matiere>/` : `index.md` (résumé), `formules.md`, `exercices.md`, `examen.md`, `memo.md` (fiche mémo d'une page, imprimable) ou `quiz.md`.
 2. Commence le fichier par cet en-tête :
 
 ```
 ---
 matiere: biomasse
-type: formules            # resume, formules, exercices ou examen
+type: formules            # resume, formules, exercices, examen, memo, quiz ou travail
 description: "Une phrase qui dit ce que contient la fiche."
 ia: true                  # si la fiche a été rédigée avec une IA
 ---
@@ -18,7 +18,28 @@ ia: true                  # si la fiche a été rédigée avec une IA
    - Facultatif : `libelle: "..."` change le nom de la fiche dans « Toutes les fiches », `menu: "..."` son nom dans le menu de gauche.
 3. Écris la fiche en Markdown. Formules entre `$...$` (dans le texte) ou `$$...$$` (sur une ligne).
    Correction repliée : `??? success "Correction"` puis le texte indenté de 4 espaces.
-4. Le menu, l'accueil et la page « Toutes les fiches » se mettent à jour tout seuls.
+4. Le menu, l'accueil et la page « Toutes les fiches » se mettent à jour tout seuls. Pense à ajouter l'onglet de la nouvelle fiche dans le bloc `onglets-fiches` de chaque fiche de la matière.
+
+### Écrire un quiz
+
+Dans `quiz.md`, mets les questions dans `<div class="quiz" markdown>` … `</div>`, sous forme de liste numérotée. Les choix sont une liste à cocher indentée de 4 espaces : `- [x]` pour la bonne réponse, `- [ ]` pour les autres. L'explication est une citation (`>`) sous les choix ; elle s'affiche après la réponse.
+
+```
+<div class="quiz" markdown>
+
+1. Quelle est la question ?
+
+    - [ ] Mauvaise réponse
+    - [x] Bonne réponse
+
+    > Pourquoi c'est la bonne réponse.
+
+</div>
+```
+
+### Fiche mémo
+
+Dans `memo.md`, mets le contenu dans `<div class="memo" markdown>` … `</div>` (deux colonnes, une page A4 à l'impression). Préfère les listes aux tableaux. Le bouton d'impression : `[:material-printer-outline: Imprimer cette fiche](#){ .bouton-imprimer }`.
 
 ## Ajouter une matière
 

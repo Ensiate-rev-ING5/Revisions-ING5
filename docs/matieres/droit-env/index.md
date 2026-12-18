@@ -26,6 +26,8 @@ Le droit environnemental appliqué au bâtiment, en 8 blocs sur deux jours : des
 [:material-function-variant: Repères, chiffres et sigles](formules.md){ .onglet-fiche }
 [:material-pencil-box-outline: Exercices corrigés](exercices.md){ .onglet-fiche }
 [:material-alert-outline: Pièges et examen](examen.md){ .onglet-fiche }
+[:material-note-text-outline: Fiche mémo](memo.md){ .onglet-fiche }
+[:material-head-question-outline: Quiz](quiz.md){ .onglet-fiche }
 
 </div>
 

@@ -73,6 +73,7 @@ extra_css:
 extra_javascript:
   - javascripts/katex.js
   - javascripts/checklist.js
+  - javascripts/quiz.js
   - assets/katex/katex.min.js
   - assets/katex/contrib/auto-render.min.js
   - javascripts/catalogue.js

@@ -23,7 +23,9 @@ TYPES = {  # type de fiche -> (ordre, libellé par défaut, icône)
     "formules": (1, "Formules et calculs", "material-function-variant"),
     "exercices": (2, "Exercices corrigés", "material-pencil-box-outline"),
     "examen": (3, "Pièges et examen", "material-alert-outline"),
-    "travail": (4, "Fiche de travail", "material-clipboard-edit-outline"),
+    "memo": (4, "Fiche mémo", "material-note-text-outline"),
+    "quiz": (5, "Quiz", "material-head-question-outline"),
+    "travail": (6, "Fiche de travail", "material-clipboard-edit-outline"),
 }
 
 BANDEAU_IA = """
