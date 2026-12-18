@@ -25,6 +25,8 @@ En ING5, une seule séance de synthèse reprend les trois années de management 
 [:material-function-variant: Outils et grilles](formules.md){ .onglet-fiche }
 [:material-pencil-box-outline: Exercices corrigés](exercices.md){ .onglet-fiche }
 [:material-alert-outline: Pièges et examen](examen.md){ .onglet-fiche }
+[:material-note-text-outline: Fiche mémo](memo.md){ .onglet-fiche }
+[:material-head-question-outline: Quiz](quiz.md){ .onglet-fiche }
 [:material-clipboard-edit-outline: Fiche de travail](travail.md){ .onglet-fiche }
 
 </div>

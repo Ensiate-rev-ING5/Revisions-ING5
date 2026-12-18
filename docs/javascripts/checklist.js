@@ -2,7 +2,7 @@
 document$.subscribe(() => {
   const page = location.pathname.replace(/index\.html$/, "");
   document.querySelectorAll(".md-typeset ul.task-list").forEach((list, i) => {
-    if (list.parentElement.closest("ul.task-list")) return;
+    if (list.parentElement.closest("ul.task-list") || list.closest(".quiz")) return;
     const boxes = [...list.querySelectorAll(":scope > li.task-list-item input[type=checkbox]")];
     if (!boxes.length) return;
     const key = "coches:" + page + ":" + i;
