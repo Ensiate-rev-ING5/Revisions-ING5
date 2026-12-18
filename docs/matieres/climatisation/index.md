@@ -32,7 +32,7 @@ Le cours suit un fil logique : définir le besoin (confort, santé, qualité des
 
 !!! info "D'où vient cette fiche"
 
-    Elle est rédigée à partir de nos révisions avec Claude : la fiche de révision « Technologie du traitement d'air », le mémo du podcast de révision « Objectif Partiel » (9 épisodes, 44 min) et notre étude du traitement d'air de deux locaux.
+    Elle est rédigée à partir de nos révisions avec une IA : la fiche de révision « Technologie du traitement d'air », le mémo du podcast de révision « Objectif Partiel » (9 épisodes, 44 min) et notre étude du traitement d'air de deux locaux.
 
 Le module suit un fil logique : **définir le besoin** (confort, santé, qualité produit) → **choisir l'architecture** (vecteur réfrigérant, eau ou air) → **sélectionner les équipements** (unités intérieures, CTA) → **diffuser l'air** dans le local. Chaque chapitre ci-dessous mélange les points de cours à savoir réciter et les formules à savoir appliquer, avec les exemples chiffrés du cours.
 

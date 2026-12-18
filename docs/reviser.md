@@ -18,7 +18,7 @@ Quelques conseils tirés de notre année. Ajoute les tiens.
 
 - :material-robot-outline:{ .lg } **Utiliser l'IA avec méthode**
 
-    Demander à Claude de t'interroger sur une fiche ou de générer des exercices du même type marche bien. Vérifie toujours les résultats avec le cours.
+    Demander à l'assistant IA de ton choix de t'interroger sur une fiche ou de générer des exercices du même type marche bien. Vérifie toujours les résultats avec le cours.
 
 </div>
 
