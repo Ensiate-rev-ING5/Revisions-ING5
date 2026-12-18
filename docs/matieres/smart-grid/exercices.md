@@ -37,6 +37,12 @@ Sur une année, un réseau de chaleur a enregistré :
 
 Calcule la chaleur produite, la part de la biomasse, la chaleur livrée, les pertes du réseau et la répartition entre les sous-stations.
 
+!!! info "Données utiles"
+    - Chaleur produite : somme des compteurs de production, $E_{produite} = E_{bio} + E_{gaz}$.
+    - Chaleur livrée : somme des sous-stations, $E_{livrée} = E_{log} + E_{col} + E_{pis}$.
+    - Part d'un compteur : $\text{Part}_i = E_i / E_{total}$.
+    - Pertes du réseau : $\text{Pertes} = \dfrac{E_{produite} - E_{livrée}}{E_{produite}}$.
+
 ??? success "Correction"
 
     $$
@@ -65,6 +71,10 @@ Calcule la chaleur produite, la part de la biomasse, la chaleur livrée, les per
 1. Un compteur indique 420 kW sur un quart d'heure. Quelle énergie ?
 2. Sur l'année, la chaudière gaz a produit de la chaleur pendant 6 200 quarts d'heure. Combien d'heures de marche ?
 
+!!! info "Données utiles"
+    - Énergie sur un pas de temps : $E = P \times \Delta t$ (kW × h = kWh).
+    - Un quart d'heure : $\Delta t = 15 \text{ min} = 0{,}25$ h, donc 4 quarts d'heure par heure.
+
 ??? success "Correction"
 
     **1.** $E = P \times \Delta t = 420 \times 0{,}25 = 105$ kWh (un quart d'heure = 0,25 h).
@@ -86,6 +96,11 @@ La chaudière biomasse a une puissance maximale de 450 kW. Le seuil d'alerte est
 2. Combien de jours en dépassement cette semaine ?
 3. Que se passe-t-il ces jours-là, et pourquoi le seuil est-il placé juste sous le plafond ?
 
+!!! info "Données utiles"
+    - $P_{max} = 450$ kW ; une journée = 24 h.
+    - Énergie maximale en un jour : $E_{max} = P_{max} \times 24$ h.
+    - Seuil d'alerte : 10 700 kWh/jour (un jour est « en dépassement » s'il est strictement au-dessus).
+
 ??? success "Correction"
 
     **1.** $E_{max} = P_{max} \times 24\ \text{h} = 450 \times 24 = 10\,800$ kWh/jour.
@@ -100,6 +115,10 @@ La chaudière biomasse a une puissance maximale de 450 kW. Le seuil d'alerte est
 { .duree }
 
 Un jour, la chaleur produite vaut 9 600 kWh et la chaleur livrée 8 200 kWh, alors que les pertes sont d'habitude autour de 7,5 %. Le seuil d'alerte est à 8 %. Que conclure, et que vérifier en premier ?
+
+!!! note "Valeurs reprises de l'exercice 1"
+    - Formule des pertes : $\text{Pertes} = \dfrac{E_{produite} - E_{livrée}}{E_{produite}}$.
+    - Ordre de grandeur sur l'année : 7,7 % de pertes (ici, d'habitude autour de 7,5 %, seuil d'alerte 8 %).
 
 ??? success "Correction"
 
@@ -118,6 +137,11 @@ Un bâtiment a un compteur général et plusieurs sous-compteurs. Sur le mois, l
 
 1. Calcule le coût de l'énergie du mois.
 2. Un camarade trouve un total deux fois plus élevé dans Power BI. Quelle erreur a-t-il probablement faite ?
+
+!!! info "Données utiles"
+    - $E_{HP} = 38\,400$ kWh à $p_{HP} = 0{,}20$ €/kWh ; $E_{HC} = 9\,600$ kWh à $p_{HC} = 0{,}15$ €/kWh.
+    - Coût de l'énergie : $C = E_{HP} \times p_{HP} + E_{HC} \times p_{HC}$.
+    - Seul le compteur général compte : il contient déjà les sous-compteurs.
 
 ??? success "Correction"
 

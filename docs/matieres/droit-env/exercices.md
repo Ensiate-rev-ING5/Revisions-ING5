@@ -82,7 +82,11 @@ Q5 : et si le permis avait été déposé le **10 janvier 2028** ?
     **Q3 · Diagnostic.**
 
     $$
-    \text{Écart} = Ic - Ic_{\max} = 790 - 810 = -20 \text{ kgCO₂eq/m²} \qquad \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{-20}{810} = -2{,}5\ \%
+    \text{Écart} = Ic - Ic_{\max} = 790 - 810 = -20 \text{ kgCO₂eq/m²}
+    $$
+
+    $$
+    \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{-20}{810} = -2{,}5\ \%
     $$
 
     Le projet est **conforme**, avec une marge de 20 kgCO₂eq/m², soit $(Ic - Ic_{\max}) \times S_{réf} = 20 \times 2\,500 = 50\,000$ kgCO₂eq (50 t) au total. La marge est faible : un changement de produit en cours d'études peut la faire disparaître.
@@ -95,7 +99,11 @@ Q5 : et si le permis avait été déposé le **10 janvier 2028** ?
     **Q5 · Sensibilité.** Permis le 10 janvier 2028 → palier **2028-2030**, $Ic_{\max} = 710$.
 
     $$
-    \text{Écart} = Ic - Ic_{\max} = 790 - 710 = +80 \text{ kgCO₂eq/m²} \qquad \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{80}{710} = +11{,}3\ \%
+    \text{Écart} = Ic - Ic_{\max} = 790 - 710 = +80 \text{ kgCO₂eq/m²}
+    $$
+
+    $$
+    \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{80}{710} = +11{,}3\ \%
     $$
 
     Le projet devient **non conforme**. Il faudrait retirer $(Ic - Ic_{\max}) \times S_{réf} = 80 \times 2\,500 = 200\,000$ kgCO₂eq (200 t). Message au maître d'ouvrage : **déposer le permis avant le 1er janvier 2028** vaut 200 t de carbone et une reprise de conception.
@@ -160,7 +168,11 @@ Q5 : et si le permis avait été déposé le **15 février 2028** ?
     **Q3 · Diagnostic.**
 
     $$
-    \text{Écart} = Ic - Ic_{\max} = 800 - 770 = +30 \text{ kgCO₂eq/m²} \qquad \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{30}{770} = +3{,}9\ \%
+    \text{Écart} = Ic - Ic_{\max} = 800 - 770 = +30 \text{ kgCO₂eq/m²}
+    $$
+
+    $$
+    \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{30}{770} = +3{,}9\ \%
     $$
 
     **Non conforme.** Excédent : $(Ic - Ic_{\max}) \times S_{réf} = 30 \times 1\,800 = 54\,000$ kgCO₂eq (54 t). L'écart est faible : il se rattrape en conception, sans tout reprendre.
@@ -173,7 +185,11 @@ Q5 : et si le permis avait été déposé le **15 février 2028** ?
     **Q5 · Sensibilité.** Permis le 15 février 2028 → palier **2028-2030**, $Ic_{\max} = 680$.
 
     $$
-    \text{Écart} = Ic - Ic_{\max} = 800 - 680 = +120 \text{ kgCO₂eq/m²} \qquad \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{120}{680} = +17{,}6\ \%
+    \text{Écart} = Ic - Ic_{\max} = 800 - 680 = +120 \text{ kgCO₂eq/m²}
+    $$
+
+    $$
+    \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{120}{680} = +17{,}6\ \%
     $$
 
     Excédent : $(Ic - Ic_{\max}) \times S_{réf} = 120 \times 1\,800 = 216\,000$ kgCO₂eq (216 t), quatre fois plus. Il faut une vraie reprise de conception (structure bois ou mixte). Et en 2028, le neuf public entre dans le calendrier **zéro émission** de l'EPBD (selon la transposition française) : à vérifier dans les textes en vigueur.
@@ -195,7 +211,11 @@ Q5 : et si le permis avait été déposé le **14 décembre 2027** ?
     **Q3 · Diagnostic.**
 
     $$
-    \text{Écart} = Ic - Ic_{\max} = 610 - 580 = +30 \text{ kgCO₂eq/m²} \qquad \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{30}{580} = +5{,}2\ \%
+    \text{Écart} = Ic - Ic_{\max} = 610 - 580 = +30 \text{ kgCO₂eq/m²}
+    $$
+
+    $$
+    \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{30}{580} = +5{,}2\ \%
     $$
 
     **Non conforme.** Excédent : $(Ic - Ic_{\max}) \times S_{réf} = 30 \times 3\,100 = 93\,000$ kgCO₂eq (93 t).
@@ -208,7 +228,11 @@ Q5 : et si le permis avait été déposé le **14 décembre 2027** ?
     **Q5 · Sensibilité.** Permis le 14 décembre 2027 → palier **2025-2027**, $Ic_{\max} = 650$.
 
     $$
-    \text{Écart} = Ic - Ic_{\max} = 610 - 650 = -40 \text{ kgCO₂eq/m²} \qquad \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{-40}{650} = -6{,}2\ \%
+    \text{Écart} = Ic - Ic_{\max} = 610 - 650 = -40 \text{ kgCO₂eq/m²}
+    $$
+
+    $$
+    \frac{Ic - Ic_{\max}}{Ic_{\max}} = \frac{-40}{650} = -6{,}2\ \%
     $$
 
     Le même projet serait **conforme**, avec $(Ic_{\max} - Ic) \times S_{réf}$ = 40 × 3 100 = 124 000 kgCO₂eq de marge. Deux mois et demi de décalage du dépôt font basculer le diagnostic.
@@ -235,6 +259,12 @@ Bâtiment de **bureaux de 2 000 m²**, permis déposé en **juin 2027**. Facteur
 3. (1 pt) Quel lot pèse le plus ? Donne sa part du total en %.
 4. (1,5 pt) Variante : la structure émet 30 % de moins. Recalcule le total, l'Ic, et conclus.
 5. (1 pt) Et si le permis était déposé en 2028 (seuil 710) ? La variante suffit-elle ? Propose deux autres leviers.
+
+!!! info "Données utiles"
+    - Émissions d'un lot : $E_{lot} = Q_{lot} \times FE_{lot}$ (vérifier que les unités de $Q$ et de $FE$ collent) ; total $E_{total} = \sum E_{lots}$.
+    - Indicateur carbone construction : $Ic = E_{total} / S_{réf}$, en kgCO₂eq/m², avec $S_{réf} = 2\,000$ m².
+    - Seuils $Ic_{construction}$ RE2020 pour les bureaux : **810** pour un permis déposé en 2025-2027, **710** en 2028-2030.
+    - Part d'un lot : $E_{lot} / E_{total}$.
 
 ??? success "Correction"
     **Q1.** $E_{lot} = Q_{lot} \times FE_{lot}$ (quantité × facteur), en vérifiant l'unité, puis $E_{total} = \sum E_{lots}$ :
@@ -269,7 +299,11 @@ Bâtiment de **bureaux de 2 000 m²**, permis déposé en **juin 2027**. Facteur
     **Q4.** Structure −30 % : $E'_{structure} = E_{structure} \times (1 - 0{,}30) = 720\,000 \times 0{,}7 = 504\,000$ kgCO₂eq, soit 216 000 de moins.
 
     $$
-    E'_{total} = E_{total} - \Delta E = 1\,800\,000 - 216\,000 = 1\,584\,000 \qquad Ic' = \frac{E'_{total}}{S_{réf}} = \frac{1\,584\,000}{2\,000} = 792 \text{ kgCO₂eq/m²}
+    E'_{total} = E_{total} - \Delta E = 1\,800\,000 - 216\,000 = 1\,584\,000
+    $$
+
+    $$
+    Ic' = \frac{E'_{total}}{S_{réf}} = \frac{1\,584\,000}{2\,000} = 792 \text{ kgCO₂eq/m²}
     $$
 
     $792 < 810$ : **conforme**, avec une marge de $810 - 792 = 18$ kgCO₂eq/m² ($18 / 810 = 2{,}2$ %). Le levier structure suffit à lui seul pour le palier 2025-2027, mais la marge est mince. On recalcule **tout le total**, pas seulement le lot modifié.
@@ -295,6 +329,11 @@ Bureaux existants de **4 000 m²**, consommation de référence **200 kWh/m²/an
 2. Quelle consommation totale en 2030 ? Quelle économie par rapport à la référence, en kWh et en euros ?
 3. Quels deux leviers actionner en premier ?
 
+!!! info "Données utiles"
+    - Décret tertiaire : bâtiments tertiaires de plus de 1 000 m².
+    - Objectifs de réduction par rapport à la référence : −40 % en 2030, −50 % en 2040, −60 % en 2050.
+    - Consommation autorisée : $C_{année} = C_{réf} \times (1 - r)$ ; consommation totale : $C \times S$ ; gain : économie × prix.
+
 ??? success "Correction"
     **1.** Le bâtiment dépasse 1 000 m² : le décret tertiaire s'applique. Formule : $C_{année} = C_{réf} \times (1 - r)$.
 
@@ -307,7 +346,11 @@ Bureaux existants de **4 000 m²**, consommation de référence **200 kWh/m²/an
     **2.** En 2030 : $C_{2030,tot} = C_{2030} \times S = 120 \times 4\,000 = 480\,000$ kWh/an. Référence : $C_{réf,tot} = C_{réf} \times S = 200 \times 4\,000 = 800\,000$ kWh/an.
 
     $$
-    \text{Économie} = C_{réf,tot} - C_{2030,tot} = 800\,000 - 480\,000 = 320\,000 \text{ kWh/an} \qquad \text{Gain} = \text{Économie} \times \text{prix} = 320\,000 \times 0{,}18 = 57\,600\ \text{€/an}
+    \text{Économie} = C_{réf,tot} - C_{2030,tot} = 800\,000 - 480\,000 = 320\,000 \text{ kWh/an}
+    $$
+
+    $$
+    \text{Gain} = \text{Économie} \times \text{prix} = 320\,000 \times 0{,}18 = 57\,600\ \text{€/an}
     $$
 
     **3.** Commencer par ce qui coûte peu et rapporte vite :

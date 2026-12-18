@@ -182,6 +182,10 @@ Pour chaque phrase, donne le niveau de résistance et ta réponse.
 
 Calcule le NPS. Que fais-tu ?
 
+!!! info "Données utiles"
+    - Réfractaires : notes 0 à 6 ; passifs : 7 et 8 (ne comptent pas) ; promoteurs : 9 et 10.
+    - $\%\,\text{groupe} = N_{groupe} / N_{total}$ ; $NPS = \%\,\text{promoteurs} - \%\,\text{réfractaires}$, entre −100 et +100.
+
 ??? success "Correction"
     - Réfractaires (0 à 6) : 1 + 3 + 2 + 4 = **10**, soit 10 / 20 = 50 %.
     - Passifs (7 et 8) : 3 + 2 = 5, soit 5 / 20 = 25 % (ils ne comptent pas).

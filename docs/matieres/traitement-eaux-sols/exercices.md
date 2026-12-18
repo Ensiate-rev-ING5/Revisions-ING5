@@ -31,6 +31,13 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
 
 *Cours du 1/10.* Calcule la vitesse de chute de particules de 0,1 mm de diamètre dans une eau à 10 °C ($\nu = 1{,}306 \times 10^{-6}$ m²/s, $\rho_{eau} = 1\,000$ kg/m³) : sable (2,65), matière organique (1,2), floc (1,004), graisse (0,93). Vérifie le régime.
 
+!!! info "Données utiles"
+    - $g = 9{,}81$ m/s²
+    - Eau à 10 °C : $\nu = 1{,}306 \times 10^{-6}$ m²/s et $\rho_L = 1\,000$ kg/m³, d'où $\mu = \nu \times \rho_L$
+    - Une densité se multiplie par 1 000 pour avoir des kg/m³ : sable 2 650, matière organique 1 200, floc 1 004, graisse 930 kg/m³
+    - $d = 0{,}1$ mm $= 10^{-4}$ m
+    - Loi de Stokes : $V_s = \dfrac{g\,(\rho_p - \rho_L)\,d^2}{18\,\mu}$, valable si $Re_s = \dfrac{V_s\,\rho_L\,d}{\mu} < 1$
+
 ??? success "Correction"
 
     **Viscosité dynamique**
@@ -71,6 +78,11 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
 
 *Cours du 1/10, exemple 2.* Quel diamètre doit avoir une particule de matière organique pour tomber à la même vitesse qu'un grain de sable de 0,1 mm ?
 
+!!! note "Valeurs reprises de l'exercice 1"
+    - $\rho_{sable} = 2\,650$ kg/m³, $\rho_{MO} = 1\,200$ kg/m³, $\rho_L = 1\,000$ kg/m³
+    - $d_{sable} = 0{,}1$ mm
+    - Loi de Stokes : $V_s = \dfrac{g\,(\rho_p - \rho_L)\,d^2}{18\,\mu}$
+
 ??? success "Correction"
 
     Même vitesse dans la loi de Stokes : $g$, 18 et $\mu_L$ se simplifient.
@@ -92,10 +104,21 @@ Ce sont les exercices faits en cours, reformulés et recalculés. Cherche chaque
 
 La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
+!!! info "Données utiles"
+    - Masses molaires : $M_{Ca} = 40{,}1$ g/mol et $M_{Mg} = 24{,}3$ g/mol
+    - Conversion : 240 mg/L $= 0{,}240$ g/L et 42 mg/L $= 0{,}042$ g/L
+    - Concentration molaire : $[X] = \dfrac{C_m}{M}$ (mol/L)
+    - Titre hydrotimétrique : $TH\ (°F) = ([Ca^{2+}] + [Mg^{2+}]) \times 10^4$, car 1 °F $= 10^{-4}$ mol/L de Ca²⁺ + Mg²⁺
+    - Repère du cours : une eau « normale » est entre 10 et 15 °F
+
 ??? success "Correction"
 
     $$
-    [Ca^{2+}] = \frac{C_m}{M_{Ca}} = \frac{0{,}240}{40{,}1} = 0{,}0060 \text{ mol/L} \qquad [Mg^{2+}] = \frac{C_m}{M_{Mg}} = \frac{0{,}042}{24{,}3} = 0{,}0017 \text{ mol/L}
+    [Ca^{2+}] = \frac{C_m}{M_{Ca}} = \frac{0{,}240}{40{,}1} = 0{,}0060 \text{ mol/L}
+    $$
+
+    $$
+    [Mg^{2+}] = \frac{C_m}{M_{Mg}} = \frac{0{,}042}{24{,}3} = 0{,}0017 \text{ mol/L}
     $$
 
     $$
@@ -114,16 +137,31 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 1. Calcule $a$, $b$, $R_G$ et $R_F$.
 2. On passe à un filtre-presse de 6 cadres de 800 × 800 mm, avec les mêmes toiles, sous 0,7 bar. Quel volume de filtrat obtient-on au bout de 20 s, 349,5 s et 3 h ?
 
+!!! info "Données utiles"
+    - 1 bar $= 10^5$ Pa ; filtre pilote $A = 0{,}1$ m², $\Delta P = 0{,}8 \times 10^5$ Pa ; filtre-presse $\Delta P = 0{,}7 \times 10^5$ Pa
+    - $\mu = 10^{-3}$ Pa·s
+    - Masse de solide par m³ de filtrat : $W = c \times \rho_{suspension}$ avec $c = 8$ g/kg et $\rho_{suspension} \approx 1\,000$ kg/m³
+    - Droite de filtration : $\dfrac{t}{V} = a\,V + b$, avec $a = \dfrac{\mu\,R_G\,W}{2\,\Delta P\,A^2}$ et $b = \dfrac{\mu\,R_F}{\Delta P\,A}$
+    - Filtre-presse : un cadre filtre sur ses **2 faces**
+
 ??? success "Correction"
 
     **1. Pente et ordonnée à l'origine**
 
     $$
-    \frac{t_1}{V_1} = \frac{20}{1{,}5 \times 10^{-2}} = 1\,333 \text{ s/m}^3 \qquad \frac{t_2}{V_2} = \frac{100}{4 \times 10^{-2}} = 2\,500 \text{ s/m}^3
+    \frac{t_1}{V_1} = \frac{20}{1{,}5 \times 10^{-2}} = 1\,333 \text{ s/m}^3
     $$
 
     $$
-    a = \frac{t_2/V_2 - t_1/V_1}{V_2 - V_1} = \frac{2\,500 - 1\,333}{0{,}04 - 0{,}015} = 46\,667 \text{ s/m}^6 \qquad b = \frac{t_2}{V_2} - a\,V_2 = 2\,500 - 46\,667 \times 0{,}04 = 633 \text{ s/m}^3
+    \frac{t_2}{V_2} = \frac{100}{4 \times 10^{-2}} = 2\,500 \text{ s/m}^3
+    $$
+
+    $$
+    a = \frac{t_2/V_2 - t_1/V_1}{V_2 - V_1} = \frac{2\,500 - 1\,333}{0{,}04 - 0{,}015} = 46\,667 \text{ s/m}^6
+    $$
+
+    $$
+    b = \frac{t_2}{V_2} - a\,V_2 = 2\,500 - 46\,667 \times 0{,}04 = 633 \text{ s/m}^3
     $$
 
     **Masse de gâteau par m³** : $W = c \times \rho_{suspension} = 8$ g/kg $\times\ 1\,000$ kg/m³ $= 8$ kg/m³.
@@ -170,6 +208,12 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 3. Le nettoyage dure 1/2 heure. Quelle est la production journalière ?
 4. Le filtre fonctionne d'abord à débit constant (vitesse de filtration $3{,}4 \times 10^{-4}$ m/s) jusqu'à atteindre 5,5 bar, puis à pression constante. Combien de temps faut-il pour obtenir 6 m³, et quelle est alors la production journalière ?
 
+!!! info "Données utiles"
+    - $\Delta P = 5{,}5$ bar $= 5{,}5 \times 10^5$ Pa ; $t_F = 1$ h $= 3\,600$ s ; $V_F = 6$ m³
+    - Volume de lavage : $V_L = V_F / 3 = 2$ m³ ; nettoyage $t_N = 0{,}5$ h $= 1\,800$ s
+    - Une journée $= 24 \times 3\,600 = 86\,400$ s
+    - Avec $R_F = 0$ : $\dfrac{t}{V} = \dfrac{\mu\,R_G\,W}{2\,\Delta P\,A^2}\,V$
+
 ??? success "Correction"
 
     **1. Surface**
@@ -195,7 +239,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     **3. Production journalière**
 
     $$
-    t_c = t_F + t_L + t_N = 3\,600 + 2\,400 + 1\,800 = 7\,800 \text{ s} \qquad P_j = \frac{86\,400}{t_c} \times V_F = \frac{24 \times 3\,600}{7\,800} \times 6 = 66{,}5 \text{ m}^3/\text{j}
+    t_c = t_F + t_L + t_N = 3\,600 + 2\,400 + 1\,800 = 7\,800 \text{ s}
+    $$
+
+    $$
+    P_j = \frac{86\,400}{t_c} \times V_F = \frac{24 \times 3\,600}{7\,800} \times 6 = 66{,}5 \text{ m}^3/\text{j}
     $$
 
     **4. Débit constant puis pression constante** (avec $A = 8$ m²)
@@ -231,7 +279,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     *Production* (lavage au débit de fin de filtration, $t_L = V_L / Q_v$ avec $Q_v = \dfrac{\Delta P\,A^2}{\mu\,R_G\,W\,V_F}$, soit $t_L = 2\,394$ s pour $A = 8$ m²)
 
     $$
-    t_c = t_F + t_L + t_N = 3\,930 + 2\,394 + 1\,800 = 8\,124 \text{ s} \qquad P_j = \frac{86\,400}{t_c} \times V_F = \frac{86\,400}{8\,124} \times 6 = 63{,}8 \text{ m}^3/\text{j}
+    t_c = t_F + t_L + t_N = 3\,930 + 2\,394 + 1\,800 = 8\,124 \text{ s}
+    $$
+
+    $$
+    P_j = \frac{86\,400}{t_c} \times V_F = \frac{86\,400}{8\,124} \times 6 = 63{,}8 \text{ m}^3/\text{j}
     $$
 
     Le démarrage à débit constant protège le gâteau et la toile, mais il allonge un peu le cycle.
@@ -251,12 +303,23 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 2. Calcule la perte de pression de l'air à travers un lit de 1,5 m.
 3. Calcule la vitesse terminale $U_t$.
 
+!!! info "Données utiles"
+    - $g = 9{,}81$ m/s² ; $P = 101\,325$ Pa ; $T = 70 + 273{,}15 = 343{,}15$ K
+    - Masse volumique de l'air : $\rho_g = 3{,}485 \times 10^{-3} \times \dfrac{P}{T}$
+    - Viscosité de l'air (Sutherland) : $\mu_g = 1{,}46 \times 10^{-6} \times \dfrac{T^{1{,}504}}{T + 120}$
+    - $d_p = 10$ µm $= 10^{-5}$ m ; $\rho_p = 2\,560$ kg/m³ ; $\phi = 0{,}999$ ; $H = 1{,}5$ m
+    - Porosité (Broadhurst) : $\varepsilon_{mf} = 0{,}586\,\phi^{-0{,}72}\,Ar^{-0{,}029}\left(\dfrac{\rho_g}{\rho_p}\right)^{0{,}021}$
+
 ??? success "Correction"
 
     **Propriétés de l'air** ($T = 343{,}15$ K, $P = 101\,325$ Pa)
 
     $$
-    \rho_g = 3{,}485 \times 10^{-3} \times \frac{P}{T} = 3{,}485 \times 10^{-3} \times \frac{101\,325}{343{,}15} = 1{,}029 \text{ kg/m}^3 \qquad \mu_g = 1{,}46 \times 10^{-6} \times \frac{T^{1{,}504}}{T + 120} = 1{,}46 \times 10^{-6} \times \frac{343{,}15^{1{,}504}}{343{,}15 + 120} = 2{,}05 \times 10^{-5} \text{ Pa}\cdot\text{s}
+    \rho_g = 3{,}485 \times 10^{-3} \times \frac{P}{T} = 3{,}485 \times 10^{-3} \times \frac{101\,325}{343{,}15} = 1{,}029 \text{ kg/m}^3
+    $$
+
+    $$
+    \mu_g = 1{,}46 \times 10^{-6} \times \frac{T^{1{,}504}}{T + 120} = 1{,}46 \times 10^{-6} \times \frac{343{,}15^{1{,}504}}{343{,}15 + 120} = 2{,}05 \times 10^{-5} \text{ Pa}\cdot\text{s}
     $$
 
     **Nombre d'Archimède** ($d_p = 10 \times 10^{-6}$ m : attention à la puissance)
@@ -312,6 +375,14 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 2. Calcule les vitesses terminales.
 3. Évalue la perte de pression à travers le lit.
 
+!!! info "Données utiles"
+    - $g = 9{,}81$ m/s² ; $P = 101\,325$ Pa ; $T = 80 + 273{,}15 = 353{,}15$ K
+    - Sphères : $\phi = 1$ ; $d_{p1} = 1{,}2 \times 10^{-3}$ m et $d_{p2} = 2{,}8 \times 10^{-3}$ m
+
+!!! note "Valeurs reprises de l'exercice 6"
+    - $\rho_g = 3{,}485 \times 10^{-3} \times \dfrac{P}{T}$ et $\mu_g = 1{,}46 \times 10^{-6} \times \dfrac{T^{1{,}504}}{T + 120}$
+    - $\varepsilon_{mf} = 0{,}586\,\phi^{-0{,}72}\,Ar^{-0{,}029}\left(\dfrac{\rho_g}{\rho_p}\right)^{0{,}021}$
+
 ??? success "Correction"
 
     **Air à 80 °C** ($T = 353{,}15$ K), avec les mêmes formules qu'à l'exercice 6 : $\rho_g = 3{,}485 \times 10^{-3} \times 101\,325 / 353{,}15 = 0{,}999$ kg/m³ et $\mu_g = 1{,}46 \times 10^{-6} \times 353{,}15^{1{,}504} / (353{,}15 + 120) = 2{,}1 \times 10^{-5}$ Pa·s.
@@ -359,6 +430,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 *Traitement du sol, TD 2, question 5.* On fluidise des particules sphériques de 0,22 mm et de 2 400 kg/m³ avec de l'air ($\rho = 1{,}2$ kg/m³, $\mu = 1{,}9 \times 10^{-5}$ Pa·s). Calcule $U_{mf}$ pour une porosité de 0,48 en utilisant l'équation d'Ergun.
 
+!!! info "Données utiles"
+    - $g = 9{,}81$ m/s² ; $d_p = 0{,}22$ mm $= 0{,}22 \times 10^{-3}$ m ; $\phi_s = 1$ (sphères) ; $\varepsilon_{mf} = 0{,}48$
+    - Équation d'Ergun : $\dfrac{1{,}75}{\varepsilon_{mf}^3\,\phi_s}\,Re_{mf}^2 + \dfrac{150\,(1 - \varepsilon_{mf})}{\varepsilon_{mf}^3\,\phi_s^2}\,Re_{mf} = Ar$
+    - Racine positive de $a\,x^2 + b\,x + c = 0$ : $x = \dfrac{-b + \sqrt{b^2 - 4ac}}{2a}$
+
 ??? success "Correction (non corrigée en cours)"
 
     $$
@@ -374,7 +450,11 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
     Avec $\phi_s = 1$ et $\varepsilon_{mf} = 0{,}48$ :
 
     $$
-    \frac{1{,}75}{0{,}48^3} = 15{,}8 \qquad \frac{150 \times (1 - 0{,}48)}{0{,}48^3} = 705
+    \frac{1{,}75}{0{,}48^3} = 15{,}8
+    $$
+
+    $$
+    \frac{150 \times (1 - 0{,}48)}{0{,}48^3} = 705
     $$
 
     $$
@@ -394,6 +474,12 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 
 1. Quelle quantité de TCE les plantes extraient-elles par an ?
 2. Combien de temps faut-il pour éliminer 90 % de la pollution ?
+
+!!! info "Données utiles"
+    - $M_0 = 2{,}47$ t/ha ; $C = 100$ mg/L ; 3 700 arbres/ha ; 2 274 L/arbre/an ; $FC = 0{,}74$
+    - 1 t $= 10^9$ mg
+    - Quantité extraite : $U = FC \times T \times C$, avec $T$ la transpiration totale (L/ha/an)
+    - Cinétique du 1er ordre : $k = \dfrac{U}{M_0}$ et $t = -\dfrac{\ln(1 - \text{taux})}{k}$
 
 ??? success "Correction"
 
@@ -428,6 +514,13 @@ La Vittel contient 240 mg/L de Ca²⁺ et 42 mg/L de Mg²⁺. Calcule son TH.
 2. Temps pour éliminer 90 % de la pollution ?
 3. Même question avec 4 500 et 5 500 arbres/ha.
 4. Quelles sont les limites de la phytoremédiation et les risques liés à la biomasse contaminée ?
+
+!!! info "Données utiles"
+    - $M_0 = 5{,}2$ t/ha ; $C = 95$ mg/L ; 2 800 L/arbre/an ; $FC = 0{,}75$
+    - 1 kg $= 10^6$ mg ; $-\ln(0{,}1) = 2{,}303$
+
+!!! note "Méthode reprise de l'exercice 9"
+    $U = FC \times T \times C$, puis $k = \dfrac{U}{M_0}$ et $t = -\dfrac{\ln(1 - 0{,}90)}{k}$
 
 ??? success "Correction (non corrigée en cours)"
 
@@ -472,6 +565,10 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
 2. Détermine les vitesses terminales de chute $U_{t1}$ et $U_{t2}$.
 3. Évalue la perte de pression de l'air à travers le lit.
 
+!!! info "Données utiles (en plus de l'énoncé)"
+    - $g = 9{,}81$ m/s² ; $d_p = 2{,}6$ cm $= 0{,}026$ m
+    - $Ar_i = \dfrac{\rho_G\,(\rho_{p,i} - \rho_G)\,d_p^3\,g}{\mu_G^2}$ et $U = \dfrac{Re\,\mu_G}{\rho_G\,d_p}$
+
 ??? success "Correction"
 
     **Nombres d'Archimède** ($d_p = 0{,}026$ m)
@@ -492,13 +589,17 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
 
     $$
     Re_{mf1} = \sqrt{26^2 + 0{,}041 \times 2{,}55 \times 10^8} - 26 = 3\,205
-    \qquad
+    $$
+
+    $$
     U_{mf1} = \frac{Re_{mf1}\,\mu_G}{\rho_G\,d_p} = \frac{3\,205 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 1{,}85 \text{ m/s}
     $$
 
     $$
     Re_{mf2} = \sqrt{26^2 + 0{,}041 \times 1{,}27 \times 10^8} - 26 = 2\,256
-    \qquad
+    $$
+
+    $$
     U_{mf2} = \frac{2\,256 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 1{,}30 \text{ m/s}
     $$
 
@@ -506,13 +607,17 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
 
     $$
     Re_{t1} = \sqrt{3 \times 2{,}55 \times 10^8} = 27\,640
-    \qquad
+    $$
+
+    $$
     U_{t1} = \frac{Re_{t1}\,\mu_G}{\rho_G\,d_p} = \frac{27\,640 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 15{,}9 \text{ m/s}
     $$
 
     $$
     Re_{t2} = \sqrt{3 \times 1{,}27 \times 10^8} = 19\,516
-    \qquad
+    $$
+
+    $$
     U_{t2} = \frac{19\,516 \times 1{,}8 \times 10^{-5}}{1{,}2 \times 0{,}026} = 11{,}3 \text{ m/s}
     $$
 
@@ -520,7 +625,9 @@ On veut trier, avant stockage, des particules de sol traitées sèches (indice 2
 
     $$
     \bar U_1 = \frac{U_{t1} + U_{mf1}}{2} = \frac{15{,}9 + 1{,}85}{2} = 8{,}9 \text{ m/s}
-    \qquad
+    $$
+
+    $$
     \bar U_2 = \frac{11{,}3 + 1{,}30}{2} = 6{,}3 \text{ m/s}
     $$
 

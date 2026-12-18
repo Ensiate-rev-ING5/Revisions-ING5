@@ -171,6 +171,11 @@ La commune de Valmont (18 000 habitants) veut construire une médiathèque neuve
 4. Le contrôle technique est-il obligatoire ? Quelles missions minimum ?
 5. Liste les éléments de la mission de base que la commune devra confier à la MOE.
 
+!!! info "Données utiles"
+    - Montant estimé des travaux : 4,2 M€ HT ; seuil européen des marchés de travaux (support du cours) : 5 538 000 € HT.
+    - Sous le seuil : MAPA ; au-dessus : appel d'offres (AO).
+    - Contrôle technique obligatoire pour les ERP de 1re à 4e catégorie.
+
 ??? success "Correction"
 
     1. Oui : MOA public (commune) + construction neuve d’un bâtiment. La loi MOP s’applique obligatoirement.
@@ -194,6 +199,12 @@ Un département construit un collège. Au moment de signer le marché de MOE, l�
 2. Calcule la rémunération définitive. Par quel acte est-elle fixée ?
 3. En prenant les parts indicatives du cours (valeurs moyennes : ESQ 5 %, APS 9,5 %, APD 17,5 %, PRO 20 %, AMT 7,5 %, VISA 8,5 %, DET 26 %, AOR 6 %), calcule le montant de la DET sur la rémunération définitive.
 4. Le département doit-il prévoir le 1 % artistique ? Sur quelle base ?
+
+!!! info "Données utiles"
+    - Part travaux de l'enveloppe : 8 000 000 € HT ; coût prévisionnel définitif (APD) : 8 600 000 € HT ; taux $t = 11$ %.
+    - Rémunération provisoire : $R_p = \text{part travaux} \times t$ ; rémunération définitive : $R_d = C_{APD} \times t$.
+    - Montant d'un élément de mission : $R_{élément} = R_d \times \text{part de l'élément}$ (DET = 26 %).
+    - 1 % artistique : $1\ \% \times$ montant HT des travaux fixé à l'APD.
 
 ??? success "Correction"
 
@@ -257,6 +268,9 @@ Tu es en alternance chez un MOE et tu relis le DCE d’un marché de travaux all
 3. Le CCAP prévoit des pénalités de retard mais pas de plafond. Est-ce illégal ? Que conseilles-tu ?
 4. L’entreprise de plomberie veut sous-traiter 15 000 € TTC de travaux à un sous-traitant, qui lui-même sous-traite une partie à un artisan. Qui a droit au paiement direct ? Quelle formalité ?
 5. Le MOA veut pouvoir réutiliser librement les plans du bâtiment pour un autre projet. Quelle option du CCAG choisir ?
+
+!!! info "Données utiles"
+    - Paiement direct du sous-traitant de 1er rang à partir de 600 € TTC.
 
 ??? success "Correction"
 
