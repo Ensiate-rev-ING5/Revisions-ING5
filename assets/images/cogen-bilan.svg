@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="330" rx="18" fill="#f6f8fc"/>
+  <text x="24" y="34" font-size="16" font-weight="800" fill="#1a2843">Même besoin, deux solutions : 40 kWh d'électricité + 45 kWh de chaleur</text>
+  <!-- Cogénération -->
+  <text x="24" y="70" font-size="13" font-weight="700" fill="#f0a030">COGÉNÉRATION</text>
+  <rect x="24" y="82" width="120" height="100" rx="10" fill="#1a2843"/>
+  <text x="84" y="124" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">100</text>
+  <text x="84" y="144" font-size="11" fill="#d7deec" text-anchor="middle">kWh gaz (PCI)</text>
+  <path d="M144 82 C220 82 220 82 300 82 L300 122 L144 122 Z" fill="#3576bd" opacity=".85"/>
+  <path d="M144 122 L300 132 L300 177 L144 167 Z" fill="#f0a030" opacity=".9"/>
+  <path d="M144 167 L300 192 L300 207 L144 182 Z" fill="#9aa3b5" opacity=".7"/>
+  <text x="310" y="107" font-size="12" fill="#1a2843"><tspan font-weight="800">40</tspan> électricité (η<tspan font-size="9" dy="3">e</tspan><tspan dy="-3"> = 40 %)</tspan></text>
+  <text x="310" y="159" font-size="12" fill="#1a2843"><tspan font-weight="800">45</tspan> chaleur utile (η<tspan font-size="9" dy="3">th</tspan><tspan dy="-3"> = 45 %)</tspan></text>
+  <text x="310" y="204" font-size="12" fill="#5b6b8c"><tspan font-weight="800">15</tspan> pertes</text>
+  <!-- Séparé -->
+  <line x1="470" y1="60" x2="470" y2="300" stroke="#d5dbe7" stroke-width="2"/>
+  <text x="494" y="70" font-size="13" font-weight="700" fill="#5b6b8c">PRODUCTION SÉPARÉE</text>
+  <rect x="494" y="82" width="110" height="75" rx="10" fill="#3576bd"/>
+  <text x="549" y="115" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">75,5</text>
+  <text x="549" y="134" font-size="10" fill="#fff" text-anchor="middle">centrale (η = 53 %)</text>
+  <text x="614" y="124" font-size="12" fill="#1a2843">→ 40 élec.</text>
+  <rect x="494" y="167" width="110" height="50" rx="10" fill="#f0a030"/>
+  <text x="549" y="192" font-size="20" font-weight="800" fill="#1a2843" text-anchor="middle">50</text>
+  <text x="549" y="208" font-size="10" fill="#1a2843" text-anchor="middle">chaudière (η = 90 %)</text>
+  <text x="614" y="197" font-size="12" fill="#1a2843">→ 45 chaleur</text>
+  <text x="494" y="245" font-size="13" fill="#1a2843">Total : <tspan font-weight="800">125,5 kWh</tspan> d'énergie primaire</text>
+  <!-- Bilan -->
+  <rect x="24" y="262" width="712" height="46" rx="12" fill="#6db446" opacity=".18"/>
+  <text x="40" y="291" font-size="14" fill="#2e5e38">Économie d'énergie primaire : <tspan font-weight="800">1 − 100 / 125,5 ≈ 20 %</tspan>  (rendements de référence indicatifs)</text>
+</svg>

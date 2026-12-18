@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Inter, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a2843"/></marker></defs>
+  <rect width="760" height="330" rx="18" fill="#f6f8fc"/>
+  <text x="24" y="34" font-size="16" font-weight="800" fill="#1a2843">Exploiter un essai de filtration : la droite t/V = a·V + b</text>
+  <!-- axes -->
+  <line x1="80" y1="280" x2="420" y2="280" stroke="#1a2843" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="80" y1="280" x2="80" y2="60" stroke="#1a2843" stroke-width="2" marker-end="url(#a)"/>
+  <text x="400" y="300" font-size="12" fill="#1a2843">V (m³)</text>
+  <text x="30" y="70" font-size="12" fill="#1a2843">t/V</text>
+  <text x="26" y="84" font-size="10" fill="#5b6b8c">(s/m³)</text>
+  <rect x="82" y="70" width="210" height="208" fill="#f0a030" opacity=".18"/>
+  <text x="170" y="92" font-size="13" font-weight="800" fill="#b06f00">Zone I</text>
+  <text x="140" y="108" font-size="10" fill="#b06f00">on garde ces points</text>
+  <text x="330" y="140" font-size="13" font-weight="800" fill="#2e5e38">Zone II</text>
+  <line x1="292" y1="70" x2="292" y2="278" stroke="#5b6b8c" stroke-dasharray="5 4"/>
+  <path d="M80 232 L292 176 C330 166 360 150 385 80" fill="none" stroke="#1a2843" stroke-width="3"/>
+  <circle cx="150" cy="213.5" r="5" fill="#3576bd"/><circle cx="240" cy="189.7" r="5" fill="#3576bd"/>
+  <g stroke="#3576bd" stroke-dasharray="3 3"><line x1="80" y1="213.5" x2="150" y2="213.5"/><line x1="150" y1="213.5" x2="150" y2="280"/><line x1="80" y1="189.7" x2="240" y2="189.7"/><line x1="240" y1="189.7" x2="240" y2="280"/></g>
+  <text x="143" y="296" font-size="11" fill="#3576bd">V₁</text><text x="233" y="296" font-size="11" fill="#3576bd">V₂</text>
+  <text x="86" y="244" font-size="11" fill="#de6339" font-weight="700">b</text>
+  <!-- explications -->
+  <g font-size="12" fill="#1a2843">
+    <text x="450" y="90" font-weight="800">Méthode</text>
+    <text x="450" y="114">1. Tableau t, V, puis t/V.</text>
+    <text x="450" y="136">2. Tracer t/V en fonction de V.</text>
+    <text x="450" y="158">3. Pente a = (t₂/V₂ − t₁/V₁) / (V₂ − V₁)</text>
+    <text x="450" y="180">4. Ordonnée b = t/V − a·V</text>
+    <text x="450" y="202">5. a donne R_G (gâteau),</text>
+    <text x="466" y="220">b donne R_F (support).</text>
+    <text x="450" y="252" fill="#5b6b8c" font-size="11">Zone II : la pression n'est plus</text>
+    <text x="450" y="268" fill="#5b6b8c" font-size="11">constante ou le filtre est plein,</text>
+    <text x="450" y="284" fill="#5b6b8c" font-size="11">on n'utilise pas ces points.</text>
+  </g>
+</svg>
