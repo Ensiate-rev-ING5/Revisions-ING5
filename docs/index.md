@@ -27,7 +27,7 @@ Les matières sont rangées en quatre thèmes. Chacune a la même structure : un
 
 !!! warning "Avant de réviser : ce site n'est pas le cours"
 
-    Les fiches sont écrites par des étudiants, souvent avec l'aide d'une IA (Claude), à partir de nos notes de cours. Elles ont été relues mais peuvent contenir des erreurs. Les fiches concernées portent le badge **IA · à vérifier**. En cas de doute, c'est le support du prof qui fait foi.
+    Les fiches sont écrites par des étudiants, souvent avec l'aide d'une IA, à partir de nos notes de cours. Elles ont été relues mais peuvent contenir des erreurs. Les fiches concernées portent le badge **IA · à vérifier**. En cas de doute, c'est le support du prof qui fait foi.
 
 ## :material-lightbulb-on-outline: Comment utiliser le site
 
