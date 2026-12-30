@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 40 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -161,13 +161,13 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
 
     > La gazéification (700 à 1 000 °C, peu d'oxygène et de la vapeur) donne un syngaz. Biogaz et digestat viennent de la méthanisation, l'éthanol de la fermentation alcoolique.
 
-17. Quel gazéifieur donne le gaz le **moins chargé** en goudrons ?
+17. Quel est l'avantage principal d'un gazéifieur à **co-courant** (tirage descendant) ?
 
-    - [ ] À contre-courant (tirage ascendant)
-    - [x] À co-courant (tirage descendant)
-    - [ ] Les deux donnent la même teneur.
+    - [ ] Il accepte des biomasses très humides.
+    - [x] La gazéification est plus efficace et plus complète.
+    - [ ] Il est le plus simple à construire.
 
-    > En co-courant, le gaz traverse la zone chaude : les goudrons sont mieux convertis. Le contre-courant accepte des biomasses très humides, mais son gaz est plus chargé.
+    > Les gaz restent plus longtemps dans le gazéifieur et passent par des températures plus élevées. Accepter l'humidité et être simple à construire sont les avantages du contre-courant.
 
 18. Que désigne la filière BtL (*Biomass to Liquid*) ?
 
@@ -281,5 +281,88 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] Couper l'air sous la grille à chaque variation
 
     > Son temps de réponse est long comparé à celui d'une chaudière gaz ou fioul.
+
+31. Quel est l'intérêt de la **torréfaction** d'une biomasse ?
+
+    - [ ] Produire directement de l'électricité
+    - [x] Améliorer sa densité énergétique et faciliter son transport
+    - [ ] Détruire les composés organochlorés
+    - [ ] Produire du biogaz
+
+    > La torréfaction sèche et torréfie partiellement la biomasse (copeaux, déchets agricoles).
+
+32. Quel est l'avantage d'un gazéifieur à **contre-courant** (tirage ascendant) ?
+
+    - [x] Il accepte des biomasses beaucoup plus humides.
+    - [ ] La gazéification y est plus complète qu'à co-courant.
+    - [ ] Il n'a pas besoin d'oxydant.
+
+    > Il est aussi plus simple à construire et ses cendres tombent au fond. La gazéification plus complète est l'avantage du co-courant.
+
+33. Dans un gazéifieur, qu'apporte un **lit fluidisé** par rapport à une grille fixe ?
+
+    - [ ] Il fonctionne sans flux de gaz.
+    - [ ] Il ne laisse aucune cendre.
+    - [x] Les réactions ont lieu dans tout le lit : meilleure cinétique et meilleur transfert de chaleur.
+
+    > Le gaz ascendant soulève et suspend les particules, qui se comportent comme un fluide.
+
+34. Quel composé toxique pour les bactéries vient de la fermentation des **protéines** en méthanisation ?
+
+    - [ ] Le méthane
+    - [ ] Le glycérol
+    - [ ] Les siloxanes
+    - [x] L'ammonium
+
+    > On le limite en ajustant les matières premières (moins de protéines), la température et le pH.
+
+35. Pourquoi l'incinération de déchets demande-t-elle une surveillance étroite des émissions ?
+
+    - [ ] Parce que les déchets ne contiennent jamais de biomasse.
+    - [x] Parce que leur composition très variable peut donner de nombreux polluants.
+    - [ ] Parce que la combustion se fait sans oxygène.
+
+    > SO₂, NOx, CO, métaux lourds, fluor, dioxines et furanes, COV… : c'est l'hétérogénéité du combustible qui est en cause.
+
+36. Quel est un inconvénient des torches à plasma pour traiter des déchets ?
+
+    - [ ] Une température trop basse
+    - [ ] Un temps de traitement très long
+    - [x] Un coût élevé et une courte durée de vie des électrodes
+
+    > La technique (3 000 à 8 000 °C) détruit très bien les molécules réfractaires, mais elle est coûteuse et techniquement difficile.
+
+37. En quoi consiste la **fermentation obscure** ?
+
+    - [x] Une digestion dont on bloque la méthanogenèse, pour récupérer le H₂
+    - [ ] Une fermentation alcoolique suivie d'une distillation
+    - [ ] Une gazéification à basse température
+
+    > En méthanisation, le H₂ sert à produire du CH₄. En inhibant cette dernière étape, on le récupère.
+
+38. Quelle chaîne convertit une biomasse **sèche lignocellulosique** en dihydrogène ?
+
+    - [ ] Méthanisation, reformage, CO-shift
+    - [ ] Fermentation alcoolique, reformage, CO-shift
+    - [x] Gazéification, CO-shift
+
+    > La méthanisation convient aux biomasses humides et digestibles, la fermentation alcoolique à l'amidon et aux sucres.
+
+39. Un moteur à essence passe à l'éthanol, à volume injecté égal. Que se passe-t-il ?
+
+    - [ ] La puissance augmente nettement.
+    - [x] La puissance baisse, car le PCI de l'éthanol est plus faible.
+    - [ ] Rien ne change, le rapport air / carburant est le même.
+
+    > Environ 27 MJ/kg pour l'éthanol, contre environ 47 MJ/kg pour l'essence dans le tableau du cours. Il faut aussi adapter le rapport air / carburant.
+
+40. On gazéifie 12 kg/s de carbone pur à la vapeur : C + H₂O → CO + H₂. Quel débit minimal de vapeur faut-il ?
+
+    - [ ] 8 kg/s
+    - [ ] 12 kg/s
+    - [x] 18 kg/s
+    - [ ] 24 kg/s
+
+    > 12 kg/s de carbone = 1 kmol/s. Il faut autant de moles d'eau, soit $1 \times 18 = 18$ kg/s.
 
 </div>

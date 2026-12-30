@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil. D'autres quiz du cours sont dans les [exercices corrigés](exercices.md).
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 40 du quiz. Ton meilleur score est gardé sur cet appareil. D'autres quiz du cours sont dans les [exercices corrigés](exercices.md).
 
 <div class="quiz" markdown>
 
@@ -277,5 +277,88 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [x] Plus de 1 000 salariés et 450 M€ de chiffre d'affaires
 
     > Les PME sont touchées indirectement, car leurs grands clients leur demandent des données carbone.
+
+31. Une école est calculée à 800 kgCO₂eq/m². Permis déposé en mars 2027 (seuil 770). Est-elle conforme ?
+
+    - [ ] Oui, elle est sous 810.
+    - [x] Non, elle dépasse le seuil de 30, soit environ 4 %.
+    - [ ] Non, elle dépasse le seuil de 30 %.
+
+    > $800 - 770 = 30$ kgCO₂eq/m² et $30 / 770 \approx 3{,}9$ %. Le seuil de 810 est celui des bureaux.
+
+32. Un immeuble collectif est calculé à 610 kgCO₂eq/m². Quelle date de dépôt de permis le rend conforme ?
+
+    - [x] Le 14 décembre 2027
+    - [ ] Le 28 février 2028
+    - [ ] Les deux
+
+    > Seuil de 650 jusqu'à fin 2027, puis 580 à partir de 2028. Quelques semaines changent le diagnostic.
+
+33. Un bâtiment compte 1 800 m³ de béton à 400 kgCO₂eq/m³, pour 2 000 m² de surface de référence. Que pèse la structure dans l'Ic ?
+
+    - [ ] 36 kgCO₂eq/m²
+    - [ ] 90 kgCO₂eq/m²
+    - [x] 360 kgCO₂eq/m²
+    - [ ] 720 000 kgCO₂eq/m²
+
+    > $1\,800 \times 400 = 720\,000$ kgCO₂eq, puis $720\,000 / 2\,000 = 360$ kgCO₂eq/m². La structure est souvent le premier levier.
+
+34. Un total de 1 800 000 kgCO₂eq comprend 720 000 pour la structure. La structure émet 30 % de moins. Quel est le nouveau total ?
+
+    - [ ] 504 000 kgCO₂eq
+    - [ ] 1 260 000 kgCO₂eq
+    - [x] 1 584 000 kgCO₂eq
+
+    > Les 30 % portent sur la structure seule : $720\,000 \times 0{,}30 = 216\,000$ à retirer du total.
+
+35. Bureaux de 4 000 m², référence 200 kWh/m²/an. Quelle économie annuelle faut-il atteindre en 2030 ?
+
+    - [ ] 80 000 kWh
+    - [x] 320 000 kWh
+    - [ ] 480 000 kWh
+    - [ ] 800 000 kWh
+
+    > Objectif : $200 \times 0{,}6 = 120$ kWh/m²/an. Économie : $80 \times 4\,000 = 320\,000$ kWh par an.
+
+36. Quel levier limite le plus vite la surchauffe d'été ?
+
+    - [ ] Un climatiseur
+    - [ ] Un double vitrage
+    - [x] Les protections solaires extérieures
+
+    > Le seuil de degrés-heures sert justement à ne pas régler l'été par la climatisation.
+
+37. Qu'est-ce que l'énergie **primaire** ?
+
+    - [ ] Celle que lit le compteur
+    - [x] Celle prélevée dans la nature avant conversion
+    - [ ] Uniquement l'énergie renouvelable
+
+    > L'énergie finale est celle du compteur. Un coefficient relie les deux.
+
+38. Quel étage de la hiérarchie des déchets vient juste après la prévention ?
+
+    - [x] Le réemploi
+    - [ ] Le recyclage
+    - [ ] La valorisation énergétique
+    - [ ] Le stockage
+
+    > Prévenir, réemployer, recycler, valoriser, éliminer. Le réemploi garde le produit tel quel.
+
+39. Une ACV et un bilan par scopes ne mesurent pas la même chose. Laquelle de ces phrases est juste ?
+
+    - [ ] L'ACV mesure une entreprise sur une année.
+    - [ ] Les scopes mesurent un bâtiment sur 50 ans.
+    - [x] L'ACV mesure un produit ou un bâtiment sur son cycle de vie, les scopes une organisation sur une année.
+
+    > L'ACV s'exprime par m², les scopes en tonnes de CO₂eq. Une même tonne peut apparaître dans les deux.
+
+40. Dans l'ACV **dynamique** de la RE2020, quelle émission pèse le plus lourd ?
+
+    - [x] Celle émise dès le chantier
+    - [ ] Celle émise en année 25
+    - [ ] Celle émise en fin de vie
+
+    > Plus l'émission est tardive, moins elle pèse. Il faut donc réduire d'abord le carbone de la construction.
 
 </div>

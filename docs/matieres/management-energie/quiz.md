@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 40 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -192,14 +192,14 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
 
     > Pas d'estimation acceptée : il faut mesurer la consommation des bornes.
 
-21. Le chauffage consomme 100 000 kWh une année à 2 500 DJ, pour une moyenne de 2 214 DJ. Quel ajustement ?
+21. Le chauffage consomme 100 000 kWh une année à 2 500 DJ, pour une moyenne de 2 000 DJ. Quel ajustement ?
 
-    - [ ] +11 440 kWh
-    - [x] −11 440 kWh
-    - [ ] −28 600 kWh
-    - [ ] +12 918 kWh
+    - [ ] +20 000 kWh
+    - [x] −20 000 kWh
+    - [ ] −50 000 kWh
+    - [ ] +25 000 kWh
 
-    > $ACef = 100\,000 / 2\,500 \times (2\,214 - 2\,500) = -11\,440$ kWh. Année plus froide que la moyenne : on retire.
+    > $ACef = 100\,000 / 2\,500 \times (2\,000 - 2\,500) = -20\,000$ kWh. Année plus froide que la moyenne : on retire.
 
 22. Quel est le seuil de disproportion économique pour une action sur les **équipements** ?
 
@@ -277,5 +277,86 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [x] La consommation tracée en fonction du climat, pour repérer les dérives
 
     > On la trace à l'étape d'analyse de l'audit, avec les indicateurs de performance énergétique.
+
+31. Quelle loi a étendu le décret tertiaire aux bâtiments **neufs** ?
+
+    - [ ] La loi ELAN (2018)
+    - [x] La loi Climat et Résilience (2021)
+    - [ ] La loi AGEC (2020)
+
+    > Elle a remplacé « existants à la date de publication de la loi ELAN » par « existants ». L'année de mise en service ne compte donc plus.
+
+32. Un site compte trois bâtiments tertiaires de 400 m² chacun, exploités par la même entité. Est-il assujetti ?
+
+    - [x] Oui, le cumul atteint 1 200 m².
+    - [ ] Non, aucun bâtiment n'atteint 1 000 m².
+    - [ ] Oui, mais un seul des trois.
+
+    > On cumule les surfaces tertiaires d'une même unité foncière ou d'un même site.
+
+33. Lequel de ces locaux militaires est **assujetti** ?
+
+    - [ ] Un simulateur de vol
+    - [ ] Un centre de commandement opérationnel
+    - [x] Un hôpital militaire
+
+    > Seules les activités opérationnelles sont exemptées. Bureaux, mess, locaux de formation et hôpitaux restent assujettis.
+
+34. Un exploitant d'espaces de coworking reçoit toutes les factures et loue des bureaux à ses clients. Qui est l'entité assujettie ?
+
+    - [ ] Chacun de ses clients
+    - [x] L'exploitant du coworking
+    - [ ] Personne
+
+    > C'est une offre de service, pas une vraie sous-location. En vraie sous-location longue durée, c'est le sous-locataire qui déclare.
+
+35. Un magasin franchisé constitue-t-il une entité fonctionnelle assujettie distincte ?
+
+    - [ ] Non, c'est la franchise qui déclare pour tous.
+    - [ ] Non, un franchisé est un sous-locataire.
+    - [x] Oui, chaque entreprise franchisée est indépendante.
+
+    > Peu importe le contrat entre le franchisé et la franchise. Les seuils de surface s'appliquent ensuite normalement.
+
+36. Quel est l'ordre des premières étapes d'un audit énergétique ?
+
+    - [x] Contact préliminaire, réunion de démarrage, recueil de données, travail sur place
+    - [ ] Travail sur place, recueil de données, contact préliminaire, rapport
+    - [ ] Réunion de démarrage, analyse, recueil de données, travail sur place
+
+    > Viennent ensuite l'analyse, le rapport et la réunion de clôture : 7 étapes en tout.
+
+37. Dans la norme d'audit, que signifie « il convient de » ?
+
+    - [ ] Une exigence à respecter
+    - [x] Une recommandation
+    - [ ] Une interdiction
+
+    > « Doit » marque une exigence, « il convient » une recommandation, « peut » une suggestion ou une autorisation.
+
+38. Un ballon d'ECS de 100 L chauffe l'eau de 15 à 60 °C chaque jour de l'année, avec un taux de fonctionnement de 60 %. Quelle consommation ?
+
+    - [ ] environ 115 kWh/an
+    - [x] environ 1 145 kWh/an
+    - [ ] environ 1 910 kWh/an
+    - [ ] environ 11 450 kWh/an
+
+    > $1{,}162 \times (60 - 15) \times 100 \times 365 \times 0{,}60 / 1\,000 \approx 1\,145$ kWh/an. Trouver 1 910, c'est oublier les 60 %.
+
+39. On remplace 120 lampes de 26 W par des LED de 18 W à 10 € pièce, pour 2 650 h/an et 100 €/MWh. Quel temps de retour brut ?
+
+    - [ ] environ 1,5 an
+    - [x] environ 4,7 ans
+    - [ ] environ 47 ans
+
+    > Économie : $120 \times 0{,}008 \times 2\,650 = 2\,544$ kWh, soit 254 €/an. $TRB = 1\,200 / 254 \approx 4{,}7$ ans.
+
+40. Une photo d'audit montre un bâtiment vitré aux stores baissés en plein jour. Que peut-on en déduire ?
+
+    - [x] Les occupants sont éblouis et l'éclairage est sans doute surconsommé.
+    - [ ] Le bâtiment est mal isolé.
+    - [ ] La ventilation est en panne.
+
+    > L'audit s'appuie aussi sur l'observation du comportement des occupants.
 
 </div>

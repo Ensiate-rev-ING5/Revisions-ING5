@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 40 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -277,5 +277,85 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] Rien : un modèle refuse les données fausses.
 
     > C'est une des limites de l'IA, avec l'opacité, l'invention et la consommation d'énergie.
+
+31. On photographie un menu en japonais et il s'affiche en français. Quelles IA se combinent ?
+
+    - [ ] Vision et prévision
+    - [x] OCR et texte (traduction)
+    - [ ] Voix et pilotage
+
+    > L'OCR lit les caractères sur la photo, puis une IA de texte les traduit.
+
+32. Un technicien filme une chaufferie en commentant à voix haute. On veut un rapport avec les défauts. Quelle chaîne ?
+
+    - [x] Vision, voix, puis texte
+    - [ ] OCR, prévision, puis pilotage
+    - [ ] Diffusion, puis voix
+
+    > La vision repère les fuites et la rouille, la voix transcrit les commentaires, l'IA de texte rédige le rapport.
+
+33. Un drone photographie des panneaux solaires. Quelle IA estime ensuite les kWh **perdus** ?
+
+    - [ ] La vision
+    - [ ] L'OCR
+    - [x] La prévision
+
+    > La vision repère les panneaux abîmés. Chiffrer la production perdue, c'est prévoir un nombre.
+
+34. On veut repérer une dérive anormale sur un compteur, **sans historique de pannes**. Quel apprentissage ?
+
+    - [ ] Supervisé
+    - [x] Non supervisé
+    - [ ] Par renforcement
+
+    > Sans exemple de panne étiqueté, l'IA repère seule ce qui est inhabituel.
+
+35. Détecter un pont thermique sur une image infrarouge (oui ou non), avec des images déjà marquées. Quel apprentissage ?
+
+    - [x] Supervisé
+    - [ ] Non supervisé
+    - [ ] Par renforcement
+
+    > Les images portent la bonne réponse, « pont thermique » ou « sain » : c'est une classification.
+
+36. Quel modèle prévient bien qu'une pompe à chaleur risque de tomber en panne, à partir de ses capteurs ?
+
+    - [ ] Un modèle de diffusion
+    - [ ] Un modèle de langage
+    - [x] Une forêt aléatoire
+
+    > On range chaque cas en « panne bientôt » ou « tout va bien » à partir de mesures chiffrées.
+
+37. Un assistant vocal comme Siri combine trois IA. Dans quel ordre ?
+
+    - [ ] Modèle de langage, voix → texte, texte → voix
+    - [x] Voix → texte, modèle de langage, texte → voix
+    - [ ] Texte → voix, OCR, voix → texte
+
+    > Il écoute, il comprend et prépare la réponse, puis il parle.
+
+38. Quel est l'avantage de la méthode classique, où l'humain écrit les règles ?
+
+    - [ ] Elle repère mieux les ponts thermiques sur des photos.
+    - [ ] Elle s'améliore seule avec les données.
+    - [x] Elle est simple et facile à expliquer.
+
+    > Mais on ne peut pas écrire toutes les règles pour des cas complexes, comme l'analyse d'une image.
+
+39. Une IA de prévision est très fiable tant que…
+
+    - [x] l'avenir ressemble au passé.
+    - [ ] on lui donne peu de données.
+    - [ ] la question est posée en français.
+
+    > Elle apprend sur l'historique. Face à une situation jamais vue, elle peut se tromper.
+
+40. Pourquoi un modèle de langage peut-il se tromper ?
+
+    - [ ] Parce qu'il recopie toujours une page web.
+    - [x] Parce qu'il écrit la réponse la plus probable, pas forcément la vraie.
+    - [ ] Parce qu'il applique des règles écrites à la main.
+
+    > Il devine le mot le plus probable, puis le suivant. Un humain doit vérifier les chiffres et les textes cités.
 
 </div>

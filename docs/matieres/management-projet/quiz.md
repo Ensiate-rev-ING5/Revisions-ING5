@@ -18,7 +18,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 40 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -274,5 +274,85 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] Une équipe motivée mais novice
 
     > Directif pour la crise ou les débutants, persuasif pour une équipe motivée mais novice, participatif pour une équipe compétente.
+
+31. Quelle est la différence entre la charte projet et le plan de management de projet (PMP) ?
+
+    - [ ] La charte sort de la clôture, le PMP de la définition.
+    - [x] La charte cadre le projet en phase de définition, le PMP détaille sa conduite en planification.
+    - [ ] Ce sont deux noms du même document.
+
+    > La charte est une synthèse signée par le sponsor, qui lance le projet. Le PMP la détaille et fixe la référence du projet.
+
+32. Remets ces outils dans l'ordre du DMAIC.
+
+    - [ ] Pareto, QQOQCP, plan de suivi, gains/efforts
+    - [ ] Gains/efforts, Pareto, QQOQCP, plan de suivi
+    - [x] QQOQCP, Pareto, gains/efforts, plan de suivi
+
+    > Définir (QQOQCP), Analyser (Pareto), Innover (gains/efforts), Contrôler (plan de suivi).
+
+33. Un processus est sous contrôle mais **pas centré**. Que faire ?
+
+    - [x] Recentrer la moyenne sur la cible du client
+    - [ ] Réduire d'abord la dispersion
+    - [ ] Changer la cible du client
+
+    > La dispersion est déjà maîtrisée : on déplace la moyenne sans dégrader la variabilité.
+
+34. Quelle valeur agile répond à « le suivi d'un plan » ?
+
+    - [ ] La documentation complète
+    - [ ] La négociation du contrat
+    - [x] L'adaptation au changement
+
+    > Le manifeste agile privilégie l'adaptation au changement par rapport au suivi d'un plan.
+
+35. Sur un Gantt, que représente un **losange** ?
+
+    - [ ] Une tâche critique
+    - [x] Un jalon, de durée nulle
+    - [ ] Une ressource en surcharge
+
+    > La barre représente une tâche et sa durée ; sa partie foncée, l'avancement.
+
+36. Quel niveau de défauts vise le **6 Sigma** ?
+
+    - [ ] 34 défauts pour mille
+    - [ ] 3,4 défauts pour mille
+    - [x] 3,4 défauts par million
+
+    > Le 6 Sigma cherche à réduire la variabilité du processus.
+
+37. Un projet a dépensé 443 k€ pour 369 k€ de travaux réalisés. Quel est le dépassement ?
+
+    - [ ] environ 8 %
+    - [x] environ 20 %
+    - [ ] environ 74 %
+
+    > $(443 - 369) / 369 = 74 / 369 \approx 20$ %. On compare la dépense à la valeur de ce qui est réalisé.
+
+38. Que dit le principe de Pareto, utilisé pour analyser les causes ?
+
+    - [x] Environ 20 % des causes produisent 80 % des effets.
+    - [ ] Toutes les causes pèsent le même poids.
+    - [ ] Un problème a toujours cinq causes.
+
+    > Il aide à concentrer l'effort sur les quelques causes principales.
+
+39. Il n'existe **aucun** processus de départ à améliorer. Peut-on lancer un DMAIC ?
+
+    - [ ] Oui, c'est fait pour créer un processus.
+    - [ ] Oui, si le sponsor est d'accord.
+    - [x] Non : il faut un existant et une performance mesurable.
+
+    > « Pas d'existant, pas de DMAIC. » Pour créer, on choisit une démarche prédictive ou agile.
+
+40. Une fois le planning de référence validé, que fait-on pendant l'exécution ?
+
+    - [ ] On le réécrit chaque semaine pour effacer les retards.
+    - [x] On le garde figé et on mesure les écarts par rapport à lui.
+    - [ ] On ne le regarde plus.
+
+    > C'est la référence du projet : sans elle, on ne peut pas dire s'il est en retard.
 
 </div>

@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 40 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -275,5 +275,88 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] Il fallait utiliser le PCS.
 
     > Un rendement compare deux énergies ou deux puissances, jamais l'une avec l'autre.
+
+31. Lequel de ces équipements **n'est pas** un moteur thermique ?
+
+    - [ ] La micro-turbine
+    - [ ] Le moteur Stirling
+    - [x] La pile à combustible SOFC
+    - [ ] La turbine à vapeur
+
+    > Elle convertit directement l'énergie chimique en électricité. Elle n'est donc pas limitée par Carnot.
+
+32. Quelle machine est à **combustion interne** ?
+
+    - [x] La micro-turbine
+    - [ ] Le moteur Stirling
+    - [ ] L'ORC
+
+    > C'est une petite turbine à combustion. Le Stirling et l'ORC reçoivent leur chaleur d'une source externe.
+
+33. Une verrerie rejette des fumées à 500 °C et ne veut brûler aucun combustible en plus. Quelle technologie ?
+
+    - [ ] Un moteur à gaz
+    - [x] Un ORC
+    - [ ] Une turbine à combustion
+
+    > L'ORC valorise une chaleur fatale à température moyenne, grâce à un fluide organique qui bout à basse température.
+
+34. Une ferme isolée possède un méthaniseur. Quelle cogénération choisir ?
+
+    - [ ] Une turbine à vapeur à soutirages
+    - [ ] Un cycle combiné
+    - [x] Un moteur à gaz alimenté au biogaz
+
+    > Le biogaz est traité (H₂S), et la chaleur sert au digesteur et aux bâtiments.
+
+35. Une raffinerie a besoin de 80 MWe et de vapeur à plusieurs pressions. Quelle solution au gaz ?
+
+    - [ ] Un moteur Stirling
+    - [x] Une turbine à combustion, une chaudière de récupération et une turbine à vapeur à soutirages
+    - [ ] Une micro-turbine
+
+    > Les soutirages délivrent la vapeur à chaque niveau de pression.
+
+36. Pourquoi une turbine à vapeur peut-elle valoriser des ordures ménagères ?
+
+    - [x] Le combustible brûle dans la chaudière, la turbine ne voit que de la vapeur propre.
+    - [ ] Ses aubes résistent aux cendres.
+    - [ ] Elle fonctionne à plus haute température qu'une turbine à combustion.
+
+    > Dans une turbine à combustion, les gaz brûlés traversent les aubes : il faut un combustible propre.
+
+37. Que vaut l'**exergie** de 500 kW de chaleur à 80 °C, avec une ambiance à 15 °C ?
+
+    - [ ] 0 kW
+    - [x] environ 92 kW
+    - [ ] environ 406 kW
+    - [ ] 500 kW
+
+    > $Ex = Q \times (1 - T_0/T) = 500 \times (1 - 288{,}15 / 353{,}15) \approx 92$ kW. Les températures sont en kelvins. Trouver 406, c'est les laisser en °C.
+
+38. Une cogénération brûle 4 000 kW et produit 1 600 kW d'électricité et 1 800 kW de chaleur, dont 1 000 kW utilisés. Quel est son rendement global **réel** ?
+
+    - [ ] 40 %
+    - [x] 65 %
+    - [ ] 85 %
+
+    > $(1\,600 + 1\,000) / 4\,000 = 65$ %. Seule la chaleur valorisée compte : 85 % est le rendement annoncé.
+
+39. Une cogénération fournit de l'eau à 90 °C. Peut-elle couvrir un besoin de vapeur à 180 °C ?
+
+    - [ ] Oui, si la puissance suffit.
+    - [ ] Oui, en augmentant le débit d'eau.
+    - [x] Non, une chaleur moins chaude ne couvre pas un besoin plus chaud.
+
+    > On compare production et besoin pour chaque niveau de température, pas seulement en puissance.
+
+40. Une cogénération brûle 800 kW et produit 300 kW d'électricité et 360 kW de chaleur. Une chaudière à 90 % donnerait la même chaleur. Quel est le rendement électrique **marginal** ?
+
+    - [ ] 37,5 %
+    - [ ] 45 %
+    - [x] 75 %
+    - [ ] 82,5 %
+
+    > La chaudière seule brûlerait $360 / 0{,}90 = 400$ kW. Le supplément est de 400 kW : $300 / 400 = 75$ %.
 
 </div>
