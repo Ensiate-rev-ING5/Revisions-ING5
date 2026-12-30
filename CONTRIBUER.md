@@ -2,13 +2,13 @@
 
 ## Ajouter une fiche
 
-1. Crée le fichier dans `docs/matieres/<matiere>/` : `index.md` (résumé), `formules.md`, `exercices.md`, `examen.md`, `memo.md` (fiche mémo d'une page, imprimable) ou `quiz.md`.
+1. Crée le fichier dans `docs/matieres/<matiere>/` : `index.md` (résumé), `formules.md`, `exercices.md`, `partiels.md` (partiels blancs), `examen.md`, `memo.md` (fiche mémo d'une page, imprimable) ou `quiz.md`.
 2. Commence le fichier par cet en-tête :
 
 ```
 ---
 matiere: biomasse
-type: formules            # resume, formules, exercices, examen, memo, quiz ou travail
+type: formules            # resume, formules, exercices, partiels, examen, memo, quiz ou travail
 description: "Une phrase qui dit ce que contient la fiche."
 ia: true                  # si la fiche a été rédigée avec une IA
 ---

@@ -22,10 +22,11 @@ TYPES = {  # type de fiche -> (ordre, libellé par défaut, icône)
     "resume": (0, "Résumé de cours", "material-text-box-outline"),
     "formules": (1, "Formules et calculs", "material-function-variant"),
     "exercices": (2, "Exercices corrigés", "material-pencil-box-outline"),
-    "examen": (3, "Pièges et examen", "material-alert-outline"),
-    "memo": (4, "Fiche mémo", "material-note-text-outline"),
-    "quiz": (5, "Quiz", "material-head-question-outline"),
-    "travail": (6, "Fiche de travail", "material-clipboard-edit-outline"),
+    "partiels": (3, "Partiels blancs", "material-file-document-edit-outline"),
+    "examen": (4, "Pièges et examen", "material-alert-outline"),
+    "memo": (5, "Fiche mémo", "material-note-text-outline"),
+    "quiz": (6, "Quiz", "material-head-question-outline"),
+    "travail": (7, "Fiche de travail", "material-clipboard-edit-outline"),
 }
 
 BANDEAU_IA = """
