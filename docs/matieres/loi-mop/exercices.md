@@ -23,6 +23,13 @@ ia: true
 
 Le contrôle comporte un QCM et une mise en situation : ces exercices suivent le même format. Fais-les sans regarder la fiche, puis ouvre les corrections.
 
+Pour les faire sur papier, comme au contrôle :
+
+[:material-file-pdf-box: Sujet en PDF](../../assets/partiels/loi-mop/loi-mop-qcm-et-cas-sujet.pdf){ .bouton-pdf }
+[:material-file-pdf-box: Corrigé en PDF](../../assets/partiels/loi-mop/loi-mop-qcm-et-cas-corrige.pdf){ .bouton-pdf }
+
+Dans le corrigé en PDF, les réponses du QCM sont en chiffres : 1 = a, 2 = b, 3 = c, 4 = d.
+
 ## Exercice 1 : QCM (20 questions)
 
 :material-timer-outline: Environ 25 min

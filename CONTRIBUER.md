@@ -39,6 +39,14 @@ La page affiche 10 questions tirées au hasard parmi toutes celles du fichier, e
 </div>
 ```
 
+### Partiels blancs
+
+Dans `partiels.md`, mets chaque sujet sous un titre `## Partiel blanc n°1`, avec sa durée, puis un corrigé replié à la fin de chaque partie. Précise que le sujet n'est pas officiel. Les PDF vont dans `docs/assets/partiels/<matiere>/` et se téléchargent avec un bouton :
+
+```
+[:material-file-pdf-box: Sujet en PDF](../../assets/partiels/<matiere>/<fichier>.pdf){ .bouton-pdf }
+```
+
 ### Fiche mémo
 
 Dans `memo.md`, mets le contenu dans `<div class="memo" markdown>` … `</div>` (deux colonnes, une page A4 à l'impression). Préfère les listes aux tableaux. Le bouton d'impression : `[:material-printer-outline: Imprimer cette fiche](#){ .bouton-imprimer }`.

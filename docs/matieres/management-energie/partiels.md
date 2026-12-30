@@ -18,7 +18,7 @@ description: "Deux partiels blancs notés sur 20 avec leur corrigé : un facile 
 
 </div>
 
-Deux sujets d'entraînement à faire en temps limité. Commence par le n°1, puis passe au n°2.
+Deux sujets d'entraînement, non officiels, à faire en temps limité. Commence par le n°1, puis passe au n°2.
 
 | Sujet | Niveau | Durée | Contenu |
 |---|---|---|---|
@@ -32,6 +32,9 @@ Deux sujets d'entraînement à faire en temps limité. Commence par le n°1, pui
 
 :material-timer-outline: 1 h, noté sur 20
 { .duree }
+
+[:material-file-pdf-box: Sujet en PDF](../../assets/partiels/management-energie/decret-tertiaire-partiel-1-sujet.pdf){ .bouton-pdf }
+[:material-file-pdf-box: Corrigé en PDF](../../assets/partiels/management-energie/decret-tertiaire-partiel-1-corrige.pdf){ .bouton-pdf }
 
 ### N°1, partie 1 : QCM (10 points)
 
@@ -262,6 +265,9 @@ Calcule l'économie annuelle en euros et le temps de retour brut.
 
 :material-timer-outline: 1 h 30, noté sur 20
 { .duree }
+
+[:material-file-pdf-box: Sujet en PDF](../../assets/partiels/management-energie/decret-tertiaire-partiel-2-sujet.pdf){ .bouton-pdf }
+[:material-file-pdf-box: Corrigé en PDF](../../assets/partiels/management-energie/decret-tertiaire-partiel-2-corrige.pdf){ .bouton-pdf }
 
 ### N°2, partie 1 : QCM (8 points)
 
