@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -106,5 +106,177 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] 90 ans
 
     > $t = \ln 10 / k = 2{,}303 / 0{,}05 \approx 46$ ans.
+
+11. $F_T$ est la somme de la poussée d'Archimède et du frottement, $F_m$ le poids. Quand y a-t-il **flottation** ?
+
+    - [x] $F_T > F_m$
+    - [ ] $F_T < F_m$
+    - [ ] $F_T = F_m$
+
+    > Si le poids l'emporte, la particule décante. À l'égalité, elle reste en suspension.
+
+12. Quelle est la concentration en solide des boues à la **sortie du filtre-presse** ?
+
+    - [ ] 1,5 à 3 %
+    - [ ] 5 à 10 %
+    - [x] 30 à 35 %
+    - [ ] 80 à 90 %
+
+    > 1,5 à 3 % à l'entrée du décanteur, 5 à 10 % au fond du décanteur, 30 à 35 % après le filtre-presse.
+
+13. Pour qu'un décanteur retienne une particule, quelle dimension compte ?
+
+    - [ ] Sa profondeur
+    - [x] Sa surface horizontale
+    - [ ] Son volume uniquement
+
+    > La condition de Hazen est $V_s \ge Q / S$ : la profondeur n'y apparaît pas.
+
+14. La loi de Stokes donne une vitesse **négative** pour une goutte de graisse. Qu'est-ce que ça veut dire ?
+
+    - [ ] Il y a forcément une erreur de calcul.
+    - [ ] La goutte reste immobile.
+    - [x] La goutte est plus légère que l'eau et remonte.
+
+    > $\rho_s < \rho_L$ : c'est de la flottation. La graisse a une densité de 0,93 environ.
+
+15. Avec quoi régénère-t-on la résine d'un adoucisseur ?
+
+    - [ ] De la chaux
+    - [x] Du sel (NaCl)
+    - [ ] Un acide
+    - [ ] Du chlore
+
+    > La résine saturée en calcium et magnésium est régénérée par le sel, d'où le bac à sel.
+
+16. Quelle plage de TH faut-il respecter selon le cours ?
+
+    - [ ] 0 à 5 °F
+    - [x] 10 à 15 °F
+    - [ ] 30 à 40 °F
+    - [ ] 70 à 80 °F
+
+    > La Vittel, avec environ 77 °F, est une eau très dure.
+
+17. Dans $t/V = aV + b$, que permet de calculer la **pente** $a$ ?
+
+    - [x] La résistance spécifique du gâteau $R_G$
+    - [ ] La résistance du support $R_F$
+    - [ ] Le volume de lavage
+
+    > L'ordonnée à l'origine $b$ donne la résistance du support $R_F$.
+
+18. Comment $R_G$ et $R_F$ doivent-ils se comparer pour un filtre bien adapté, selon le cours ?
+
+    - [x] $R_G$ est grand devant $R_F$.
+    - [ ] $R_F$ est grand devant $R_G$.
+    - [ ] Les deux sont nuls.
+
+    > C'est le signe que le filtre est adapté à l'installation : le support ne freine presque pas.
+
+19. Un cycle compte 40 min de filtration, 10 min de lavage et 10 min de nettoyage, pour 2 m³ filtrés. Quelle production par jour ?
+
+    - [ ] 24 m³
+    - [x] 48 m³
+    - [ ] 72 m³
+    - [ ] 120 m³
+
+    > $t_c = 60$ min, donc 24 cycles par jour : $24 \times 2 = 48$ m³. Ne compter que la filtration donnerait 72 m³.
+
+20. Une suspension contient 12 g de solide par kg, avec $\rho_F$ = 1 000 kg/m³. Que vaut $W$ ?
+
+    - [ ] 0,012 kg/m³
+    - [ ] 1,2 kg/m³
+    - [x] 12 kg/m³
+    - [ ] 12 000 kg/m³
+
+    > $W = 0{,}012 \times 1\,000 = 12$ kg de solide sec par m³ de filtrat.
+
+21. En filtration à **débit constant**, que devient la différence de pression au cours du temps ?
+
+    - [ ] Elle baisse.
+    - [ ] Elle reste constante.
+    - [x] Elle augmente.
+
+    > Le gâteau s'épaissit et freine l'écoulement. Quand on atteint la pression maximale, on passe à pression constante.
+
+22. L'eau à 10 °C a une viscosité cinématique de 1,306 × 10⁻⁶ m²/s. Quelle est sa viscosité dynamique ?
+
+    - [ ] 1,306 × 10⁻⁹ Pa·s
+    - [ ] 1,306 × 10⁻⁶ Pa·s
+    - [x] 1,306 × 10⁻³ Pa·s
+    - [ ] 1,306 Pa·s
+
+    > $\mu = \nu \times \rho = 1{,}306 \times 10^{-6} \times 1\,000 = 1{,}306 \times 10^{-3}$ Pa·s.
+
+23. Qu'est-ce que la **désorption** thermique ?
+
+    - [ ] Fixer les polluants à la surface d'un solide
+    - [x] Chauffer le sol pour faire passer les polluants en phase gazeuse
+    - [ ] Faire pomper les polluants par des plantes
+    - [ ] Dissoudre les polluants dans l'eau
+
+    > Se fixer à la surface d'un solide, c'est l'adsorption. Les plantes, c'est la phytoremédiation.
+
+24. Vers quelle température travaille-t-on en désorption thermique en France, selon le cours ?
+
+    - [ ] 100 °C
+    - [ ] 250 °C
+    - [x] 550 °C
+    - [ ] 1 200 °C
+
+    > On chauffe par étapes, la première vers 250 °C. En Allemagne, c'est environ 100 °C de plus.
+
+25. Entre quelles vitesses d'air fait-on fonctionner un lit fluidisé ?
+
+    - [ ] En dessous de $U_{mf}$
+    - [x] Entre $U_{mf}$ et $U_t$
+    - [ ] Au-dessus de $U_t$
+
+    > Sous $U_{mf}$, le lit reste fixe. Au-delà de $U_t$, les particules sont emportées.
+
+26. On double le diamètre des particules. Par combien le nombre d'Archimède est-il multiplié ?
+
+    - [ ] 2
+    - [ ] 4
+    - [x] 8
+    - [ ] 16
+
+    > $Ar$ dépend de $d_p^3$ : $2^3 = 8$. Une erreur sur le diamètre fausse donc tout le calcul.
+
+27. Pour des particules très fines, en régime de Stokes, $Ar$ = 9. Que vaut $Re_t$ ?
+
+    - [x] 0,5
+    - [ ] 2
+    - [ ] 5,2
+    - [ ] 162
+
+    > $Re_t = Ar / 18 = 9 / 18 = 0{,}5$, bien inférieur à 1. La formule $\sqrt{3\,Ar}$ (5,2) vaut pour les grosses particules.
+
+28. Dans un lit fluidisé qui sert à **trier** des particules, où vont les plus légères ?
+
+    - [x] En haut du lit
+    - [ ] En bas du lit
+    - [ ] Elles se répartissent partout de façon égale.
+
+    > Les plus lourdes restent en bas.
+
+29. Des arbres transpirent 5 000 000 L/an par hectare, l'eau du sol contient 2 mg/L de polluant et $FC$ = 0,8. Quelle quantité extraite par an ?
+
+    - [ ] 0,8 kg/ha
+    - [x] 8 kg/ha
+    - [ ] 10 kg/ha
+    - [ ] 8 000 kg/ha
+
+    > $U = FC \times T \times C = 0{,}8 \times 5 \times 10^6 \times 2 = 8 \times 10^6$ mg, soit 8 kg/an/ha.
+
+30. Les plantes extraient 8 kg/an d'un polluant dont le sol contient 100 kg au départ. Que vaut $k$ ?
+
+    - [ ] 0,008 an⁻¹
+    - [x] 0,08 an⁻¹
+    - [ ] 12,5 an⁻¹
+    - [ ] 800 an⁻¹
+
+    > $k = U / M_0 = 8 / 100 = 0{,}08$ an⁻¹.
 
 </div>

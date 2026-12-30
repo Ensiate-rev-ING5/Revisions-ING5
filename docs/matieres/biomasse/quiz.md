@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -108,5 +108,178 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] La fermenter en éthanol sans prétraitement.
 
     > La lignine n'est pas digérée sans prétraitement. Une biomasse sèche et ligneuse va en voie thermique.
+
+11. À quelles conditions le CO₂ émis par la combustion de la biomasse est-il considéré comme neutre ?
+
+    - [ ] Il suffit que la biomasse soit d'origine végétale.
+    - [x] Raisonner sur tous les GES et tout le cycle de vie, et ne pas consommer plus vite que la repousse.
+    - [ ] Il faut que la chaudière soit équipée de filtres.
+
+    > Le CO₂ émis a été capté pendant la croissance de la plante. Si on prélève plus vite que ça ne pousse, la biomasse devient une source de carbone.
+
+12. Dans l'analyse immédiate, comment mesure-t-on les matières volatiles ?
+
+    - [ ] Par la perte de masse à 100 °C
+    - [ ] Par la masse qui reste après combustion complète
+    - [x] Par la perte de masse en chauffant sans oxygène
+    - [ ] Par spectroscopie
+
+    > La perte à 100 °C donne l'humidité, le résidu brûlé ensuite est le carbone fixe, et ce qui reste à la fin ce sont les cendres.
+
+13. Quel constituant du bois forme l'essentiel du résidu carboné après pyrolyse ?
+
+    - [ ] La cellulose
+    - [ ] L'hémicellulose
+    - [x] La lignine
+
+    > Cellulose et hémicellulose se convertissent complètement en gaz entre 200 et 280 °C environ. La lignine se décompose de 110 à 650 °C et donne l'essentiel du charbon.
+
+14. Une biomasse a un PCI daf de 18 MJ/kg, 30 % d'humidité et 2 % de cendres sur brut. Quel est son PCI brut ($L_v$ = 2,25 MJ/kg) ?
+
+    - [x] environ 11,6 MJ/kg
+    - [ ] environ 12,2 MJ/kg
+    - [ ] environ 12,6 MJ/kg
+    - [ ] environ 18 MJ/kg
+
+    > $PCI_{ar} = 18 \times (1 - 0{,}30 - 0{,}02) - 2{,}25 \times 0{,}30 = 12{,}24 - 0{,}675 \approx 11{,}6$ MJ/kg. Trouver 12,2, c'est oublier l'évaporation de l'eau.
+
+15. Une biomasse contient 48 % de carbone sur sec et 4 % de cendres sur sec. Quelle est sa teneur en carbone sur daf ?
+
+    - [ ] 44 %
+    - [ ] 46 %
+    - [ ] 48 %
+    - [x] 50 %
+
+    > $x_{daf} = x_{sec} / (1 - a_{sec}) = 48 / 0{,}96 = 50$ %. En retirant les cendres, la part de carbone augmente.
+
+16. Quel est le produit recherché en gazéification ?
+
+    - [x] Un syngaz riche en CO et H₂
+    - [ ] Un biogaz composé de CH₄ et CO₂
+    - [ ] De l'éthanol
+    - [ ] Un digestat
+
+    > La gazéification (700 à 1 000 °C, peu d'oxygène et de la vapeur) donne un syngaz. Biogaz et digestat viennent de la méthanisation, l'éthanol de la fermentation alcoolique.
+
+17. Quel gazéifieur donne le gaz le **moins chargé** en goudrons ?
+
+    - [ ] À contre-courant (tirage ascendant)
+    - [x] À co-courant (tirage descendant)
+    - [ ] Les deux donnent la même teneur.
+
+    > En co-courant, le gaz traverse la zone chaude : les goudrons sont mieux convertis. Le contre-courant accepte des biomasses très humides, mais son gaz est plus chargé.
+
+18. Que désigne la filière BtL (*Biomass to Liquid*) ?
+
+    - [ ] Le pressage d'huile végétale
+    - [ ] La fermentation de sucres en éthanol
+    - [x] La gazéification suivie d'une synthèse Fischer-Tropsch pour obtenir des carburants liquides
+    - [ ] La liquéfaction du biogaz
+
+    > Le syngaz est transformé en diesel ou en kérosène par Fischer-Tropsch.
+
+19. Quel est l'ordre des 4 étapes biologiques de la méthanisation ?
+
+    - [ ] Acidogenèse → hydrolyse → méthanogenèse → acétogenèse
+    - [x] Hydrolyse → acidogenèse → acétogenèse → méthanogenèse
+    - [ ] Hydrolyse → acétogenèse → acidogenèse → méthanogenèse
+    - [ ] Méthanogenèse → acétogenèse → acidogenèse → hydrolyse
+
+    > Les grosses molécules sont d'abord coupées, puis transformées en acides, puis en acétate, et enfin en méthane.
+
+20. Quelle voie produit environ 70 % du méthane dans un digesteur ?
+
+    - [x] La voie acétoclaste, à partir de l'acétate
+    - [ ] La voie hydrogénotrophe, à partir de CO₂ et H₂
+    - [ ] La digestion de la lignine
+
+    > La voie hydrogénotrophe (CO₂ + 4 H₂ → CH₄ + 2 H₂O) fournit les 30 % restants. La lignine n'est pas digérée sans prétraitement.
+
+21. Quel est le risque des siloxanes présents dans un biogaz ?
+
+    - [ ] Ils acidifient le digesteur.
+    - [ ] Ils sont toxiques pour les bactéries.
+    - [x] Ils forment de la silice à la combustion et vitrifient les surfaces.
+    - [ ] Ils augmentent la teneur en CO₂.
+
+    > L'acidification se suit avec le FOS/TAC, et la toxicité pour les bactéries vient surtout de l'ammonium.
+
+22. On élimine 100 kg de DCO dans un digesteur. Quel volume maximal de méthane peut-on espérer ?
+
+    - [ ] 3,5 Nm³
+    - [x] 35 Nm³
+    - [ ] 100 Nm³
+    - [ ] 350 Nm³
+
+    > $100 \times 0{,}35 = 35$ Nm³ de CH₄. C'est un maximum théorique.
+
+23. Combien de CH₄ donne au maximum une mole de glucose C₆H₁₂O₆, selon le potentiel stœchiométrique ?
+
+    - [ ] 1 mole
+    - [ ] 2 moles
+    - [x] 3 moles
+    - [ ] 6 moles
+
+    > $n/2 + a/8 - b/4 = 6/2 + 12/8 - 6/4 = 3$ moles de CH₄, avec 3 moles de CO₂.
+
+24. Dans la production d'éthanol, qu'est-ce qui empêche une distillation simple d'enlever toute l'eau ?
+
+    - [ ] La viscosité de l'éthanol
+    - [x] L'azéotrope eau-éthanol
+    - [ ] La présence de lignine
+    - [ ] La température des levures
+
+    > On dépasse l'azéotrope par distillation azéotropique, tamis moléculaires, PSA ou distillation sous vide.
+
+25. Pourquoi l'huile végétale pure est-elle déconseillée dans un moteur diesel ?
+
+    - [ ] Son PCI est presque nul.
+    - [ ] Son indice de cétane est trop élevé.
+    - [x] Elle est très visqueuse, a un cétane faible, attaque les élastomères et fige au froid.
+
+    > On la transforme donc en ester (transestérification) ou en huile hydrotraitée.
+
+26. Quel coproduit donne la transestérification d'une huile végétale ?
+
+    - [ ] Du digestat
+    - [x] Du glycérol
+    - [ ] Du syngaz
+    - [ ] Du biochar
+
+    > Le glycérol représente environ 10 % en masse. Le produit principal est l'ester (EMHV ou EEHV).
+
+27. Une chaudière consomme 500 kg/h de plaquettes de masse volumique en vrac 250 kg/m³. Quel volume de silo pour 3 jours ?
+
+    - [ ] 6 m³
+    - [ ] 48 m³
+    - [x] 144 m³
+    - [ ] 375 m³
+
+    > $\dot V = 500 / 250 = 2$ m³/h, puis $V = 2 \times 72 = 144$ m³. On prend la masse volumique en vrac, pas celle du bois massif.
+
+28. Quelle est la bonne pratique pour produire de l'électricité à partir de biomasse ?
+
+    - [ ] Cultiver une plante dédiée à la production d'électricité
+    - [x] Valoriser des déchets en cogénération
+    - [ ] Brûler de l'huile végétale pure dans un moteur
+
+    > Une culture dédiée à l'électricité est moins efficace, par hectare, que le photovoltaïque.
+
+29. Quel procédé convient à une biomasse **humide** que l'on veut transformer en bio-huile ?
+
+    - [ ] La torréfaction
+    - [ ] La combustion
+    - [x] La liquéfaction hydrothermale
+    - [ ] La gazéification à co-courant
+
+    > Elle se fait dans l'eau, à 250-550 °C et 300-700 bar : pas besoin de sécher la biomasse.
+
+30. Quelle précaution prendre pour réguler une chaudière biomasse ?
+
+    - [x] Tenir compte d'un temps de réponse long
+    - [ ] La faire réagir aussi vite qu'une chaudière gaz
+    - [ ] Couper l'air sous la grille à chaque variation
+
+    > Son temps de réponse est long comparé à celui d'une chaudière gaz ou fioul.
 
 </div>

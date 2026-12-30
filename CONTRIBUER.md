@@ -24,6 +24,8 @@ ia: true                  # si la fiche a été rédigée avec une IA
 
 Dans `quiz.md`, mets les questions dans `<div class="quiz" markdown>` … `</div>`, sous forme de liste numérotée. Les choix sont une liste à cocher indentée de 4 espaces : `- [x]` pour la bonne réponse, `- [ ]` pour les autres. L'explication est une citation (`>`) sous les choix ; elle s'affiche après la réponse.
 
+La page affiche 10 questions tirées au hasard parmi toutes celles du fichier, et « Recommencer » en tire 10 autres. Vise 30 questions, ajoute les nouvelles **à la fin** de la liste, et écris chaque question pour qu'elle se comprenne seule (pas de « avec les mêmes chiffres »).
+
 ```
 <div class="quiz" markdown>
 

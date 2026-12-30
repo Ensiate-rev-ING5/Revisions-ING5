@@ -18,7 +18,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -106,5 +106,173 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] Parce que la note dépend de l'effectif.
 
     > La note dit l'intensité du changement ; l'effectif dit l'ampleur du plan d'accompagnement.
+
+11. Qu'est-ce qui distingue un projet des opérations courantes ?
+
+    - [ ] Il est répétitif et stable.
+    - [x] Il est unique, avec un début et une fin.
+    - [ ] Son cash-flow est toujours positif.
+
+    > Les opérations font vivre l'entreprise aujourd'hui. Le projet crée le futur, avec une forte incertitude.
+
+12. Quel est le livrable de la phase de **définition** ?
+
+    - [ ] Le PMP
+    - [ ] Le PV de réception
+    - [x] La charte projet
+    - [ ] Le retour d'expérience
+
+    > Le PMP sort de la planification, le PV de réception et le retour d'expérience de la clôture.
+
+13. Qui signe la charte projet ?
+
+    - [ ] Le chef de projet seul
+    - [x] Le sponsor
+    - [ ] Le Scrum Master
+    - [ ] Le client final
+
+    > Elle est rédigée par le chef de projet et le sponsor, puis signée par le sponsor.
+
+14. Une tâche du chemin critique prend 3 jours de retard. Quelle est la conséquence ?
+
+    - [ ] Aucune, elle a de la marge.
+    - [ ] Seul le budget est touché.
+    - [x] La fin du projet est décalée si rien n'est rattrapé.
+
+    > Le chemin critique est la suite de tâches sans marge.
+
+15. À quoi sert avant tout un COPIL ?
+
+    - [ ] À informer l'équipe de l'avancement
+    - [x] À prendre des décisions
+    - [ ] À rédiger le cahier des charges
+
+    > Un COPIL qui ne décide rien n'est qu'une réunion d'information.
+
+16. Une partie prenante a une influence **forte** mais un intérêt **faible**. Que faire ?
+
+    - [x] La satisfaire : la consulter aux jalons.
+    - [ ] La gérer étroitement : l'associer aux décisions.
+    - [ ] La surveiller : simple veille.
+    - [ ] L'informer régulièrement.
+
+    > On gère étroitement ceux qui ont une influence forte et un intérêt fort.
+
+17. En Lean, comment appelle-t-on une activité nécessaire mais sans valeur pour le client ?
+
+    - [ ] VA
+    - [x] NVA
+    - [ ] Muda (gaspillage)
+
+    > On minimise la NVA. Le gaspillage n'est ni utile ni nécessaire : on l'éradique.
+
+18. Lequel de ces éléments fait partie des 8 gaspillages ?
+
+    - [ ] La standardisation
+    - [ ] La formation
+    - [x] Les attentes
+    - [ ] La maintenance préventive
+
+    > Avec la surproduction, les transports, les traitements inutiles, les stocks, les mouvements, les défauts et les compétences inexploitées.
+
+19. À quelle étape du DMAIC utilise-t-on Ishikawa et les 5 pourquoi ?
+
+    - [ ] Définir
+    - [ ] Mesurer
+    - [x] Analyser
+    - [ ] Contrôler
+
+    > Ces outils cherchent les causes profondes du problème.
+
+20. Quelle posture adopter face à une équipe en **colère** à l'annonce d'un changement ?
+
+    - [x] Informer et expliquer le pourquoi
+    - [ ] Impliquer et valoriser
+    - [ ] Attendre sans rien dire
+
+    > La colère est dans la zone de résistance. On écoute et rassure dans la zone de doute, on implique dans la zone d'adhésion.
+
+21. Que mesurent les quatre axes de la matrice OMOC ?
+
+    - [ ] Objectif, moyens, obstacles, coût
+    - [x] Outils, métier, organisation, culture
+    - [ ] Outils, management, objectifs, communication
+
+    > On cote l'impact du changement de 0 à 4 sur chaque axe, pour chaque groupe d'acteurs.
+
+22. Quelle est la **première** des 8 étapes de Kotter ?
+
+    - [ ] Bâtir la vision
+    - [ ] Obtenir des victoires rapides
+    - [x] Créer l'urgence
+    - [ ] Ancrer dans la culture
+
+    > Urgence, coalition, vision, communiquer, lever les obstacles, victoires rapides, consolider, ancrer.
+
+23. Selon Knoster, quel symptôme apparaît quand il manque la **vision** ?
+
+    - [x] La confusion
+    - [ ] L'anxiété
+    - [ ] La frustration
+    - [ ] Les faux départs
+
+    > Compétences → anxiété, motivation → résistance, ressources → frustration, plan d'action → faux départs.
+
+24. Sur quels groupes s'appuie-t-on d'abord pour diffuser une innovation, selon Rogers ?
+
+    - [ ] Les retardataires
+    - [ ] La majorité tardive
+    - [x] Les innovateurs et les adopteurs précoces
+
+    > Ils servent de relais et d'ambassadeurs pour convaincre les suivants.
+
+25. Dans un NPS, dans quelle catégorie tombe une note de 7 ?
+
+    - [ ] Promoteur
+    - [x] Passif
+    - [ ] Réfractaire
+
+    > Passifs : 7 et 8, ils ne comptent pas dans la soustraction. Réfractaires : 0 à 6. Promoteurs : 9 et 10.
+
+26. Dans Scrum, qui priorise le backlog produit ?
+
+    - [ ] Le Scrum Master
+    - [ ] L'équipe
+    - [x] Le Product Owner
+    - [ ] Le COPIL
+
+    > Lui seul. Le Scrum Master garantit les règles et débloque, l'équipe s'auto-organise.
+
+27. À quoi sert la **rétrospective** ?
+
+    - [ ] À montrer le produit au client
+    - [x] À améliorer la façon de travailler de l'équipe
+    - [ ] À planifier le sprint
+
+    > Montrer le produit au client, c'est la revue de sprint.
+
+28. Quelle phrase respecte le format d'une user story ?
+
+    - [ ] « Le logiciel doit être rapide. »
+    - [ ] « Développer l'écran de connexion avant vendredi. »
+    - [x] « En tant qu'exploitant, je souhaite recevoir une alerte, afin d'intervenir vite. »
+
+    > Un rôle, un besoin, un bénéfice, complétés par un critère d'acceptation.
+
+29. Le besoin est flou et la solution inconnue. Quelle démarche choisir ?
+
+    - [ ] Prédictive (PMI)
+    - [ ] DMAIC
+    - [x] Agile
+
+    > Dans la matrice de Stacey, c'est la zone complexe : on découvre en livrant.
+
+30. Quelle équipe convient au style **délégatif** ?
+
+    - [ ] Une équipe débutante en situation de crise
+    - [x] Une équipe experte et autonome
+    - [ ] Une équipe motivée mais novice
+
+    > Directif pour la crise ou les débutants, persuasif pour une équipe motivée mais novice, participatif pour une équipe compétente.
 
 </div>

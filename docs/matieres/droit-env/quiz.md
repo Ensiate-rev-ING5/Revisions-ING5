@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. Ton meilleur score est gardé sur cet appareil. D'autres quiz du cours sont dans les [exercices corrigés](exercices.md).
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil. D'autres quiz du cours sont dans les [exercices corrigés](exercices.md).
 
 <div class="quiz" markdown>
 
@@ -105,5 +105,177 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] 9 °C·h
 
     > $DH = (T_{int} - T_{confort}) \times \Delta t = (28 - 26) \times 3 = 6$ °C·h.
+
+11. Quel événement a produit la définition du **développement durable** ?
+
+    - [ ] La conférence de Stockholm (1972)
+    - [x] Le rapport Brundtland (1987)
+    - [ ] Le protocole de Kyoto (1997)
+    - [ ] La COP21 (2015)
+
+    > « Répondre aux besoins du présent sans compromettre ceux des générations futures. »
+
+12. À quoi l'Accord de Paris **oblige-t-il** chaque pays ?
+
+    - [ ] À atteindre un niveau de réduction identique pour tous
+    - [ ] À payer une amende en cas d'écart
+    - [x] À soumettre une NDC et à la mettre à jour tous les 5 ans
+
+    > Le niveau de la NDC reste libre et il n'y a pas de sanction financière : l'accord repose sur la transparence et la pression des pairs.
+
+13. « L'incertitude scientifique ne justifie pas d'attendre pour agir. » De quel principe s'agit-il ?
+
+    - [ ] Prévention
+    - [x] Précaution
+    - [ ] Pollueur-payeur
+    - [ ] Participation
+
+    > La prévention vise un dommage connu. La précaution s'applique quand les preuves ne sont pas encore complètes.
+
+14. Lequel de ces textes européens s'applique **directement**, sans transposition ?
+
+    - [x] Le règlement sur la taxonomie verte
+    - [ ] La directive EPBD
+    - [ ] La directive CSRD
+    - [ ] Une recommandation de la Commission
+
+    > Un règlement s'applique tel quel. Une directive se transpose, une recommandation n'oblige pas.
+
+15. Que demande l'EPBD de 2024 pour **tous** les bâtiments neufs en 2030 ?
+
+    - [ ] D'être à énergie quasi nulle (NZEB)
+    - [x] D'être « zéro émission » (ZEB)
+    - [ ] D'être chauffés au bois
+
+    > NZEB datait de la version de 2010. Les bâtiments publics neufs doivent être zéro émission dès 2028.
+
+16. Que signifie la condition DNSH de la taxonomie verte ?
+
+    - [ ] Déclarer ses émissions chaque année
+    - [ ] Atteindre les six objectifs à la fois
+    - [x] Ne pas nuire de façon importante aux autres objectifs environnementaux
+
+    > *Do No Significant Harm* : contribuer à un objectif sans dégrader les cinq autres, et respecter des garanties sociales minimales.
+
+17. Un arrêté contredit une loi. Lequel l'emporte ?
+
+    - [ ] L'arrêté, car il est plus précis.
+    - [ ] Le plus récent des deux
+    - [x] La loi, car elle est au-dessus dans la hiérarchie des normes.
+
+    > Un texte inférieur doit respecter les textes supérieurs : Constitution, traités et droit de l'Union, lois, décrets, arrêtés.
+
+18. Quelle loi sert de base à la fois à la RE2020 et au décret tertiaire ?
+
+    - [ ] La LTECV (2015)
+    - [x] La loi ELAN (2018)
+    - [ ] La loi AGEC (2020)
+    - [ ] La loi Climat et Résilience (2021)
+
+    > AGEC porte sur les déchets et l'économie circulaire, Climat et Résilience sur la location des passoires et les sols.
+
+19. Que signifie le « R. » dans « article R. 172-1 du CCH » ?
+
+    - [ ] Règlement européen
+    - [x] Partie réglementaire : un décret en Conseil d'État
+    - [ ] Recommandation
+    - [ ] Rénovation
+
+    > L. = partie législative, R. = décret en Conseil d'État, D. = décret simple, A. = arrêté.
+
+20. Sur quelle durée la RE2020 calcule-t-elle l'analyse du cycle de vie d'un bâtiment ?
+
+    - [ ] 10 ans
+    - [ ] 30 ans
+    - [x] 50 ans
+    - [ ] 100 ans
+
+    > Les résultats sont en kgCO₂eq par m² de surface de référence, sur 50 ans.
+
+21. Quel module de l'ACV est **informatif**, hors du seuil de la RE2020 ?
+
+    - [ ] A1-A3 (produits)
+    - [ ] B6 (énergie)
+    - [ ] C1-C4 (fin de vie)
+    - [x] D (réemploi, recyclage, valorisation)
+
+    > Le module D donne les crédits au-delà du cycle de vie du bâtiment. Il n'entre pas dans le seuil.
+
+22. Quel indicateur de la RE2020 mesure la sobriété du bâti **avant tout équipement** ?
+
+    - [x] Le Bbio
+    - [ ] Le Cep
+    - [ ] L'Ic énergie
+    - [ ] Les DH
+
+    > Le Bbio dépend de la compacité, de l'orientation, de l'isolation et des vitrages. Le Cep dépend des équipements.
+
+23. Des bureaux ont un Ic construction de 891 kgCO₂eq/m² pour un seuil de 810. Quel est l'écart relatif ?
+
+    - [ ] −10 %
+    - [ ] +9 %
+    - [x] +10 %
+    - [ ] +81 %
+
+    > $(891 - 810) / 810 = 0{,}10$, soit +10 % : non conforme. On divise par le seuil, pas par l'Ic.
+
+24. Une entreprise achète de l'électricité pour sa base vie. Dans quel scope compte-t-on ces émissions ?
+
+    - [ ] Scope 1
+    - [x] Scope 2
+    - [ ] Scope 3
+
+    > Scope 1 : émissions directes. Scope 2 : énergie achetée. Scope 3 : tout le reste, en amont et en aval.
+
+25. Combien de temps un DPE est-il valable ?
+
+    - [ ] 3 ans
+    - [ ] 5 ans
+    - [x] 10 ans
+    - [ ] 30 ans
+
+    > Il est obligatoire à la vente et à la location, avec deux étiquettes (énergie et climat) dont la plus défavorable compte.
+
+26. Un logement tout électrique consomme 100 kWh/m²/an d'énergie finale. Combien en énergie primaire en 2026 ?
+
+    - [ ] 53 kWh/m²/an
+    - [ ] 100 kWh/m²/an
+    - [x] 190 kWh/m²/an
+    - [ ] 230 kWh/m²/an
+
+    > $100 \times 1{,}9 = 190$ kWh/m²/an. Le coefficient de 2,3 s'appliquait jusqu'à fin 2025.
+
+27. Quel est le bon ordre de la séquence ERC ?
+
+    - [ ] Étudier, réaliser, contrôler
+    - [ ] Compenser, réduire, éviter
+    - [x] Éviter, réduire, compenser
+
+    > La compensation est le dernier recours : le meilleur impact est celui qu'on ne crée pas.
+
+28. Quel document faut-il réaliser avant une démolition ou une réhabilitation lourde ?
+
+    - [ ] Un DPE collectif
+    - [x] Un diagnostic PEMD
+    - [ ] Une déclaration OPERAT
+    - [ ] Un rapport CSRD
+
+    > Il fait l'inventaire des produits, équipements, matériaux et déchets, pour préparer le réemploi et le recyclage.
+
+29. Que couvre la garantie décennale ?
+
+    - [ ] Tous les défauts d'aspect pendant 10 ans
+    - [ ] Les consommations d'énergie supérieures au DPE
+    - [x] Les dommages qui compromettent la solidité ou rendent l'ouvrage impropre à sa destination
+
+    > Elle vient de l'article 1792 du Code civil et dure 10 ans.
+
+30. Quelles entreprises sont concernées par la CSRD après le paquet Omnibus ?
+
+    - [ ] Toutes les entreprises du bâtiment
+    - [ ] Plus de 250 salariés
+    - [x] Plus de 1 000 salariés et 450 M€ de chiffre d'affaires
+
+    > Les PME sont touchées indirectement, car leurs grands clients leur demandent des données carbone.
 
 </div>

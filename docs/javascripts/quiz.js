@@ -1,13 +1,47 @@
 // Quiz interactifs : une question = un élément de liste numérotée dans <div class="quiz">,
 // ses choix = une liste « - [ ] » / « - [x] » (la ou les bonnes réponses sont cochées [x]),
 // l'explication = une citation « > » sous les choix. Le meilleur score est gardé dans le navigateur.
+// Le fichier contient une réserve de questions : on en affiche TAILLE, tirées au hasard, et « Recommencer »
+// en tire d'autres. Les questions déjà vues (repérées par leur rang dans le fichier) ne reviennent que
+// quand toute la réserve est passée : ajouter les nouvelles questions à la fin de la liste.
+const TAILLE = 10;
 document$.subscribe(() => {
   const page = location.pathname.replace(/index\.html$/, "");
   document.querySelectorAll(".md-typeset .quiz").forEach((quiz, qi) => {
     if (quiz.dataset.pret) return;
     quiz.dataset.pret = "1";
     const key = "quiz:" + page + ":" + qi;
-    const questions = [...quiz.querySelectorAll(":scope > ol > li")];
+    const cleVues = "quiz-vues:" + page + ":" + qi;
+    const ol = quiz.querySelector(":scope > ol");
+    if (!ol) return;
+    const reserve = [...ol.querySelectorAll(":scope > li")];
+    let questions = [];
+    let vues = new Set();
+    try { vues = new Set(JSON.parse(localStorage.getItem(cleVues) || "[]").filter((i) => i < reserve.length)); } catch (e) {}
+    const garderVues = () => { try { localStorage.setItem(cleVues, JSON.stringify([...vues])); } catch (e) {} };
+    const melanger = (t) => {
+      for (let i = t.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [t[i], t[j]] = [t[j], t[i]];
+      }
+      return t;
+    };
+    const tirer = () => {
+      const precedentes = questions;
+      const taille = Math.min(TAILLE, reserve.length);
+      let choisies = melanger(reserve.filter((q, i) => !vues.has(i))).slice(0, taille);
+      if (choisies.length < taille) {
+        // Réserve épuisée : on repart pour un tour, en gardant pour la fin les questions du quiz précédent.
+        vues.clear();
+        garderVues();
+        const reste = melanger(reserve.filter((q) => !choisies.includes(q)));
+        reste.sort((a, b) => precedentes.includes(a) - precedentes.includes(b));
+        choisies = choisies.concat(reste).slice(0, taille);
+      }
+      questions = choisies;
+      reserve.forEach((q) => { q.hidden = !questions.includes(q); });
+      ol.prepend(...questions);
+    };
     let repondues = 0, bonnes = 0;
 
     const barre = document.createElement("div");
@@ -35,7 +69,7 @@ document$.subscribe(() => {
     };
 
     const etats = [];
-    questions.forEach((q) => {
+    reserve.forEach((q, rang) => {
       const liste = q.querySelector(":scope > ul.task-list");
       if (!liste) return;
       const expl = q.querySelector(":scope > blockquote");
@@ -65,6 +99,8 @@ document$.subscribe(() => {
         if (etat.fait) return;
         etat.fait = true;
         repondues++;
+        vues.add(rang);
+        garderVues();
         if (juste[i]) bonnes++;
         boutons.forEach((x, j) => {
           x.disabled = true;
@@ -79,9 +115,13 @@ document$.subscribe(() => {
     reset.addEventListener("click", () => {
       repondues = 0; bonnes = 0;
       etats.forEach((f) => f());
+      questions.forEach((q) => vues.add(reserve.indexOf(q)));
+      garderVues();
+      tirer();
       majScore();
       quiz.scrollIntoView({ behavior: "smooth", block: "start" });
     });
+    tirer();
     majScore();
   });
 

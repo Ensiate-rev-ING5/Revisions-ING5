@@ -17,7 +17,7 @@ ia: true
 
 </div>
 
-Clique sur une réponse : la correction et l'explication s'affichent tout de suite. Ton meilleur score est gardé sur cet appareil.
+Clique sur une réponse : la correction et l'explication s'affichent tout de suite. « Recommencer » tire 10 nouvelles questions parmi les 30 du quiz. Ton meilleur score est gardé sur cet appareil.
 
 <div class="quiz" markdown>
 
@@ -47,7 +47,7 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
 
     > $\eta_g = (W_e + Q_{th}) / E_f = (1 + 1{,}125) / 2{,}5 = 0{,}85$, soit 85 %.
 
-4. Avec les mêmes chiffres, quel est le rapport chaleur / électricité $R$ ?
+4. Un moteur produit 1 MW d'électricité et 1,125 MW de chaleur utile. Quel est son rapport chaleur / électricité $R$ ?
 
     - [ ] 0,89
     - [x] 1,125
@@ -108,5 +108,172 @@ Clique sur une réponse : la correction et l'explication s'affichent tout de sui
     - [ ] 1 MW
 
     > $E = P \times t = 1 \text{ MW} \times 6\,000 \text{ h} = 6\,000$ MWh. Une puissance fois une durée donne une énergie.
+
+11. Une cogénération a un rendement global de 85 % et un rendement électrique de 40 %. Quel est son rendement thermique ?
+
+    - [ ] 34 %
+    - [x] 45 %
+    - [ ] 47 %
+    - [ ] 125 %
+
+    > $\eta_g = \eta_e + \eta_{th}$, donc $\eta_{th} = 85 - 40 = 45$ %.
+
+12. Un moteur de 1 MW électrique a un rendement électrique de 40 %. Quelle puissance de gaz (PCI) consomme-t-il ?
+
+    - [ ] 0,4 MW
+    - [ ] 1,4 MW
+    - [x] 2,5 MW
+    - [ ] 4 MW
+
+    > $E_f = W_e / \eta_e = 1 / 0{,}40 = 2{,}5$ MW.
+
+13. Une facture indique 1 110 MWh PCS de gaz naturel. Quelle énergie prendre pour calculer un rendement ?
+
+    - [x] 1 000 MWh PCI
+    - [ ] 1 110 MWh PCI
+    - [ ] 1 232 MWh PCI
+
+    > $PCS \approx 1{,}11 \times PCI$, donc $PCI = 1\,110 / 1{,}11 = 1\,000$ MWh.
+
+14. Qu'est-ce que la monotone de chaleur ?
+
+    - [ ] La courbe de température extérieure sur l'année
+    - [x] Les puissances de chaleur appelées sur l'année, classées de la plus forte à la plus faible
+    - [ ] La production mensuelle de la chaudière
+    - [ ] La courbe de rendement de la machine
+
+    > Elle permet de lire la puissance de base, celle qui est appelée un grand nombre d'heures.
+
+15. Qui assure les pointes de besoin de chaleur sur un site équipé d'une cogénération ?
+
+    - [ ] La cogénération, surdimensionnée pour cela
+    - [ ] Le réseau électrique
+    - [x] Des chaudières d'appoint
+
+    > La cogénération couvre la base. La dimensionner sur la pointe la ferait tourner trop peu d'heures.
+
+16. Qu'est-ce que la trigénération ?
+
+    - [ ] Une cogénération avec trois moteurs
+    - [ ] La production d'électricité à partir de trois combustibles
+    - [x] La production d'électricité, de chaleur et de froid
+
+    > Le froid vient d'une machine à absorption alimentée par la chaleur de la cogénération, utile en été.
+
+17. Quelle durée annuelle de fonctionnement vise-t-on en général ?
+
+    - [ ] 500 à 1 000 h
+    - [ ] 1 500 à 2 500 h
+    - [x] 4 000 à 8 000 h
+
+    > Il faut un grand nombre d'heures pour rentabiliser la machine, d'où le dimensionnement sur la base.
+
+18. À partir de quelle puissance une unité n'est-elle **plus** une micro-cogénération au sens européen ?
+
+    - [ ] 5 kWe
+    - [x] 50 kWe
+    - [ ] 1 MWe
+    - [ ] 10 MWe
+
+    > La micro-cogénération est en dessous de 50 kWe : logement, petit tertiaire.
+
+19. Des fumées ($\dot m$ = 2 kg/s, $c_p$ = 1,1 kJ/(kg·K)) passent de 500 à 150 °C. Quelle puissance récupère-t-on ?
+
+    - [ ] 330 kW
+    - [x] 770 kW
+    - [ ] 1 100 kW
+    - [ ] 1 430 kW
+
+    > $P = \dot m \times c_p \times \Delta T = 2 \times 1{,}1 \times (500 - 150) = 770$ kW.
+
+20. Une cogénération a $\eta_e$ = 40 % et $\eta_{th}$ = 45 %. Avec des références de 53 % et 90 %, quel est son PES ?
+
+    - [ ] environ 5 %
+    - [ ] environ 15 %
+    - [x] environ 20 %
+    - [ ] environ 85 %
+
+    > $PES = 1 - 1 / (0{,}45/0{,}90 + 0{,}40/0{,}53) = 1 - 1/1{,}255 \approx 0{,}20$. Elle est donc à haut rendement.
+
+21. Quelle condition de PES s'applique à une **petite** cogénération pour être à haut rendement ?
+
+    - [x] PES > 0
+    - [ ] PES ≥ 10 %
+    - [ ] PES ≥ 50 %
+
+    > Le seuil de 10 % ne vaut qu'à partir de 1 MWe.
+
+22. Que se passe-t-il si une partie de la chaleur produite n'est pas consommée ?
+
+    - [ ] Rien, elle est injectée sur le réseau électrique.
+    - [ ] Le rendement électrique augmente.
+    - [x] Le rendement global s'effondre.
+
+    > L'électricité se vend ou s'injecte, mais la chaleur doit être consommée sur place. C'est pour cela qu'on dimensionne sur la chaleur.
+
+23. Quelle technologie a le rendement électrique le plus **faible** parmi celles-ci ?
+
+    - [ ] Le moteur à gaz
+    - [ ] Le cycle combiné
+    - [x] La turbine à vapeur
+
+    > De 10 à 25 % pour la turbine à vapeur, contre 35 à 45 % pour le moteur à gaz et 40 à 50 % pour le cycle combiné.
+
+24. Un hôpital a besoin d'eau chaude et d'une puissance électrique de quelques centaines de kW. Quelle technologie est la plus adaptée ?
+
+    - [x] Un moteur à gaz
+    - [ ] Un cycle combiné
+    - [ ] Une turbine à vapeur de 50 MW
+
+    > Le moteur à gaz va de 50 kW à 10 MW et sa chaleur est récupérée en eau chaude. Le cycle combiné se justifie au-delà de 50 MW.
+
+25. Une industrie a besoin de vapeur. Pourquoi une turbine à gaz convient-elle bien ?
+
+    - [ ] Elle a le meilleur rendement électrique de toutes les technologies.
+    - [x] Ses fumées sortent vers 450-550 °C et alimentent une chaudière de récupération.
+    - [ ] Elle fonctionne sans combustible.
+
+    > Ces fumées très chaudes permettent de produire de la vapeur, ce que l'eau de refroidissement d'un moteur ne permet pas.
+
+26. Quelle technologie est adaptée à la biomasse solide ou à l'incinération ?
+
+    - [ ] La turbine à gaz
+    - [ ] Le moteur à gaz
+    - [x] La turbine à vapeur
+
+    > Le combustible brûle dans une chaudière et seule la vapeur passe dans la turbine : tout combustible convient.
+
+27. Une cogénération a $\eta_{th}$ = 50 % et $\eta_e$ = 40 %. Que vaut son rapport chaleur / électricité ?
+
+    - [ ] 0,8
+    - [x] 1,25
+    - [ ] 0,9
+    - [ ] 10
+
+    > $R = \eta_{th} / \eta_e = 50 / 40 = 1{,}25$. Il doit correspondre aux besoins du site.
+
+28. Comment se compare le rendement **électrique** d'une cogénération à celui d'une grande centrale ?
+
+    - [ ] Il est toujours bien meilleur.
+    - [x] Il est souvent un peu plus faible.
+    - [ ] Il est toujours nul en hiver.
+
+    > Le gain vient de la chaleur qui n'est plus jetée, pas d'une meilleure production d'électricité.
+
+29. À quoi servent $\eta_{ref,e}$ et $\eta_{ref,th}$ dans le calcul du PES ?
+
+    - [ ] À corriger l'effet du climat
+    - [ ] À convertir le PCS en PCI
+    - [x] À représenter une production séparée : une centrale électrique et une chaudière
+
+    > Pour le gaz naturel, de l'ordre de 53 % pour l'électricité et 90 % pour la chaleur.
+
+30. Un étudiant écrit : « rendement = 6 000 MWh d'électricité / 2,5 MW de gaz ». Quelle est l'erreur ?
+
+    - [ ] Il fallait multiplier au lieu de diviser.
+    - [x] Il mélange une énergie (MWh) et une puissance (MW).
+    - [ ] Il fallait utiliser le PCS.
+
+    > Un rendement compare deux énergies ou deux puissances, jamais l'une avec l'autre.
 
 </div>
