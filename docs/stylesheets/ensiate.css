@@ -380,3 +380,13 @@
   .md-typeset .memo table td, .md-typeset .memo table th { padding: .2em .5em; }
 }
 @media (max-width: 600px) { .md-typeset .quiz > ol { margin-left: .4rem; } .md-typeset .quiz > ol > li { margin-left: 1em; } }
+
+/* ---------- Largeur du site ----------
+   Material limite la page à 61rem ; on l'élargit pour réduire les marges sur ordinateur.
+   Tableaux, cartes, formules et encadrés prennent toute la place ; le texte courant est
+   plafonné pour garder des lignes confortables à lire. */
+@media screen {
+  .md-grid { max-width: 74rem; }
+  .md-content__inner > p, .md-content__inner > ul, .md-content__inner > ol,
+  .md-content__inner > blockquote { max-width: 42rem; }
+}
