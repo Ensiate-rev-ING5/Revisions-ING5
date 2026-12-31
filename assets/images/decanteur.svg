@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a2843"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#de6339"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3576bd"/></marker>
+  </defs>
+  <rect width="760" height="360" rx="18" fill="#f6f8fc"/>
+  <text x="24" y="34" font-size="16" font-weight="800" fill="#1a2843">Le décanteur et les forces sur une particule</text>
+  <!-- cuve -->
+  <path d="M70 80 V230 L180 300 L290 230 V80" fill="none" stroke="#1a2843" stroke-width="3"/>
+  <rect x="72" y="82" width="216" height="58" fill="#3576bd" opacity=".18"/>
+  <rect x="72" y="140" width="216" height="45" fill="#6db446" opacity=".22"/>
+  <path d="M72 185 H288 V230 L180 298 L72 230 Z" fill="#8a6a3b" opacity=".35"/>
+  <g font-size="11" fill="#1a2843">
+    <text x="300" y="115">Eau clarifiée</text>
+    <text x="300" y="166" fill="#2e5e38">Début de séparation</text>
+    <text x="300" y="215" fill="#8a5a2b">Forte présence de particules</text>
+  </g>
+  <!-- entrée / sortie -->
+  <path d="M30 60 H120 V92" fill="none" stroke="#de6339" stroke-width="2" marker-end="url(#r)"/>
+  <text x="24" y="54" font-size="11" fill="#de6339" font-weight="700">Entrée : 1,5 à 3 % de solide</text>
+  <path d="M250 96 H420" fill="none" stroke="#3576bd" stroke-width="2" marker-end="url(#b)"/>
+  <text x="330" y="90" font-size="11" fill="#3576bd" font-weight="700">Sortie d'eau</text>
+  <path d="M180 300 V330 H110" fill="none" stroke="#de6339" stroke-width="2" marker-end="url(#r)"/>
+  <text x="196" y="334" font-size="11" fill="#de6339" font-weight="700">Boues : 5 à 10 % de solide</text>
+  <!-- particule -->
+  <g transform="translate(590,190)">
+    <circle r="22" fill="#8a6a3b" opacity=".85"/>
+    <line x1="0" y1="-24" x2="0" y2="-85" stroke="#3576bd" stroke-width="3" marker-end="url(#b)"/>
+    <line x1="0" y1="24" x2="0" y2="85" stroke="#de6339" stroke-width="3" marker-end="url(#r)"/>
+    <text x="10" y="-62" font-size="12" fill="#3576bd" font-weight="700">F_T = F_a + F_v</text>
+    <text x="10" y="-47" font-size="10" fill="#3576bd">Archimède + frottement</text>
+    <text x="10" y="70" font-size="12" fill="#de6339" font-weight="700">F_m (poids)</text>
+  </g>
+  <g font-size="11" fill="#1a2843">
+    <text x="460" y="300"><tspan font-weight="700">F_T &gt; F_m</tspan> : flottation</text>
+    <text x="460" y="318"><tspan font-weight="700">F_T &lt; F_m</tspan> : décantation</text>
+    <text x="460" y="336"><tspan font-weight="700">F_T = F_m</tspan> : suspension</text>
+  </g>
+</svg>
